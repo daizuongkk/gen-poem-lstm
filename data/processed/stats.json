@@ -1,0 +1,229 @@
+{
+  "schema_version": 3,
+  "seed": 42,
+  "min_freq": 2,
+  "min_tone": 5,
+  "locked_test_text_sha256": "e4382ba7f7f33c0f93fd2047de58cc61c47547f8f71a2548272a2944bdf2ae45",
+  "validation_additions": [
+    "mai_dinh",
+    "tre_coc"
+  ],
+  "manifest_sha256": "0d0abdd6eebc709c27409fb54ed7f7c71c72dfb1256e02b0194d9cc32092ed92",
+  "new_sources": {
+    "tan_da_17": {
+      "accepted_pairs": 11,
+      "raw_lines": 22
+    },
+    "tan_da_18": {
+      "accepted_pairs": 20,
+      "raw_lines": 41
+    },
+    "tan_da_19": {
+      "accepted_pairs": 42,
+      "raw_lines": 88
+    },
+    "tan_da_20": {
+      "accepted_pairs": 11,
+      "raw_lines": 23
+    }
+  },
+  "new_pairs": 84,
+  "vocab_size": 2988,
+  "embedding_v3": false,
+  "embedding_device": null,
+  "split": {
+    "test": {
+      "stanzas": 255,
+      "pairs": 971,
+      "groups": [
+        "cadao_01",
+        "cadao_04",
+        "cadao_05",
+        "cadao_06",
+        "cadao_07",
+        "cadao_08",
+        "cadao_09",
+        "cadao_10",
+        "cadao_11",
+        "cadao_12",
+        "cadao_14",
+        "cadao_15",
+        "cadao_16",
+        "cadao_17",
+        "cadao_18",
+        "hoa_tien"
+      ],
+      "targets": 15791,
+      "oov": 0.02707076651463881,
+      "genre_stanzas": {
+        "narrative": 230,
+        "folklore": 25
+      },
+      "labels": {
+        "abstain": 189,
+        "weak_v2_embedding": 20,
+        "weak_phrase": 30,
+        "weak_source_hint": 16
+      },
+      "parent_counts": {
+        "khác": 189,
+        "thiên nhiên": 20,
+        "gia đình": 14,
+        "quê hương": 4,
+        "nỗi nhớ": 2,
+        "tình yêu": 12,
+        "cuộc sống": 5,
+        "đất nước": 6,
+        "tình bạn": 3
+      },
+      "subtopic_counts": {
+        "khác": 225,
+        "gia đình/anh chị em": 2,
+        "thiên nhiên/mùa xuân": 4,
+        "nỗi nhớ/chia xa": 1,
+        "tình yêu/xa cách": 1,
+        "cuộc sống/đời người": 1,
+        "đất nước/non sông": 6,
+        "thiên nhiên/trăng thu": 3,
+        "tình yêu/tình đôi lứa": 1,
+        "tình bạn/tri kỷ": 3,
+        "quê hương/nhớ quê": 2,
+        "gia đình/cha mẹ": 2,
+        "thiên nhiên/cảnh vật": 1,
+        "cuộc sống/lao động": 1,
+        "gia đình/vợ chồng": 2
+      },
+      "keyword_coverage": 251,
+      "intent_coverage": 234
+    },
+    "val": {
+      "stanzas": 446,
+      "pairs": 1745,
+      "groups": [
+        "mai_dinh",
+        "nhi_do_mai",
+        "tre_coc"
+      ],
+      "targets": 28366,
+      "oov": 0.026524764633647155,
+      "genre_stanzas": {
+        "narrative": 446
+      },
+      "labels": {
+        "abstain": 362,
+        "weak_phrase": 65,
+        "weak_v2_embedding": 19
+      },
+      "parent_counts": {
+        "khác": 362,
+        "tình bạn": 7,
+        "quê hương": 9,
+        "đạo lý": 12,
+        "cuộc sống": 3,
+        "gia đình": 19,
+        "đất nước": 6,
+        "thiên nhiên": 10,
+        "nỗi nhớ": 10,
+        "tình yêu": 8
+      },
+      "subtopic_counts": {
+        "khác": 381,
+        "tình bạn/tri kỷ": 7,
+        "quê hương/nhớ quê": 3,
+        "đạo lý/ân nghĩa": 7,
+        "cuộc sống/đời người": 2,
+        "gia đình/ông bà": 2,
+        "gia đình/cha mẹ": 5,
+        "gia đình/con cái": 2,
+        "đất nước/non sông": 6,
+        "thiên nhiên/cảnh vật": 4,
+        "nỗi nhớ/hoài niệm": 8,
+        "gia đình/anh chị em": 3,
+        "gia đình/vợ chồng": 7,
+        "nỗi nhớ/chia xa": 1,
+        "đạo lý/lòng nhân": 1,
+        "tình yêu/tình đôi lứa": 5,
+        "cuộc sống/lao động": 1,
+        "thiên nhiên/mùa xuân": 1
+      },
+      "keyword_coverage": 444,
+      "intent_coverage": 379
+    },
+    "train": {
+      "stanzas": 2331,
+      "pairs": 7079,
+      "groups": [
+        "bich_cau",
+        "cadao_02",
+        "cadao_13",
+        "nguyen_dinh_chieu",
+        "nu_tu_tai",
+        "phan_tran",
+        "quan_am_thi_kinh",
+        "tan_da",
+        "trinh_thu",
+        "truyen_kieu"
+      ],
+      "targets": 115595,
+      "oov": 0.007275038847294816,
+      "genre_stanzas": {
+        "narrative": 1633,
+        "folklore": 675,
+        "lyrical": 23
+      },
+      "labels": {
+        "abstain": 1843,
+        "weak_phrase": 344,
+        "weak_v2_embedding": 139,
+        "weak_parent": 5
+      },
+      "parent_counts": {
+        "khác": 1843,
+        "gia đình": 140,
+        "thiên nhiên": 71,
+        "đất nước": 44,
+        "tình bạn": 21,
+        "nỗi nhớ": 21,
+        "tình yêu": 65,
+        "cuộc sống": 23,
+        "quê hương": 62,
+        "đạo lý": 41
+      },
+      "subtopic_counts": {
+        "khác": 1987,
+        "gia đình/anh chị em": 45,
+        "đất nước/non sông": 43,
+        "gia đình/cha mẹ": 35,
+        "tình bạn/tri kỷ": 21,
+        "nỗi nhớ/hoài niệm": 14,
+        "thiên nhiên/cảnh vật": 16,
+        "tình yêu/xa cách": 16,
+        "tình yêu/tình đôi lứa": 20,
+        "gia đình/con cái": 16,
+        "cuộc sống/đời người": 10,
+        "thiên nhiên/trăng thu": 9,
+        "quê hương/làng xóm": 5,
+        "gia đình/vợ chồng": 30,
+        "đạo lý/lòng nhân": 22,
+        "gia đình/ông bà": 5,
+        "đạo lý/ân nghĩa": 8,
+        "thiên nhiên/mùa xuân": 7,
+        "quê hương/nhớ quê": 15,
+        "cuộc sống/lao động": 6,
+        "nỗi nhớ/chia xa": 1
+      },
+      "keyword_coverage": 2271,
+      "intent_coverage": 1870
+    }
+  },
+  "hashes": {
+    "new_rejects.json": "def723dffc5d0bf17044c4dcc96954c97792b3bf13c589f864ed39348ff4f887",
+    "stages.json": "a976fb6baa3e170c02aec439badbabc659be6b0c1c5f3f76d4194f3a9e38c66b",
+    "subtopics.json": "93bc7880e02f4a8f75d1bab82d6b77276e4ef8d5891de0a900e6a9d9b2667bbe",
+    "test.json": "c56d0c8a494a04e795a80130b2d5a4e092b83a1cebfd2eea95a35f37ec70008b",
+    "topics.json": "54e63ffbc2f5314df70bc5314652bf65538ff6033536d2fca9cb11a415f95bc5",
+    "train.json": "1fdb88920a4f2524c6635a714355714d1a8ef6bf3ea7afae0d6be07cd9c508fd",
+    "val.json": "8f1d7a57bd594a25b223109b746143080e657b931740869ed8e87f8dd2f3da4b",
+    "vocab.json": "1817a3043d36cc78b8d38fb77b4302cd8e2887ac6751cd3dcc1bd929244973e5"
+  }
+}

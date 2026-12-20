@@ -1,0 +1,337 @@
+{
+  "protocol": {
+    "quick": true,
+    "prompts": [
+      [
+        "nỗi nhớ quê hương",
+        "quê hương",
+        "quê nhà",
+        [
+          "dòng sông",
+          "mái nhà"
+        ]
+      ],
+      [
+        "tình yêu xa cách",
+        "tình yêu",
+        "tình người",
+        [
+          "duyên",
+          "chờ mong"
+        ]
+      ],
+      [
+        "nhớ cha mẹ",
+        "gia đình",
+        "mẹ hiền",
+        [
+          "mẹ",
+          "cha"
+        ]
+      ],
+      [
+        "thiên nhiên mùa xuân",
+        "thiên nhiên",
+        "mùa xuân",
+        [
+          "hoa",
+          "gió"
+        ]
+      ]
+    ],
+    "seeds": [
+      101
+    ],
+    "beam_width": 8,
+    "pools": 2,
+    "semantic_backend": "embedding",
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "semantic_metrics": "same scoring encoder; descriptive proxies, not independent human quality",
+    "human_ratings": "not conducted"
+  },
+  "language_models": {
+    "vanilla_lstm": {
+      "loss": 6.252321956533785,
+      "perplexity": 519.2170254410556,
+      "accuracy": 0.14311949844848332,
+      "targets": 15791,
+      "known_loss": 6.278537488056293,
+      "known_perplexity": 533.0085621223794,
+      "known_accuracy": 0.14640150288268447,
+      "known_targets": 15437
+    },
+    "conditional_lstm": {
+      "loss": 6.277039358851561,
+      "perplexity": 532.2106442703468,
+      "accuracy": 0.14229624469634602,
+      "targets": 15791,
+      "known_loss": 6.303195928410637,
+      "known_perplexity": 546.3151070476742,
+      "known_accuracy": 0.14555937034397876,
+      "known_targets": 15437
+    },
+    "unigram": {
+      "targets": 15791,
+      "loss": 6.550840385559753,
+      "perplexity": 699.8320555113463,
+      "accuracy": 0.12298144512697105,
+      "known_targets": 15437,
+      "known_loss": 6.58386871852358,
+      "known_perplexity": 723.332292209446,
+      "known_accuracy": 0.12580164539742178
+    },
+    "bigram": {
+      "targets": 15791,
+      "loss": 6.428273431703423,
+      "perplexity": 619.104099185017,
+      "accuracy": 0.16870369197644228,
+      "known_targets": 15437,
+      "known_loss": 6.423988098957667,
+      "known_perplexity": 616.4567086418463,
+      "known_accuracy": 0.1724428321565071
+    }
+  },
+  "generation": {
+    "conditional_beam": {
+      "attempts": 4,
+      "errors": 0,
+      "form": {
+        "length": {
+          "passed": 16,
+          "total": 16,
+          "rate": 1.0
+        },
+        "tone": {
+          "passed": 56,
+          "total": 56,
+          "rate": 1.0
+        },
+        "rhyme": {
+          "passed": 12,
+          "total": 12,
+          "rate": 1.0
+        },
+        "contrast": {
+          "passed": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "strict": {
+          "passed": 4,
+          "total": 4,
+          "rate": 1.0
+        }
+      },
+      "distinct_1": 0.25,
+      "distinct_2": 0.5520833333333334,
+      "exact_train_line_copy_rate": 0.0,
+      "exact_train_pair_copy_rate": 0.0,
+      "topic_mean": 0.4368531256914139,
+      "coherence_mean": 0.6425067111849785,
+      "plan_mean": 0.4236559271812439,
+      "repeat_mean": 0.23214285714285712,
+      "lm_mean_logp_mean": -4.246389390031497
+    },
+    "conditional_sample": {
+      "attempts": 4,
+      "errors": 0,
+      "form": {
+        "length": {
+          "passed": 16,
+          "total": 16,
+          "rate": 1.0
+        },
+        "tone": {
+          "passed": 56,
+          "total": 56,
+          "rate": 1.0
+        },
+        "rhyme": {
+          "passed": 12,
+          "total": 12,
+          "rate": 1.0
+        },
+        "contrast": {
+          "passed": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "strict": {
+          "passed": 4,
+          "total": 4,
+          "rate": 1.0
+        }
+      },
+      "distinct_1": 0.6607142857142857,
+      "distinct_2": 1.0,
+      "exact_train_line_copy_rate": 0.0,
+      "exact_train_pair_copy_rate": 0.0,
+      "topic_mean": 0.41852036863565445,
+      "coherence_mean": 0.427506685256958,
+      "plan_mean": 0.3675413131713867,
+      "repeat_mean": 0.008928571428571428,
+      "lm_mean_logp_mean": -5.06076537190626
+    },
+    "planned_rerank": {
+      "attempts": 4,
+      "errors": 0,
+      "form": {
+        "length": {
+          "passed": 16,
+          "total": 16,
+          "rate": 1.0
+        },
+        "tone": {
+          "passed": 56,
+          "total": 56,
+          "rate": 1.0
+        },
+        "rhyme": {
+          "passed": 12,
+          "total": 12,
+          "rate": 1.0
+        },
+        "contrast": {
+          "passed": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "strict": {
+          "passed": 4,
+          "total": 4,
+          "rate": 1.0
+        }
+      },
+      "distinct_1": 0.21428571428571427,
+      "distinct_2": 0.5208333333333334,
+      "exact_train_line_copy_rate": 0.0,
+      "exact_train_pair_copy_rate": 0.0,
+      "topic_mean": 0.4024845249950886,
+      "coherence_mean": 0.6697088479995728,
+      "plan_mean": 0.40785999596118927,
+      "repeat_mean": 0.28273809523809523,
+      "lm_mean_logp_mean": -4.209687450528145
+    },
+    "semantic_rerank": {
+      "attempts": 4,
+      "errors": 0,
+      "form": {
+        "length": {
+          "passed": 16,
+          "total": 16,
+          "rate": 1.0
+        },
+        "tone": {
+          "passed": 56,
+          "total": 56,
+          "rate": 1.0
+        },
+        "rhyme": {
+          "passed": 12,
+          "total": 12,
+          "rate": 1.0
+        },
+        "contrast": {
+          "passed": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "strict": {
+          "passed": 4,
+          "total": 4,
+          "rate": 1.0
+        }
+      },
+      "distinct_1": 0.21428571428571427,
+      "distinct_2": 0.5208333333333334,
+      "exact_train_line_copy_rate": 0.0,
+      "exact_train_pair_copy_rate": 0.0,
+      "topic_mean": 0.4024845249950886,
+      "coherence_mean": 0.6697088778018951,
+      "plan_mean": 0.40785999596118927,
+      "repeat_mean": 0.28273809523809523,
+      "lm_mean_logp_mean": -4.209687450528145
+    },
+    "vanilla_constrained": {
+      "attempts": 4,
+      "errors": 0,
+      "form": {
+        "length": {
+          "passed": 16,
+          "total": 16,
+          "rate": 1.0
+        },
+        "tone": {
+          "passed": 56,
+          "total": 56,
+          "rate": 1.0
+        },
+        "rhyme": {
+          "passed": 12,
+          "total": 12,
+          "rate": 1.0
+        },
+        "contrast": {
+          "passed": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "strict": {
+          "passed": 4,
+          "total": 4,
+          "rate": 1.0
+        }
+      },
+      "distinct_1": 0.5803571428571429,
+      "distinct_2": 0.8541666666666666,
+      "exact_train_line_copy_rate": 0.0,
+      "exact_train_pair_copy_rate": 0.0,
+      "topic_mean": 0.4500178396701813,
+      "coherence_mean": 0.4863598719239235,
+      "plan_mean": 0.3741270378232002,
+      "repeat_mean": 0.008928571428571428,
+      "lm_mean_logp_mean": -4.9137396836653355
+    },
+    "vanilla_free": {
+      "attempts": 4,
+      "errors": 0,
+      "form": {
+        "length": {
+          "passed": 1,
+          "total": 16,
+          "rate": 0.0625
+        },
+        "tone": {
+          "passed": 10,
+          "total": 56,
+          "rate": 0.17857142857142858
+        },
+        "rhyme": {
+          "passed": 0,
+          "total": 12,
+          "rate": 0.0
+        },
+        "contrast": {
+          "passed": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "strict": {
+          "passed": 0,
+          "total": 4,
+          "rate": 0.0
+        }
+      },
+      "distinct_1": 0.7857142857142857,
+      "distinct_2": 1.0,
+      "exact_train_line_copy_rate": 0.0,
+      "exact_train_pair_copy_rate": 0.0,
+      "topic_mean": 0.5201642066240311,
+      "coherence_mean": 0.49199172109365463,
+      "plan_mean": 0.436224602162838,
+      "repeat_mean": 0.0,
+      "lm_mean_logp_mean": -3.8303123252732414
+    }
+  }
+}

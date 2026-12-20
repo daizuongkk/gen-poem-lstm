@@ -1,0 +1,152 @@
+{
+  "split": "validation",
+  "items": {
+    "M00001": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 101,
+      "text": "Quê nhà rằng một người nào\nMột rằng người có ra sao lòng nào\nMột rằng đã lại cho vào\nMột rằng có đã ra nào lòng ra",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00002": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 101,
+      "text": "Công còn đi mặt chẳng đàng\nNgười đem có bạc hai càng ra ta\nLòng tiên nào mới về là\nCó ta tiên việc mình pha lại đường\nHỏi qua có ở biết nương\nLòng nghe người ở lời đường một cho\nĐã mình ai bước lời do\nThương thân đã với là lo ra nào",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00003": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 101,
+      "text": "Quê nhà trời mới nơi nhà\nNhững như chẳng thiếp ra già hoa sau\nCon chi có biết còn nhau\nThấy rằng có chốn ngày đau đi đồng",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00004": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 101,
+      "text": "Làm trong chẳng lại hay ra\nNgười tình mình có ai mà hay đi\nHai duyên có đến lại chi\nNgười nàng ra chút cũng vi xa người",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00005": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 101,
+      "text": "Quê nhà tiên đặng lại là\nHai lòng mấy thấy là ra chi nào\nRa làm trước dám chi đào\nBao đâu cũng biết người vào ngày sao",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00006": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 101,
+      "text": "Nàng rằng một đã ra tình\nMột rằng người đã là mình lòng ra\nMột người rằng có người là\nHai rằng đã có ra mà về ra",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00007": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 101,
+      "text": "Nàng về duyên bóng con hay\nRằng nàng ai gió thấy thay đây làm\nMột chàng ở đã mà tham\nCó ra thấy tiếng người làm đường ta\nHai lòng chi thấy đã là\nXin cho thấy cũng một mà về ra\nCho rằng tình việc hay là\nAi ông ai chữ người ra thân nào",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00008": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 101,
+      "text": "Nàng rằng một đã ra tình\nMột rằng người đã là mình lòng ra\nMột người rằng có người là\nHai rằng đã có ra mà về ra\nMột cho rằng chẳng lại xa\nChẳng rằng người lại có nhà lòng chi\nMột là lại đã người đi\nHai lòng đã cũng là gì về ra",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00009": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 101,
+      "text": "Nàng rằng một có người ra\nMột rằng một đã ra mà về ra\nMột rằng rằng đã người là\nMột rằng có lại đã ra lòng nào",
+      "modes": [
+        "beam_new_rank"
+      ]
+    },
+    "M00010": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 101,
+      "text": "Rằng rằng người đã ra nào\nMột rằng một chẳng ra sao lòng mình\nMột rằng đã có người tình\nMột rằng người lại một mình mà ra",
+      "modes": [
+        "legacy_beam"
+      ]
+    },
+    "M00011": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 101,
+      "text": "Quê nhà rằng một người lòng\nMột rằng một chẳng ra trong đường nào\nMột người rằng có người vào\nMột rằng rằng có ra nào ra ai",
+      "modes": [
+        "legacy_beam"
+      ]
+    },
+    "M00012": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 101,
+      "text": "Quê nhà rằng một người mình\nMột rằng rằng một người tình nào ra\nMột rằng một có ra là\nMột rằng người có người ra lòng nào",
+      "modes": [
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00013": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 101,
+      "text": "Công còn đi mặt chẳng đàng\nNgười đem có bạc hai càng ra ta\nLòng tiên nào mới về là\nCó ta tiên việc mình pha lại đường",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00014": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 101,
+      "text": "Nàng rằng một có người ra\nMột rằng một đã ra mà về ra\nMột rằng rằng đã người là\nMột người rằng có đã ra lòng nào",
+      "modes": [
+        "legacy_rerank"
+      ]
+    },
+    "M00015": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 101,
+      "text": "Rằng rằng người đã ra nào\nMột rằng một chẳng ra sao lòng mình\nMột rằng đã có người tình\nMột rằng người lại một mình mà ra\nHai rằng có lại ra xa\nMột người rằng đã một ra tình nào\nChẳng rằng đã có người sao\nMột cho rằng lại có vào lòng ai",
+      "modes": [
+        "legacy_beam"
+      ]
+    },
+    "M00016": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 101,
+      "text": "Nàng rằng một có người ra\nMột rằng một đã ra mà về ra\nMột người rằng có ra là\nMột rằng đã lại có ra lòng nào\nMột rằng người đã người vào\nMột rằng rằng chẳng ra nào lòng đây\nMột rằng đã cũng cho mây\nMột rằng đã lại đã đây lòng nào",
+      "modes": [
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    }
+  },
+  "failures": []
+}

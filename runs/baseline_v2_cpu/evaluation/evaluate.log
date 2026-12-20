@@ -1,0 +1,6 @@
+Evaluated nỗi nhớ quê hương 101 candidates 6 errors 0
+Evaluated tình yêu xa cách 101 candidates 6 errors 0
+Evaluated nhớ cha mẹ 101 candidates 6 errors 0
+Evaluated thiên nhiên mùa xuân 101 candidates 6 errors 0
+{'vanilla_lstm': 519.22, 'conditional_lstm': 532.21, 'unigram': 699.83, 'bigram': 619.1}
+{'conditional_beam': (1.0, 0.4368531256914139), 'conditional_sample': (1.0, 0.41852036863565445), 'planned_rerank': (1.0, 0.4024845249950886), 'semantic_rerank': (1.0, 0.4024845249950886), 'vanilla_constrained': (1.0, 0.4500178396701813), 'vanilla_free': (0.0, 0.5201642066240311)}

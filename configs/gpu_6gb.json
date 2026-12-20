@@ -1,0 +1,9 @@
+{
+ "seed": 42, "model_seed": 42, "min_freq": 2, "min_tone": 5,
+ "embedding_dim": 128, "topic_dim": 32, "subtopic_dim": 24, "keyword_dim": 32, "stage_dim": 16,
+ "hidden_dim": 192, "num_layers": 2, "dropout": 0.25,
+ "batch_size": 32, "epochs": 100, "learning_rate": 0.002, "weight_decay": 0.0001,
+ "clip_norm": 1.0, "patience": 9, "min_delta": 0.001, "topic_dropout": 0.15,
+ "keyword_dropout": 0.25, "stage_dropout": 0.15, "cpu_threads": 3, "amp": true,
+ "sampling": "uniform", "genre_balance_cap": 2.0
+}

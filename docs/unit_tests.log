@@ -1,0 +1,29 @@
+test_content_hash_ignores_labels_only (test_v2.TestData.test_content_hash_ignores_labels_only) ... ok
+test_extract (test_v2.TestData.test_extract) ... ok
+test_group_leakage (test_v2.TestData.test_group_leakage) ... ok
+test_manifest (test_v2.TestData.test_manifest) ... ok
+test_near_duplicate (test_v2.TestData.test_near_duplicate) ... ok
+test_numbered_inline (test_v2.TestData.test_numbered_inline) ... ok
+test_recover_and_duplicate (test_v2.TestData.test_recover_and_duplicate) ... ok
+test_review_override (test_v2.TestData.test_review_override) ... ok
+test_topic (test_v2.TestData.test_topic) ... ok
+test_unicode (test_v2.TestData.test_unicode) ... ok
+test_beam_and_rerank (test_v2.TestModel.test_beam_and_rerank) ... ok
+test_forward_conditioning (test_v2.TestModel.test_forward_conditioning) ... ok
+test_padding (test_v2.TestModel.test_padding) ... ok
+test_vanilla_independence (test_v2.TestModel.test_vanilla_independence) ... ok
+test_abstain_ambiguous (test_v3.DataTests.test_abstain_ambiguous) ... ok
+test_keywords_train_only (test_v3.DataTests.test_keywords_train_only) ... ok
+test_locked_test_and_groups (test_v3.DataTests.test_locked_test_and_groups) ... ok
+test_topic_and_intent (test_v3.DataTests.test_topic_and_intent) ... ok
+test_conditions (test_v3.ModelTests.test_conditions) ... ok
+test_hybrid_form_and_seed (test_v3.ModelTests.test_hybrid_form_and_seed) ... ok
+test_padding_metrics (test_v3.ModelTests.test_padding_metrics) ... ok
+test_quality_warning_and_repeats (test_v3.ModelTests.test_quality_warning_and_repeats) ... ok
+test_reject_calibration_from_test (test_v3.ModelTests.test_reject_calibration_from_test) ... ok
+test_vanilla_ignores (test_v3.ModelTests.test_vanilla_ignores) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 11.627s
+
+OK

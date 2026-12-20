@@ -1,0 +1,7 @@
+{
+  "best_epoch": 5,
+  "best_val_loss": 6.235576026246884,
+  "epochs_run": 5,
+  "elapsed_s": 229.61,
+  "stop_reason": "epoch_limit"
+}

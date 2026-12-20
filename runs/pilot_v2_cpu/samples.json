@@ -1,0 +1,1936 @@
+[
+  {
+    "prompt_id": "v01",
+    "theme": "anh chị em sẻ chia khi gặp khó khăn",
+    "topic": "gia đình",
+    "subtopic": "gia đình/anh chị em",
+    "prefix": "",
+    "n_lines": 4,
+    "seed": 101,
+    "mode": "constrained_sample",
+    "text": "Công còn đi mặt chẳng đàng\nNgười đem có bạc hai càng ra ta\nLòng tiên nào mới về là\nCó ta tiên việc mình pha lại đường",
+    "lines": [
+      [
+        "công",
+        "còn",
+        "đi",
+        "mặt",
+        "chẳng",
+        "đàng"
+      ],
+      [
+        "người",
+        "đem",
+        "có",
+        "bạc",
+        "hai",
+        "càng",
+        "ra",
+        "ta"
+      ],
+      [
+        "lòng",
+        "tiên",
+        "nào",
+        "mới",
+        "về",
+        "là"
+      ],
+      [
+        "có",
+        "ta",
+        "tiên",
+        "việc",
+        "mình",
+        "pha",
+        "lại",
+        "đường"
+      ]
+    ],
+    "components": {
+      "topic": 0.3994961380958557,
+      "topic_full": 0.3994961380958557,
+      "coherence": 0.40492969865982353,
+      "adjacent_cosine": 0.4101885259151459,
+      "adjacent_overlap": 0.025641025641025644,
+      "plan": 0.3268895335495472,
+      "coverage": 0.0,
+      "novelty": 0.8928571428571429,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -5.057097926284328,
+      "repeated_bigram": 0.0,
+      "repeated_trigram": 0.0,
+      "adjacent_repeat": 0.0,
+      "duplicate_line": 0.0,
+      "repeat": 0.0
+    },
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [],
+    "error": null,
+    "hybrid_pool": null
+  },
+  {
+    "prompt_id": "v01",
+    "theme": "anh chị em sẻ chia khi gặp khó khăn",
+    "topic": "gia đình",
+    "subtopic": "gia đình/anh chị em",
+    "prefix": "",
+    "n_lines": 4,
+    "seed": 101,
+    "mode": "legacy_beam",
+    "text": "Rằng rằng người đã ra nào\nMột rằng một chẳng ra sao lòng mình\nMột rằng đã có người tình\nMột rằng người lại một mình mà ra",
+    "lines": [
+      [
+        "rằng",
+        "rằng",
+        "người",
+        "đã",
+        "ra",
+        "nào"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "chẳng",
+        "ra",
+        "sao",
+        "lòng",
+        "mình"
+      ],
+      [
+        "một",
+        "rằng",
+        "đã",
+        "có",
+        "người",
+        "tình"
+      ],
+      [
+        "một",
+        "rằng",
+        "người",
+        "lại",
+        "một",
+        "mình",
+        "mà",
+        "ra"
+      ]
+    ],
+    "components": {
+      "topic": 0.416994571685791,
+      "topic_full": 0.416994571685791,
+      "coherence": 0.5549493879079819,
+      "adjacent_cosine": 0.6260967453320821,
+      "adjacent_overlap": 0.2272727272727273,
+      "plan": 0.5636344105005264,
+      "coverage": 0.0,
+      "novelty": 0.5,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.287262425278172,
+      "repeated_bigram": 0.1111111111111111,
+      "repeated_trigram": 0.0,
+      "adjacent_repeat": 0.03571428571428571,
+      "duplicate_line": 0.0,
+      "repeat": 0.1468253968253968
+    },
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "high_repetition_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": null
+  },
+  {
+    "prompt_id": "v01",
+    "theme": "anh chị em sẻ chia khi gặp khó khăn",
+    "topic": "gia đình",
+    "subtopic": "gia đình/anh chị em",
+    "prefix": "",
+    "n_lines": 4,
+    "seed": 101,
+    "mode": "legacy_rerank",
+    "text": "Nàng rằng một có người ra\nMột rằng một đã ra mà về ra\nMột rằng rằng đã người là\nMột người rằng có đã ra lòng nào",
+    "lines": [
+      [
+        "nàng",
+        "rằng",
+        "một",
+        "có",
+        "người",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "đã",
+        "ra",
+        "mà",
+        "về",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "đã",
+        "người",
+        "là"
+      ],
+      [
+        "một",
+        "người",
+        "rằng",
+        "có",
+        "đã",
+        "ra",
+        "lòng",
+        "nào"
+      ]
+    ],
+    "components": {
+      "topic": 0.3286948502063751,
+      "topic_full": 0.3286948502063751,
+      "coherence": 0.6129849349826941,
+      "adjacent_cosine": 0.7587664524714152,
+      "adjacent_overlap": 0.38425925925925924,
+      "plan": 0.4889572635293007,
+      "coverage": 0.0,
+      "novelty": 0.42857142857142855,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.225060202858665,
+      "repeated_bigram": 0.14814814814814814,
+      "repeated_trigram": 0.038461538461538464,
+      "adjacent_repeat": 0.03571428571428571,
+      "duplicate_line": 0.0,
+      "repeat": 0.20309320309320306
+    },
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "low_topic_proxy",
+      "high_repetition_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": null
+  },
+  {
+    "prompt_id": "v01",
+    "theme": "anh chị em sẻ chia khi gặp khó khăn",
+    "topic": "gia đình",
+    "subtopic": "gia đình/anh chị em",
+    "prefix": "",
+    "n_lines": 4,
+    "seed": 101,
+    "mode": "beam_new_rank",
+    "text": "Nàng rằng một có người ra\nMột rằng một đã ra mà về ra\nMột rằng rằng đã người là\nMột rằng có lại đã ra lòng nào",
+    "lines": [
+      [
+        "nàng",
+        "rằng",
+        "một",
+        "có",
+        "người",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "đã",
+        "ra",
+        "mà",
+        "về",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "đã",
+        "người",
+        "là"
+      ],
+      [
+        "một",
+        "rằng",
+        "có",
+        "lại",
+        "đã",
+        "ra",
+        "lòng",
+        "nào"
+      ]
+    ],
+    "components": {
+      "topic": 0.37047407031059265,
+      "topic_full": 0.37047407031059265,
+      "coherence": 0.6148204013705254,
+      "adjacent_cosine": 0.7390161752700806,
+      "adjacent_overlap": 0.3361111111111111,
+      "plan": 0.46905646473169327,
+      "coverage": 0.0,
+      "novelty": 0.4642857142857143,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.22482392282197,
+      "repeated_bigram": 0.18518518518518517,
+      "repeated_trigram": 0.038461538461538464,
+      "adjacent_repeat": 0.03571428571428571,
+      "duplicate_line": 0.0,
+      "repeat": 0.2401302401302401
+    },
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "high_repetition_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": null
+  },
+  {
+    "prompt_id": "v01",
+    "theme": "anh chị em sẻ chia khi gặp khó khăn",
+    "topic": "gia đình",
+    "subtopic": "gia đình/anh chị em",
+    "prefix": "",
+    "n_lines": 4,
+    "seed": 101,
+    "mode": "hybrid_lm",
+    "text": "Nàng rằng một đã ra tình\nMột rằng người đã là mình lòng ra\nMột người rằng có người là\nHai rằng đã có ra mà về ra",
+    "lines": [
+      [
+        "nàng",
+        "rằng",
+        "một",
+        "đã",
+        "ra",
+        "tình"
+      ],
+      [
+        "một",
+        "rằng",
+        "người",
+        "đã",
+        "là",
+        "mình",
+        "lòng",
+        "ra"
+      ],
+      [
+        "một",
+        "người",
+        "rằng",
+        "có",
+        "người",
+        "là"
+      ],
+      [
+        "hai",
+        "rằng",
+        "đã",
+        "có",
+        "ra",
+        "mà",
+        "về",
+        "ra"
+      ]
+    ],
+    "components": {
+      "topic": 0.396992564201355,
+      "topic_full": 0.396992564201355,
+      "coherence": 0.6051494688899429,
+      "adjacent_cosine": 0.7326921820640564,
+      "adjacent_overlap": 0.34814814814814815,
+      "plan": 0.45097921788692474,
+      "coverage": 0.0,
+      "novelty": 0.5,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.300625887784091,
+      "repeated_bigram": 0.0,
+      "repeated_trigram": 0.0,
+      "adjacent_repeat": 0.0,
+      "duplicate_line": 0.0,
+      "repeat": 0.0
+    },
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [],
+    "error": null,
+    "hybrid_pool": {
+      "attempted_samples": 16,
+      "failed_samples": 0,
+      "beam_errors": [],
+      "unique_pool": 22,
+      "unique_beam": 6,
+      "unique_sample": 16
+    }
+  },
+  {
+    "prompt_id": "v01",
+    "theme": "anh chị em sẻ chia khi gặp khó khăn",
+    "topic": "gia đình",
+    "subtopic": "gia đình/anh chị em",
+    "prefix": "",
+    "n_lines": 4,
+    "seed": 101,
+    "mode": "hybrid_rerank",
+    "text": "Làm trong chẳng lại hay ra\nNgười tình mình có ai mà hay đi\nHai duyên có đến lại chi\nNgười nàng ra chút cũng vi xa người",
+    "lines": [
+      [
+        "làm",
+        "trong",
+        "chẳng",
+        "lại",
+        "hay",
+        "ra"
+      ],
+      [
+        "người",
+        "tình",
+        "mình",
+        "có",
+        "ai",
+        "mà",
+        "hay",
+        "đi"
+      ],
+      [
+        "hai",
+        "duyên",
+        "có",
+        "đến",
+        "lại",
+        "chi"
+      ],
+      [
+        "người",
+        "nàng",
+        "ra",
+        "chút",
+        "cũng",
+        "vi",
+        "xa",
+        "người"
+      ]
+    ],
+    "components": {
+      "topic": 0.5387927293777466,
+      "topic_full": 0.5387927293777466,
+      "coherence": 0.5380343754067379,
+      "adjacent_cosine": 0.5521931747595469,
+      "adjacent_overlap": 0.05128205128205129,
+      "plan": 0.41589219123125076,
+      "coverage": 0.0,
+      "novelty": 0.7857142857142857,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.844067197857481,
+      "repeated_bigram": 0.0,
+      "repeated_trigram": 0.0,
+      "adjacent_repeat": 0.0,
+      "duplicate_line": 0.0,
+      "repeat": 0.0
+    },
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [],
+    "error": null,
+    "hybrid_pool": {
+      "attempted_samples": 16,
+      "failed_samples": 0,
+      "beam_errors": [],
+      "unique_pool": 22,
+      "unique_beam": 6,
+      "unique_sample": 16
+    }
+  },
+  {
+    "prompt_id": "v02",
+    "theme": "người xa quê nhớ bến sông tuổi thơ",
+    "topic": "quê hương",
+    "subtopic": "quê hương/nhớ quê",
+    "prefix": "quê nhà",
+    "n_lines": 4,
+    "seed": 101,
+    "mode": "constrained_sample",
+    "text": "Quê nhà trời mới nơi nhà\nNhững như chẳng thiếp ra già hoa sau\nCon chi có biết còn nhau\nThấy rằng có chốn ngày đau đi đồng",
+    "lines": [
+      [
+        "quê",
+        "nhà",
+        "trời",
+        "mới",
+        "nơi",
+        "nhà"
+      ],
+      [
+        "những",
+        "như",
+        "chẳng",
+        "thiếp",
+        "ra",
+        "già",
+        "hoa",
+        "sau"
+      ],
+      [
+        "con",
+        "chi",
+        "có",
+        "biết",
+        "còn",
+        "nhau"
+      ],
+      [
+        "thấy",
+        "rằng",
+        "có",
+        "chốn",
+        "ngày",
+        "đau",
+        "đi",
+        "đồng"
+      ]
+    ],
+    "components": {
+      "topic": 0.3376319706439972,
+      "topic_full": 0.3783411681652069,
+      "coherence": 0.308392952904742,
+      "adjacent_cosine": 0.3123980561892192,
+      "adjacent_overlap": 0.025641025641025644,
+      "plan": 0.34009672328829765,
+      "coverage": 0.0,
+      "novelty": 0.9285714285714286,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.971955330141129,
+      "repeated_bigram": 0.0,
+      "repeated_trigram": 0.0,
+      "adjacent_repeat": 0.0,
+      "duplicate_line": 0.0,
+      "repeat": 0.0
+    },
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "low_topic_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": null
+  },
+  {
+    "prompt_id": "v02",
+    "theme": "người xa quê nhớ bến sông tuổi thơ",
+    "topic": "quê hương",
+    "subtopic": "quê hương/nhớ quê",
+    "prefix": "quê nhà",
+    "n_lines": 4,
+    "seed": 101,
+    "mode": "legacy_beam",
+    "text": "Quê nhà rằng một người lòng\nMột rằng một chẳng ra trong đường nào\nMột người rằng có người vào\nMột rằng rằng có ra nào ra ai",
+    "lines": [
+      [
+        "quê",
+        "nhà",
+        "rằng",
+        "một",
+        "người",
+        "lòng"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "chẳng",
+        "ra",
+        "trong",
+        "đường",
+        "nào"
+      ],
+      [
+        "một",
+        "người",
+        "rằng",
+        "có",
+        "người",
+        "vào"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "có",
+        "ra",
+        "nào",
+        "ra",
+        "ai"
+      ]
+    ],
+    "components": {
+      "topic": 0.20946639776229858,
+      "topic_full": 0.24834977090358734,
+      "coherence": 0.4945402765899528,
+      "adjacent_cosine": 0.5703187386194865,
+      "adjacent_overlap": 0.2657407407407408,
+      "plan": 0.30185702443122864,
+      "coverage": 0.0,
+      "novelty": 0.5,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.231302568989415,
+      "repeated_bigram": 0.14814814814814814,
+      "repeated_trigram": 0.0,
+      "adjacent_repeat": 0.03571428571428571,
+      "duplicate_line": 0.0,
+      "repeat": 0.18386243386243384
+    },
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "low_topic_proxy",
+      "high_repetition_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": null
+  },
+  {
+    "prompt_id": "v02",
+    "theme": "người xa quê nhớ bến sông tuổi thơ",
+    "topic": "quê hương",
+    "subtopic": "quê hương/nhớ quê",
+    "prefix": "quê nhà",
+    "n_lines": 4,
+    "seed": 101,
+    "mode": "legacy_rerank",
+    "text": "Quê nhà rằng một người mình\nMột rằng rằng một người tình nào ra\nMột rằng một có ra là\nMột rằng người có người ra lòng nào",
+    "lines": [
+      [
+        "quê",
+        "nhà",
+        "rằng",
+        "một",
+        "người",
+        "mình"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "một",
+        "người",
+        "tình",
+        "nào",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "có",
+        "ra",
+        "là"
+      ],
+      [
+        "một",
+        "rằng",
+        "người",
+        "có",
+        "người",
+        "ra",
+        "lòng",
+        "nào"
+      ]
+    ],
+    "components": {
+      "topic": 0.11285831034183502,
+      "topic_full": 0.15517187118530273,
+      "coherence": 0.6054095084231997,
+      "adjacent_cosine": 0.7734509309132894,
+      "adjacent_overlap": 0.43452380952380953,
+      "plan": 0.2983615919947624,
+      "coverage": 0.0,
+      "novelty": 0.42857142857142855,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.114704993463332,
+      "repeated_bigram": 0.18518518518518517,
+      "repeated_trigram": 0.038461538461538464,
+      "adjacent_repeat": 0.03571428571428571,
+      "duplicate_line": 0.0,
+      "repeat": 0.2401302401302401
+    },
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "low_topic_proxy",
+      "high_repetition_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": null
+  },
+  {
+    "prompt_id": "v02",
+    "theme": "người xa quê nhớ bến sông tuổi thơ",
+    "topic": "quê hương",
+    "subtopic": "quê hương/nhớ quê",
+    "prefix": "quê nhà",
+    "n_lines": 4,
+    "seed": 101,
+    "mode": "beam_new_rank",
+    "text": "Quê nhà rằng một người mình\nMột rằng rằng một người tình nào ra\nMột rằng một có ra là\nMột rằng người có người ra lòng nào",
+    "lines": [
+      [
+        "quê",
+        "nhà",
+        "rằng",
+        "một",
+        "người",
+        "mình"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "một",
+        "người",
+        "tình",
+        "nào",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "có",
+        "ra",
+        "là"
+      ],
+      [
+        "một",
+        "rằng",
+        "người",
+        "có",
+        "người",
+        "ra",
+        "lòng",
+        "nào"
+      ]
+    ],
+    "components": {
+      "topic": 0.11285831034183502,
+      "topic_full": 0.15517187118530273,
+      "coherence": 0.6054095084231997,
+      "adjacent_cosine": 0.7734509309132894,
+      "adjacent_overlap": 0.43452380952380953,
+      "plan": 0.2983615919947624,
+      "coverage": 0.0,
+      "novelty": 0.42857142857142855,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.114704993463332,
+      "repeated_bigram": 0.18518518518518517,
+      "repeated_trigram": 0.038461538461538464,
+      "adjacent_repeat": 0.03571428571428571,
+      "duplicate_line": 0.0,
+      "repeat": 0.2401302401302401
+    },
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "low_topic_proxy",
+      "high_repetition_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": null
+  },
+  {
+    "prompt_id": "v02",
+    "theme": "người xa quê nhớ bến sông tuổi thơ",
+    "topic": "quê hương",
+    "subtopic": "quê hương/nhớ quê",
+    "prefix": "quê nhà",
+    "n_lines": 4,
+    "seed": 101,
+    "mode": "hybrid_lm",
+    "text": "Quê nhà rằng một người nào\nMột rằng người có ra sao lòng nào\nMột rằng đã lại cho vào\nMột rằng có đã ra nào lòng ra",
+    "lines": [
+      [
+        "quê",
+        "nhà",
+        "rằng",
+        "một",
+        "người",
+        "nào"
+      ],
+      [
+        "một",
+        "rằng",
+        "người",
+        "có",
+        "ra",
+        "sao",
+        "lòng",
+        "nào"
+      ],
+      [
+        "một",
+        "rằng",
+        "đã",
+        "lại",
+        "cho",
+        "vào"
+      ],
+      [
+        "một",
+        "rằng",
+        "có",
+        "đã",
+        "ra",
+        "nào",
+        "lòng",
+        "ra"
+      ]
+    ],
+    "components": {
+      "topic": 0.20332375168800354,
+      "topic_full": 0.24676644802093506,
+      "coherence": 0.5737427608834372,
+      "adjacent_cosine": 0.6839317679405212,
+      "adjacent_overlap": 0.3222222222222222,
+      "plan": 0.35633010417222977,
+      "coverage": 0.0,
+      "novelty": 0.5,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.2324558381111395,
+      "repeated_bigram": 0.1111111111111111,
+      "repeated_trigram": 0.038461538461538464,
+      "adjacent_repeat": 0.0,
+      "duplicate_line": 0.0,
+      "repeat": 0.13034188034188032
+    },
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "low_topic_proxy",
+      "high_repetition_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": {
+      "attempted_samples": 16,
+      "failed_samples": 0,
+      "beam_errors": [],
+      "unique_pool": 22,
+      "unique_beam": 6,
+      "unique_sample": 16
+    }
+  },
+  {
+    "prompt_id": "v02",
+    "theme": "người xa quê nhớ bến sông tuổi thơ",
+    "topic": "quê hương",
+    "subtopic": "quê hương/nhớ quê",
+    "prefix": "quê nhà",
+    "n_lines": 4,
+    "seed": 101,
+    "mode": "hybrid_rerank",
+    "text": "Quê nhà tiên đặng lại là\nHai lòng mấy thấy là ra chi nào\nRa làm trước dám chi đào\nBao đâu cũng biết người vào ngày sao",
+    "lines": [
+      [
+        "quê",
+        "nhà",
+        "tiên",
+        "đặng",
+        "lại",
+        "là"
+      ],
+      [
+        "hai",
+        "lòng",
+        "mấy",
+        "thấy",
+        "là",
+        "ra",
+        "chi",
+        "nào"
+      ],
+      [
+        "ra",
+        "làm",
+        "trước",
+        "dám",
+        "chi",
+        "đào"
+      ],
+      [
+        "bao",
+        "đâu",
+        "cũng",
+        "biết",
+        "người",
+        "vào",
+        "ngày",
+        "sao"
+      ]
+    ],
+    "components": {
+      "topic": 0.20081022381782532,
+      "topic_full": 0.25686800479888916,
+      "coherence": 0.606065898130237,
+      "adjacent_cosine": 0.633250912030538,
+      "adjacent_overlap": 0.08585858585858586,
+      "plan": 0.33067259937524796,
+      "coverage": 0.0,
+      "novelty": 0.8928571428571429,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.8360462803994455,
+      "repeated_bigram": 0.0,
+      "repeated_trigram": 0.0,
+      "adjacent_repeat": 0.0,
+      "duplicate_line": 0.0,
+      "repeat": 0.0
+    },
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "low_topic_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": {
+      "attempted_samples": 16,
+      "failed_samples": 0,
+      "beam_errors": [],
+      "unique_pool": 22,
+      "unique_beam": 6,
+      "unique_sample": 16
+    }
+  },
+  {
+    "prompt_id": "v03",
+    "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+    "topic": "gia đình",
+    "subtopic": "gia đình/cha mẹ",
+    "prefix": "",
+    "n_lines": 8,
+    "seed": 101,
+    "mode": "constrained_sample",
+    "text": "Công còn đi mặt chẳng đàng\nNgười đem có bạc hai càng ra ta\nLòng tiên nào mới về là\nCó ta tiên việc mình pha lại đường\nHỏi qua có ở biết nương\nLòng nghe người ở lời đường một cho\nĐã mình ai bước lời do\nThương thân đã với là lo ra nào",
+    "lines": [
+      [
+        "công",
+        "còn",
+        "đi",
+        "mặt",
+        "chẳng",
+        "đàng"
+      ],
+      [
+        "người",
+        "đem",
+        "có",
+        "bạc",
+        "hai",
+        "càng",
+        "ra",
+        "ta"
+      ],
+      [
+        "lòng",
+        "tiên",
+        "nào",
+        "mới",
+        "về",
+        "là"
+      ],
+      [
+        "có",
+        "ta",
+        "tiên",
+        "việc",
+        "mình",
+        "pha",
+        "lại",
+        "đường"
+      ],
+      [
+        "hỏi",
+        "qua",
+        "có",
+        "ở",
+        "biết",
+        "nương"
+      ],
+      [
+        "lòng",
+        "nghe",
+        "người",
+        "ở",
+        "lời",
+        "đường",
+        "một",
+        "cho"
+      ],
+      [
+        "đã",
+        "mình",
+        "ai",
+        "bước",
+        "lời",
+        "do"
+      ],
+      [
+        "thương",
+        "thân",
+        "đã",
+        "với",
+        "là",
+        "lo",
+        "ra",
+        "nào"
+      ]
+    ],
+    "components": {
+      "topic": 0.32297104597091675,
+      "topic_full": 0.32297104597091675,
+      "coherence": 0.48217576002962365,
+      "adjacent_cosine": 0.4957965442112514,
+      "adjacent_overlap": 0.05494505494505495,
+      "plan": 0.3774654660373926,
+      "coverage": 0.0,
+      "novelty": 0.75,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -5.1111328125,
+      "repeated_bigram": 0.0,
+      "repeated_trigram": 0.0,
+      "adjacent_repeat": 0.0,
+      "duplicate_line": 0.0,
+      "repeat": 0.0
+    },
+    "form": {
+      "length": {
+        "passed": 8,
+        "total": 8
+      },
+      "tone": {
+        "passed": 28,
+        "total": 28
+      },
+      "rhyme": {
+        "passed": 7,
+        "total": 7
+      },
+      "contrast": {
+        "passed": 4,
+        "total": 4
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "low_topic_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": null
+  },
+  {
+    "prompt_id": "v03",
+    "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+    "topic": "gia đình",
+    "subtopic": "gia đình/cha mẹ",
+    "prefix": "",
+    "n_lines": 8,
+    "seed": 101,
+    "mode": "legacy_beam",
+    "text": "Rằng rằng người đã ra nào\nMột rằng một chẳng ra sao lòng mình\nMột rằng đã có người tình\nMột rằng người lại một mình mà ra\nHai rằng có lại ra xa\nMột người rằng đã một ra tình nào\nChẳng rằng đã có người sao\nMột cho rằng lại có vào lòng ai",
+    "lines": [
+      [
+        "rằng",
+        "rằng",
+        "người",
+        "đã",
+        "ra",
+        "nào"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "chẳng",
+        "ra",
+        "sao",
+        "lòng",
+        "mình"
+      ],
+      [
+        "một",
+        "rằng",
+        "đã",
+        "có",
+        "người",
+        "tình"
+      ],
+      [
+        "một",
+        "rằng",
+        "người",
+        "lại",
+        "một",
+        "mình",
+        "mà",
+        "ra"
+      ],
+      [
+        "hai",
+        "rằng",
+        "có",
+        "lại",
+        "ra",
+        "xa"
+      ],
+      [
+        "một",
+        "người",
+        "rằng",
+        "đã",
+        "một",
+        "ra",
+        "tình",
+        "nào"
+      ],
+      [
+        "chẳng",
+        "rằng",
+        "đã",
+        "có",
+        "người",
+        "sao"
+      ],
+      [
+        "một",
+        "cho",
+        "rằng",
+        "lại",
+        "có",
+        "vào",
+        "lòng",
+        "ai"
+      ]
+    ],
+    "components": {
+      "topic": 0.17376121878623962,
+      "topic_full": 0.17376121878623962,
+      "coherence": 0.5693013177621342,
+      "adjacent_cosine": 0.6443341714995248,
+      "adjacent_overlap": 0.23290043290043294,
+      "plan": 0.3449488040059805,
+      "coverage": 0.0,
+      "novelty": 0.3392857142857143,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.366106708233173,
+      "repeated_bigram": 0.12727272727272726,
+      "repeated_trigram": 0.037037037037037035,
+      "adjacent_repeat": 0.017857142857142856,
+      "duplicate_line": 0.0,
+      "repeat": 0.16364838864838863
+    },
+    "form": {
+      "length": {
+        "passed": 8,
+        "total": 8
+      },
+      "tone": {
+        "passed": 28,
+        "total": 28
+      },
+      "rhyme": {
+        "passed": 7,
+        "total": 7
+      },
+      "contrast": {
+        "passed": 4,
+        "total": 4
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "low_topic_proxy",
+      "high_repetition_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": null
+  },
+  {
+    "prompt_id": "v03",
+    "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+    "topic": "gia đình",
+    "subtopic": "gia đình/cha mẹ",
+    "prefix": "",
+    "n_lines": 8,
+    "seed": 101,
+    "mode": "legacy_rerank",
+    "text": "Nàng rằng một có người ra\nMột rằng một đã ra mà về ra\nMột người rằng có ra là\nMột rằng đã lại có ra lòng nào\nMột rằng người đã người vào\nMột rằng rằng chẳng ra nào lòng đây\nMột rằng đã cũng cho mây\nMột rằng đã lại đã đây lòng nào",
+    "lines": [
+      [
+        "nàng",
+        "rằng",
+        "một",
+        "có",
+        "người",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "đã",
+        "ra",
+        "mà",
+        "về",
+        "ra"
+      ],
+      [
+        "một",
+        "người",
+        "rằng",
+        "có",
+        "ra",
+        "là"
+      ],
+      [
+        "một",
+        "rằng",
+        "đã",
+        "lại",
+        "có",
+        "ra",
+        "lòng",
+        "nào"
+      ],
+      [
+        "một",
+        "rằng",
+        "người",
+        "đã",
+        "người",
+        "vào"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "chẳng",
+        "ra",
+        "nào",
+        "lòng",
+        "đây"
+      ],
+      [
+        "một",
+        "rằng",
+        "đã",
+        "cũng",
+        "cho",
+        "mây"
+      ],
+      [
+        "một",
+        "rằng",
+        "đã",
+        "lại",
+        "đã",
+        "đây",
+        "lòng",
+        "nào"
+      ]
+    ],
+    "components": {
+      "topic": 0.2965031564235687,
+      "topic_full": 0.2965031564235687,
+      "coherence": 0.5203831443612635,
+      "adjacent_cosine": 0.6095766041960035,
+      "adjacent_overlap": 0.29264069264069265,
+      "plan": 0.32875924184918404,
+      "coverage": 0.0,
+      "novelty": 0.3392857142857143,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.313481257512019,
+      "repeated_bigram": 0.21818181818181817,
+      "repeated_trigram": 0.05555555555555555,
+      "adjacent_repeat": 0.017857142857142856,
+      "duplicate_line": 0.0,
+      "repeat": 0.2638167388167388
+    },
+    "form": {
+      "length": {
+        "passed": 8,
+        "total": 8
+      },
+      "tone": {
+        "passed": 28,
+        "total": 28
+      },
+      "rhyme": {
+        "passed": 7,
+        "total": 7
+      },
+      "contrast": {
+        "passed": 4,
+        "total": 4
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "low_topic_proxy",
+      "high_repetition_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": null
+  },
+  {
+    "prompt_id": "v03",
+    "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+    "topic": "gia đình",
+    "subtopic": "gia đình/cha mẹ",
+    "prefix": "",
+    "n_lines": 8,
+    "seed": 101,
+    "mode": "beam_new_rank",
+    "text": "Nàng rằng một có người ra\nMột rằng một đã ra mà về ra\nMột người rằng có ra là\nMột rằng đã lại có ra lòng nào\nMột rằng người đã người vào\nMột rằng rằng chẳng ra nào lòng đây\nMột rằng đã cũng cho mây\nMột rằng đã lại đã đây lòng nào",
+    "lines": [
+      [
+        "nàng",
+        "rằng",
+        "một",
+        "có",
+        "người",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "đã",
+        "ra",
+        "mà",
+        "về",
+        "ra"
+      ],
+      [
+        "một",
+        "người",
+        "rằng",
+        "có",
+        "ra",
+        "là"
+      ],
+      [
+        "một",
+        "rằng",
+        "đã",
+        "lại",
+        "có",
+        "ra",
+        "lòng",
+        "nào"
+      ],
+      [
+        "một",
+        "rằng",
+        "người",
+        "đã",
+        "người",
+        "vào"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "chẳng",
+        "ra",
+        "nào",
+        "lòng",
+        "đây"
+      ],
+      [
+        "một",
+        "rằng",
+        "đã",
+        "cũng",
+        "cho",
+        "mây"
+      ],
+      [
+        "một",
+        "rằng",
+        "đã",
+        "lại",
+        "đã",
+        "đây",
+        "lòng",
+        "nào"
+      ]
+    ],
+    "components": {
+      "topic": 0.2965031564235687,
+      "topic_full": 0.2965031564235687,
+      "coherence": 0.5203831443612635,
+      "adjacent_cosine": 0.6095766041960035,
+      "adjacent_overlap": 0.29264069264069265,
+      "plan": 0.32875924184918404,
+      "coverage": 0.0,
+      "novelty": 0.3392857142857143,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.313481257512019,
+      "repeated_bigram": 0.21818181818181817,
+      "repeated_trigram": 0.05555555555555555,
+      "adjacent_repeat": 0.017857142857142856,
+      "duplicate_line": 0.0,
+      "repeat": 0.2638167388167388
+    },
+    "form": {
+      "length": {
+        "passed": 8,
+        "total": 8
+      },
+      "tone": {
+        "passed": 28,
+        "total": 28
+      },
+      "rhyme": {
+        "passed": 7,
+        "total": 7
+      },
+      "contrast": {
+        "passed": 4,
+        "total": 4
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "low_topic_proxy",
+      "high_repetition_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": null
+  },
+  {
+    "prompt_id": "v03",
+    "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+    "topic": "gia đình",
+    "subtopic": "gia đình/cha mẹ",
+    "prefix": "",
+    "n_lines": 8,
+    "seed": 101,
+    "mode": "hybrid_lm",
+    "text": "Nàng rằng một đã ra tình\nMột rằng người đã là mình lòng ra\nMột người rằng có người là\nHai rằng đã có ra mà về ra\nMột cho rằng chẳng lại xa\nChẳng rằng người lại có nhà lòng chi\nMột là lại đã người đi\nHai lòng đã cũng là gì về ra",
+    "lines": [
+      [
+        "nàng",
+        "rằng",
+        "một",
+        "đã",
+        "ra",
+        "tình"
+      ],
+      [
+        "một",
+        "rằng",
+        "người",
+        "đã",
+        "là",
+        "mình",
+        "lòng",
+        "ra"
+      ],
+      [
+        "một",
+        "người",
+        "rằng",
+        "có",
+        "người",
+        "là"
+      ],
+      [
+        "hai",
+        "rằng",
+        "đã",
+        "có",
+        "ra",
+        "mà",
+        "về",
+        "ra"
+      ],
+      [
+        "một",
+        "cho",
+        "rằng",
+        "chẳng",
+        "lại",
+        "xa"
+      ],
+      [
+        "chẳng",
+        "rằng",
+        "người",
+        "lại",
+        "có",
+        "nhà",
+        "lòng",
+        "chi"
+      ],
+      [
+        "một",
+        "là",
+        "lại",
+        "đã",
+        "người",
+        "đi"
+      ],
+      [
+        "hai",
+        "lòng",
+        "đã",
+        "cũng",
+        "là",
+        "gì",
+        "về",
+        "ra"
+      ]
+    ],
+    "components": {
+      "topic": 0.2915702164173126,
+      "topic_full": 0.2915702164173126,
+      "coherence": 0.5855423332252863,
+      "adjacent_cosine": 0.6683095267840794,
+      "adjacent_overlap": 0.2476911976911977,
+      "plan": 0.35810794681310654,
+      "coverage": 0.0,
+      "novelty": 0.4107142857142857,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.3946890024038465,
+      "repeated_bigram": 0.05454545454545454,
+      "repeated_trigram": 0.0,
+      "adjacent_repeat": 0.0,
+      "duplicate_line": 0.0,
+      "repeat": 0.05454545454545454
+    },
+    "form": {
+      "length": {
+        "passed": 8,
+        "total": 8
+      },
+      "tone": {
+        "passed": 28,
+        "total": 28
+      },
+      "rhyme": {
+        "passed": 7,
+        "total": 7
+      },
+      "contrast": {
+        "passed": 4,
+        "total": 4
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "low_topic_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": {
+      "attempted_samples": 16,
+      "failed_samples": 0,
+      "beam_errors": [],
+      "unique_pool": 22,
+      "unique_beam": 6,
+      "unique_sample": 16
+    }
+  },
+  {
+    "prompt_id": "v03",
+    "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+    "topic": "gia đình",
+    "subtopic": "gia đình/cha mẹ",
+    "prefix": "",
+    "n_lines": 8,
+    "seed": 101,
+    "mode": "hybrid_rerank",
+    "text": "Nàng về duyên bóng con hay\nRằng nàng ai gió thấy thay đây làm\nMột chàng ở đã mà tham\nCó ra thấy tiếng người làm đường ta\nHai lòng chi thấy đã là\nXin cho thấy cũng một mà về ra\nCho rằng tình việc hay là\nAi ông ai chữ người ra thân nào",
+    "lines": [
+      [
+        "nàng",
+        "về",
+        "duyên",
+        "bóng",
+        "con",
+        "hay"
+      ],
+      [
+        "rằng",
+        "nàng",
+        "ai",
+        "gió",
+        "thấy",
+        "thay",
+        "đây",
+        "làm"
+      ],
+      [
+        "một",
+        "chàng",
+        "ở",
+        "đã",
+        "mà",
+        "tham"
+      ],
+      [
+        "có",
+        "ra",
+        "thấy",
+        "tiếng",
+        "người",
+        "làm",
+        "đường",
+        "ta"
+      ],
+      [
+        "hai",
+        "lòng",
+        "chi",
+        "thấy",
+        "đã",
+        "là"
+      ],
+      [
+        "xin",
+        "cho",
+        "thấy",
+        "cũng",
+        "một",
+        "mà",
+        "về",
+        "ra"
+      ],
+      [
+        "cho",
+        "rằng",
+        "tình",
+        "việc",
+        "hay",
+        "là"
+      ],
+      [
+        "ai",
+        "ông",
+        "ai",
+        "chữ",
+        "người",
+        "ra",
+        "thân",
+        "nào"
+      ]
+    ],
+    "components": {
+      "topic": 0.34567272663116455,
+      "topic_full": 0.34567272663116455,
+      "coherence": 0.6044227671772944,
+      "adjacent_cosine": 0.6180053012711662,
+      "adjacent_overlap": 0.04395604395604396,
+      "plan": 0.40861446037888527,
+      "coverage": 0.0,
+      "novelty": 0.6785714285714286,
+      "fragment": 0.0,
+      "raw_lm_mean_logp": -4.896793306790865,
+      "repeated_bigram": 0.0,
+      "repeated_trigram": 0.0,
+      "adjacent_repeat": 0.0,
+      "duplicate_line": 0.0,
+      "repeat": 0.0
+    },
+    "form": {
+      "length": {
+        "passed": 8,
+        "total": 8
+      },
+      "tone": {
+        "passed": 28,
+        "total": 28
+      },
+      "rhyme": {
+        "passed": 7,
+        "total": 7
+      },
+      "contrast": {
+        "passed": 4,
+        "total": 4
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "warnings": [
+      "low_topic_proxy"
+    ],
+    "error": null,
+    "hybrid_pool": {
+      "attempted_samples": 16,
+      "failed_samples": 0,
+      "beam_errors": [],
+      "unique_pool": 22,
+      "unique_beam": 6,
+      "unique_sample": 16
+    }
+  }
+]

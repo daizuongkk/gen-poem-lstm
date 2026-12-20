@@ -1,0 +1,449 @@
+{
+  "train_reserved_groups": [
+    "cadao_02"
+  ],
+  "seed": 42,
+  "min_freq": 2,
+  "min_tone": 5,
+  "source_count": 51,
+  "groups": 28,
+  "pairs_pre_dedup": 9732,
+  "unique_pairs": 9711,
+  "exact_duplicates": 10,
+  "near_duplicates": 11,
+  "embedding_labeling": {
+    "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "min_score": 0.45,
+    "margin": 0.08,
+    "status": "weak_unreviewed",
+    "reused": 1917
+  },
+  "vocab_size": 3024,
+  "manifest_sha256": "d63f8a13da9a45aee81d2789a584237d758f2d3d4cfb5df013764edf3172c2a6",
+  "source_stats": {
+    "kieu_1872": {
+      "raw_nonempty_lines": 3258,
+      "accepted_pairs_pre_dedup": 1623,
+      "reject_records": 12,
+      "group": "truyen_kieu"
+    },
+    "luc_van_tien_i": {
+      "raw_nonempty_lines": 286,
+      "accepted_pairs_pre_dedup": 142,
+      "reject_records": 1,
+      "group": "nguyen_dinh_chieu"
+    },
+    "luc_van_tien_ii": {
+      "raw_nonempty_lines": 978,
+      "accepted_pairs_pre_dedup": 488,
+      "reject_records": 2,
+      "group": "nguyen_dinh_chieu"
+    },
+    "luc_van_tien_iii": {
+      "raw_nonempty_lines": 400,
+      "accepted_pairs_pre_dedup": 200,
+      "reject_records": 0,
+      "group": "nguyen_dinh_chieu"
+    },
+    "luc_van_tien_iv": {
+      "raw_nonempty_lines": 418,
+      "accepted_pairs_pre_dedup": 209,
+      "reject_records": 0,
+      "group": "nguyen_dinh_chieu"
+    },
+    "nhi_do_mai_i": {
+      "raw_nonempty_lines": 474,
+      "accepted_pairs_pre_dedup": 237,
+      "reject_records": 0,
+      "group": "nhi_do_mai"
+    },
+    "nhi_do_mai_ii": {
+      "raw_nonempty_lines": 404,
+      "accepted_pairs_pre_dedup": 202,
+      "reject_records": 0,
+      "group": "nhi_do_mai"
+    },
+    "nhi_do_mai_iii": {
+      "raw_nonempty_lines": 1098,
+      "accepted_pairs_pre_dedup": 547,
+      "reject_records": 4,
+      "group": "nhi_do_mai"
+    },
+    "nhi_do_mai_iv": {
+      "raw_nonempty_lines": 842,
+      "accepted_pairs_pre_dedup": 421,
+      "reject_records": 0,
+      "group": "nhi_do_mai"
+    },
+    "quan_am_thi_kinh_i": {
+      "raw_nonempty_lines": 223,
+      "accepted_pairs_pre_dedup": 111,
+      "reject_records": 1,
+      "group": "quan_am_thi_kinh"
+    },
+    "quan_am_thi_kinh_ii": {
+      "raw_nonempty_lines": 146,
+      "accepted_pairs_pre_dedup": 71,
+      "reject_records": 4,
+      "group": "quan_am_thi_kinh"
+    },
+    "quan_am_thi_kinh_iii": {
+      "raw_nonempty_lines": 214,
+      "accepted_pairs_pre_dedup": 106,
+      "reject_records": 2,
+      "group": "quan_am_thi_kinh"
+    },
+    "quan_am_thi_kinh_iv": {
+      "raw_nonempty_lines": 108,
+      "accepted_pairs_pre_dedup": 54,
+      "reject_records": 0,
+      "group": "quan_am_thi_kinh"
+    },
+    "quan_am_thi_kinh_v": {
+      "raw_nonempty_lines": 96,
+      "accepted_pairs_pre_dedup": 48,
+      "reject_records": 0,
+      "group": "quan_am_thi_kinh"
+    },
+    "bich_cau_i": {
+      "raw_nonempty_lines": 272,
+      "accepted_pairs_pre_dedup": 136,
+      "reject_records": 0,
+      "group": "bich_cau"
+    },
+    "bich_cau_ii": {
+      "raw_nonempty_lines": 156,
+      "accepted_pairs_pre_dedup": 78,
+      "reject_records": 0,
+      "group": "bich_cau"
+    },
+    "bich_cau_iii": {
+      "raw_nonempty_lines": 130,
+      "accepted_pairs_pre_dedup": 65,
+      "reject_records": 0,
+      "group": "bich_cau"
+    },
+    "bich_cau_iv": {
+      "raw_nonempty_lines": 90,
+      "accepted_pairs_pre_dedup": 45,
+      "reject_records": 0,
+      "group": "bich_cau"
+    },
+    "hoa_tien_i": {
+      "raw_nonempty_lines": 814,
+      "accepted_pairs_pre_dedup": 406,
+      "reject_records": 2,
+      "group": "hoa_tien"
+    },
+    "hoa_tien_ii": {
+      "raw_nonempty_lines": 298,
+      "accepted_pairs_pre_dedup": 149,
+      "reject_records": 0,
+      "group": "hoa_tien"
+    },
+    "hoa_tien_iii": {
+      "raw_nonempty_lines": 411,
+      "accepted_pairs_pre_dedup": 203,
+      "reject_records": 5,
+      "group": "hoa_tien"
+    },
+    "hoa_tien_iv": {
+      "raw_nonempty_lines": 301,
+      "accepted_pairs_pre_dedup": 149,
+      "reject_records": 3,
+      "group": "hoa_tien"
+    },
+    "phan_tran_i": {
+      "raw_nonempty_lines": 150,
+      "accepted_pairs_pre_dedup": 75,
+      "reject_records": 0,
+      "group": "phan_tran"
+    },
+    "phan_tran_ii": {
+      "raw_nonempty_lines": 152,
+      "accepted_pairs_pre_dedup": 75,
+      "reject_records": 2,
+      "group": "phan_tran"
+    },
+    "phan_tran_iii": {
+      "raw_nonempty_lines": 466,
+      "accepted_pairs_pre_dedup": 233,
+      "reject_records": 0,
+      "group": "phan_tran"
+    },
+    "phan_tran_iv": {
+      "raw_nonempty_lines": 172,
+      "accepted_pairs_pre_dedup": 86,
+      "reject_records": 0,
+      "group": "phan_tran"
+    },
+    "trinh_thu_i": {
+      "raw_nonempty_lines": 526,
+      "accepted_pairs_pre_dedup": 262,
+      "reject_records": 2,
+      "group": "trinh_thu"
+    },
+    "trinh_thu_ii": {
+      "raw_nonempty_lines": 210,
+      "accepted_pairs_pre_dedup": 96,
+      "reject_records": 18,
+      "group": "trinh_thu"
+    },
+    "trinh_thu_iii": {
+      "raw_nonempty_lines": 132,
+      "accepted_pairs_pre_dedup": 66,
+      "reject_records": 0,
+      "group": "trinh_thu"
+    },
+    "duong_tu_ha_mau": {
+      "raw_nonempty_lines": 3619,
+      "accepted_pairs_pre_dedup": 1593,
+      "reject_records": 410,
+      "group": "nguyen_dinh_chieu"
+    },
+    "mai_dinh": {
+      "raw_nonempty_lines": 300,
+      "accepted_pairs_pre_dedup": 141,
+      "reject_records": 18,
+      "group": "mai_dinh"
+    },
+    "nu_tu_tai": {
+      "raw_nonempty_lines": 922,
+      "accepted_pairs_pre_dedup": 459,
+      "reject_records": 3,
+      "group": "nu_tu_tai"
+    },
+    "tre_coc": {
+      "raw_nonempty_lines": 406,
+      "accepted_pairs_pre_dedup": 197,
+      "reject_records": 12,
+      "group": "tre_coc"
+    },
+    "cadao_01": {
+      "raw_nonempty_lines": 14,
+      "accepted_pairs_pre_dedup": 4,
+      "reject_records": 6,
+      "group": "cadao_01"
+    },
+    "cadao_02": {
+      "raw_nonempty_lines": 1055,
+      "accepted_pairs_pre_dedup": 693,
+      "reject_records": 362,
+      "group": "cadao_02"
+    },
+    "cadao_03": {
+      "raw_nonempty_lines": 23,
+      "accepted_pairs_pre_dedup": 0,
+      "reject_records": 23,
+      "group": "cadao_03"
+    },
+    "cadao_04": {
+      "raw_nonempty_lines": 4,
+      "accepted_pairs_pre_dedup": 2,
+      "reject_records": 0,
+      "group": "cadao_04"
+    },
+    "cadao_05": {
+      "raw_nonempty_lines": 11,
+      "accepted_pairs_pre_dedup": 3,
+      "reject_records": 5,
+      "group": "cadao_05"
+    },
+    "cadao_06": {
+      "raw_nonempty_lines": 8,
+      "accepted_pairs_pre_dedup": 4,
+      "reject_records": 0,
+      "group": "cadao_06"
+    },
+    "cadao_07": {
+      "raw_nonempty_lines": 16,
+      "accepted_pairs_pre_dedup": 7,
+      "reject_records": 1,
+      "group": "cadao_07"
+    },
+    "cadao_08": {
+      "raw_nonempty_lines": 11,
+      "accepted_pairs_pre_dedup": 5,
+      "reject_records": 1,
+      "group": "cadao_08"
+    },
+    "cadao_09": {
+      "raw_nonempty_lines": 6,
+      "accepted_pairs_pre_dedup": 2,
+      "reject_records": 2,
+      "group": "cadao_09"
+    },
+    "cadao_10": {
+      "raw_nonempty_lines": 12,
+      "accepted_pairs_pre_dedup": 5,
+      "reject_records": 1,
+      "group": "cadao_10"
+    },
+    "cadao_11": {
+      "raw_nonempty_lines": 10,
+      "accepted_pairs_pre_dedup": 5,
+      "reject_records": 0,
+      "group": "cadao_11"
+    },
+    "cadao_12": {
+      "raw_nonempty_lines": 4,
+      "accepted_pairs_pre_dedup": 2,
+      "reject_records": 0,
+      "group": "cadao_12"
+    },
+    "cadao_13": {
+      "raw_nonempty_lines": 5,
+      "accepted_pairs_pre_dedup": 1,
+      "reject_records": 2,
+      "group": "cadao_13"
+    },
+    "cadao_14": {
+      "raw_nonempty_lines": 10,
+      "accepted_pairs_pre_dedup": 2,
+      "reject_records": 5,
+      "group": "cadao_14"
+    },
+    "cadao_15": {
+      "raw_nonempty_lines": 20,
+      "accepted_pairs_pre_dedup": 10,
+      "reject_records": 0,
+      "group": "cadao_15"
+    },
+    "cadao_16": {
+      "raw_nonempty_lines": 10,
+      "accepted_pairs_pre_dedup": 4,
+      "reject_records": 2,
+      "group": "cadao_16"
+    },
+    "cadao_17": {
+      "raw_nonempty_lines": 14,
+      "accepted_pairs_pre_dedup": 6,
+      "reject_records": 2,
+      "group": "cadao_17"
+    },
+    "cadao_18": {
+      "raw_nonempty_lines": 8,
+      "accepted_pairs_pre_dedup": 4,
+      "reject_records": 0,
+      "group": "cadao_18"
+    }
+  },
+  "splits": {
+    "train": {
+      "pairs": 7333,
+      "stanzas": 2399,
+      "groups": [
+        "bich_cau",
+        "cadao_02",
+        "cadao_13",
+        "mai_dinh",
+        "nguyen_dinh_chieu",
+        "nu_tu_tai",
+        "phan_tran",
+        "quan_am_thi_kinh",
+        "tre_coc",
+        "trinh_thu",
+        "truyen_kieu"
+      ],
+      "target_tokens": 119727,
+      "lexical_oov": 0.007052268609612125,
+      "topic_counts": {
+        "tình yêu": 123,
+        "gia đình": 98,
+        "khác": 1841,
+        "thiên nhiên": 100,
+        "đất nước": 40,
+        "nỗi nhớ": 26,
+        "cuộc sống": 33,
+        "quê hương": 65,
+        "đạo lý": 54,
+        "tình bạn": 19
+      },
+      "label_status": {
+        "weak_unreviewed": 395,
+        "abstain": 1841,
+        "weak_embedding": 163
+      }
+    },
+    "val": {
+      "pairs": 1407,
+      "stanzas": 355,
+      "groups": [
+        "nhi_do_mai"
+      ],
+      "target_tokens": 22867,
+      "lexical_oov": 0.021423494771042745,
+      "topic_counts": {
+        "đạo lý": 11,
+        "khác": 291,
+        "tình bạn": 5,
+        "quê hương": 8,
+        "cuộc sống": 1,
+        "gia đình": 10,
+        "thiên nhiên": 8,
+        "nỗi nhớ": 11,
+        "tình yêu": 10
+      },
+      "label_status": {
+        "weak_unreviewed": 51,
+        "abstain": 291,
+        "weak_embedding": 13
+      }
+    },
+    "test": {
+      "pairs": 971,
+      "stanzas": 255,
+      "groups": [
+        "cadao_01",
+        "cadao_04",
+        "cadao_05",
+        "cadao_06",
+        "cadao_07",
+        "cadao_08",
+        "cadao_09",
+        "cadao_10",
+        "cadao_11",
+        "cadao_12",
+        "cadao_14",
+        "cadao_15",
+        "cadao_16",
+        "cadao_17",
+        "cadao_18",
+        "hoa_tien"
+      ],
+      "target_tokens": 15791,
+      "lexical_oov": 0.026040900397234074,
+      "topic_counts": {
+        "tình yêu": 13,
+        "khác": 201,
+        "thiên nhiên": 22,
+        "gia đình": 4,
+        "quê hương": 6,
+        "nỗi nhớ": 1,
+        "cuộc sống": 3,
+        "đất nước": 4,
+        "tình bạn": 1
+      },
+      "label_status": {
+        "weak_unreviewed": 32,
+        "abstain": 201,
+        "weak_embedding": 22
+      }
+    }
+  },
+  "content_hashes": {
+    "train": "407d5291676a67fc55b4b01ab5aa8f3fb5fb0a364cb22255587856d6eaed0cbf",
+    "val": "b708bc06ebc63df73889fbcc163612cb28456ed1c4062e82b73ec3165553c72c",
+    "test": "cbf286c72b93cb17ade793857ac1e251691ff1ae0c0cb7ae5b7f961bb545ff72"
+  },
+  "hashes": {
+    "train.json": "c2fd668c651dc61cf93cc624d61be676ba472f652c029672058146415f0b0c97",
+    "val.json": "f41a7568f70f502b5e4a6094e8d95dcae5d0358e6f195480f38ea0f91e0113c5",
+    "test.json": "1a798c09f7b0d1a6d5044170530314257aa58a7cb5f63dff43e7fa106adf15ce",
+    "vocab.json": "e23181bb6c54f1cc2a38eafdf737d542288bd5159f7f6b72d8bed59a1c05302d",
+    "topics.json": "54e63ffbc2f5314df70bc5314652bf65538ff6033536d2fca9cb11a415f95bc5",
+    "rejects.json": "cc47c64b64ad2bd801c9bc94e579470d12966fa3e9b73dfa7907a46895c8315d",
+    "topic_review.csv": "5fcef3f0ca4e6e91c1bc58cb62d309d89ab4a9c3b488a9dac2200450501da636"
+  }
+}

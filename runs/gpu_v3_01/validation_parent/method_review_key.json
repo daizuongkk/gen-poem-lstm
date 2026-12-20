@@ -1,0 +1,1014 @@
+{
+  "split": "validation",
+  "items": {
+    "M00001": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 102,
+      "text": "Muốn cho có lẽ sum gần\nAnh em anh hỡi đặng phần con em\nVợ người nói thấy nói xem\nHai người đồng ấy thấy em biết gì",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00002": {
+      "theme": "giữ gìn non sông quê đất",
+      "prompt_id": "v08",
+      "seed": 102,
+      "text": "Non sông khôn với cây tàn\nNon riêng ai xuống nước ngàn non sương\nCó trong cây cánh hồng khương\nNước non nước đất non thường là ai\nAi bằng một cõi tương lai\nDưới cây đã dám lại ai cũng đành\nAnh em trân bửu ra lành\nChẳng nề hai chữ nam tành về trai",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00003": {
+      "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+      "prompt_id": "v06",
+      "seed": 103,
+      "text": "Nàng nghe lời nói rõ ràng\nHọ dương hà mậu là nàng hỏi han\nVân tiên nghe nói hỏi than\nCùng nhau hai chữ bảng nàn mới xong\nNàng rằng ta đã biết lòng\nMột mình một tấm lòng vòng cho nao\nĐã hay là phận bọt cao\nBiết bao giờ lại biết bao nhiêu mình",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00004": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 103,
+      "text": "Nàng nghe lời nói rõ ràng\nHọ hà mới hỏi nói chàng hỏi han\nVân tiên nghe nói hỏi than\nRằng ta thôi cũng có bàn cho xong",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00005": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 103,
+      "text": "Quê nhà chẳng thấy anh hùng\nAnh em trân bửu đều cùng làm chi\nVân tiên nghe nói nói đi\nHỏi rằng ta đã biết gì mà thôi",
+      "modes": [
+        "legacy_beam",
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00006": {
+      "theme": "đời người và ý nghĩa lao động",
+      "prompt_id": "v07",
+      "seed": 101,
+      "text": "Đời ta đã vẹn một lời\nMột lời nàng cũng biết đời mà thôi\nVân tiên nghe nói nói rồi\nHỏi thăm họ tử đều ngồi hỏi han",
+      "modes": [
+        "legacy_rerank"
+      ]
+    },
+    "M00007": {
+      "theme": "đời người và ý nghĩa lao động",
+      "prompt_id": "v07",
+      "seed": 101,
+      "text": "Đời ta đã vẹn một lời\nMột lời nàng cũng biết đời mà thôi\nVân tiên nghe nói nói rồi\nHỏi rằng ta cũng có tôi là người",
+      "modes": [
+        "beam_new_rank"
+      ]
+    },
+    "M00008": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 102,
+      "text": "Nàng rằng ta cũng một lời\nChẳng hay con gái ở đời mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi thở than\nVân tiên nghe nói hỏi han\nHỏi rằng hai gã đều bàn cùng chăng\nVân tiên nghe nói hỏi nhăng\nRằng con ta cũng có thằng mà thôi",
+      "modes": [
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00009": {
+      "theme": "giữ gìn non sông quê đất",
+      "prompt_id": "v08",
+      "seed": 101,
+      "text": "Non sông nước nước non trời\nBiết đâu mà biết sự đời mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng hai gã đều bàn họ dương\nVân tiên nghe nói mới tường\nHỏi rằng ta đã biết đường mà thôi",
+      "modes": [
+        "legacy_beam"
+      ]
+    },
+    "M00010": {
+      "theme": "giữ gìn non sông quê đất",
+      "prompt_id": "v08",
+      "seed": 103,
+      "text": "Non sông nước nước non trời\nMột mình một tấm một lời mới hay\nChẳng hay là phận bọt này\nLàm chi cũng có một ngày mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi thở than\nVân tiên nghe nói hỏi han\nHọ hà nghe nói mới an việc nhà",
+      "modes": [
+        "legacy_beam",
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00011": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 103,
+      "text": "Quê nhà lại trở về sau\nĐến đây theo đó tìm nhau sự đường\nPhải lời thương hỡi họ dương\nHọ hà tên vậy ở hương thiên đề",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00012": {
+      "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+      "prompt_id": "v06",
+      "seed": 102,
+      "text": "Nàng nghe lời nói rõ ràng\nHọ dương hà mậu là chàng hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng ta cũng có đàn người ta\nVân tiên nghe nói hỏi tra\nCùng nhau hà mậu về nhà cùng nhau\nVân tiên nghe nói liền mau\nLàm chi cho có lòng sau mới rồi",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00013": {
+      "theme": "đời người và ý nghĩa lao động",
+      "prompt_id": "v07",
+      "seed": 102,
+      "text": "Đời ta chẳng biết làm chi\nMột lời nàng cũng biết gì mà thôi\nVân tiên nghe nói mới rồi\nHỏi rằng ta cũng mà ngồi đạo chi",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00014": {
+      "theme": "đời người và ý nghĩa lao động",
+      "prompt_id": "v07",
+      "seed": 103,
+      "text": "Đời ta có tấm lòng ghen\nMột mình lại vẹn làm khen được nào\nVân tiên nghe nói thở giao\nRằng chàng ở chốn thanh hao mới tường",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00015": {
+      "theme": "đời người và ý nghĩa lao động",
+      "prompt_id": "v07",
+      "seed": 102,
+      "text": "Đời ta chẳng dứt ngày thành\nPhải làm cho ngãi lại hành được xa\nNghĩ xưa mình cũng đến nhà\nCũng ta cũng muốn về xa cũng chừa",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00016": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 102,
+      "text": "Hai chàng nghe nói rõ ràng\nHọ hà tên mới hỏi chàng hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng ta cũng có bàn cho hay",
+      "modes": [
+        "beam_new_rank"
+      ]
+    },
+    "M00017": {
+      "theme": "mùa xuân và niềm hy vọng",
+      "prompt_id": "v04",
+      "seed": 102,
+      "text": "Mùa xuân gió nước trăng mây\nNước non gió mát mà đầy một nơi\nNàng rằng trong cõi non trời\nNước non chưa biết bao đời mà thôi",
+      "modes": [
+        "legacy_beam",
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00018": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 102,
+      "text": "Nàng nghe lời nói rõ ràng\nHọ hà tên mới hỏi chàng hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng ta cũng có bàn cho hay",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00019": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 101,
+      "text": "Hai chàng nghe nói rõ ràng\nHọ hà tên mới hỏi chàng hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng ta cũng có bàn cho hay",
+      "modes": [
+        "legacy_beam",
+        "beam_new_rank"
+      ]
+    },
+    "M00020": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 102,
+      "text": "Nàng rằng lời nói mới hay\nỞ đây mới biết sự này mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi thở than\nVân tiên nghe nói hỏi han\nHỏi rằng hai gã đều bàn cùng chăng\nVân tiên nghe nói hỏi nhăng\nRằng con ta cũng một thằng mà thôi",
+      "modes": [
+        "legacy_beam"
+      ]
+    },
+    "M00021": {
+      "theme": "đời người và ý nghĩa lao động",
+      "prompt_id": "v07",
+      "seed": 101,
+      "text": "Đời ta chẳng biết làm chi\nMột lời nàng cũng biết gì mà thôi\nVân tiên nghe nói nói rồi\nHỏi rằng ta cũng là tôi là người",
+      "modes": [
+        "legacy_beam"
+      ]
+    },
+    "M00022": {
+      "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+      "prompt_id": "v06",
+      "seed": 103,
+      "text": "Tưởng ra đã lấy người trời\nGặp nhau hai chữ xa đời mới hay\nThôi ta gặp tiếng anh say\nHỏi rằng con dạ một ngày chẳng không\nLàm chi mà đến người thông\nCó con thì được trọn chồng cho xong\nSao hay về ấy đã mong\nĐem con đã hết lẽ lòng nào hay",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00023": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 101,
+      "text": "Hai chàng nghe nói rõ ràng\nHọ hà tên mới hỏi chàng hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng hai gã đều bàn cùng nhau",
+      "modes": [
+        "legacy_rerank"
+      ]
+    },
+    "M00024": {
+      "theme": "mùa xuân và niềm hy vọng",
+      "prompt_id": "v04",
+      "seed": 102,
+      "text": "Mùa xuân đã tỏ thương lời\nBiết thân thì trọn tấm đời làm sao\nTuấn băng làm việc nam cao\nHai hàng nước thả có vào trăng mây",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00025": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 103,
+      "text": "Hai chàng nghe nói rõ ràng\nHọ hà tên mới hỏi chàng hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng hai gã đều bàn cùng nhau",
+      "modes": [
+        "legacy_rerank"
+      ]
+    },
+    "M00026": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 102,
+      "text": "Hai con phải chữ thung thành\nPhải đời cũng phải chữ sanh biết rằng\nVí ngờ lấy tiếng nam nhăng\nMột lòng ở chốn nào bằng có thân",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00027": {
+      "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+      "prompt_id": "v06",
+      "seed": 102,
+      "text": "Nàng nghe lời nói rõ ràng\nHọ dương hà mậu là chàng hỏi han\nVân tiên nghe nói hỏi than\nCùng nhau hà mậu đều bàn họ dương\nHọ hà nghe nói mỉm tường\nHỏi rằng ta cũng một đường mà thôi\nVân tiên nghe nói nói rồi\nHỏi rằng hai gã đều ngồi đến đây",
+      "modes": [
+        "legacy_beam",
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00028": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 103,
+      "text": "Nàng rằng ta cũng một lời\nChẳng hay con gái ở đời mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi thở than",
+      "modes": [
+        "legacy_beam",
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00029": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 101,
+      "text": "Quê nhà ở chốn tây châu\nCùng nhau hà mậu ra hầu hỏi han\nVân tiên nghe nói hỏi than\nCùng nhau hà mậu đều bàn cùng nhau",
+      "modes": [
+        "legacy_beam",
+        "legacy_rerank"
+      ]
+    },
+    "M00030": {
+      "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+      "prompt_id": "v06",
+      "seed": 101,
+      "text": "Muốn ai khéo đến tay nhà\nAnh xem nhơn với ai là cho thân\nTừ rằng thật cũng hay nhân\nCũng thương họ biết mà lân tiên từ\nTạo y đã đặng việc như\nCũng may chẳng dễ còn hư cho rồi\nCó lòng nàng việc chẳng ôi\nCon câu một kẻ biết tôi mà rồi",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00031": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 102,
+      "text": "Hai con phải chữ thung thành\nPhải đời cũng phải chữ sanh biết rằng\nVí ngờ lấy tiếng nam nhăng\nMột lòng ở chốn nào bằng có thân\nTa là phận đạo hòa thần\nLòng già cũng có lòng thân nữa người\nTừ rằng mới nói liền tươi\nCho rồi mới tỏ duyên người chẳng quên",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00032": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 101,
+      "text": "Quê nhà chẳng thấy anh hùng\nAnh em trân bửu đều cùng làm chi\nVân tiên nghe nói nói đi\nHỏi rằng ta đã biết gì mà thôi",
+      "modes": [
+        "beam_new_rank",
+        "hybrid_lm"
+      ]
+    },
+    "M00033": {
+      "theme": "đời người và ý nghĩa lao động",
+      "prompt_id": "v07",
+      "seed": 101,
+      "text": "Đời ta chẳng biết làm chi\nMột lời nàng cũng biết gì mà thôi\nVân tiên nghe nói nói rồi\nHỏi thăm họ tử đều ngồi hỏi han",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00034": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 101,
+      "text": "Hỏi đâu cho thấy một lời\nCứ cha có đạo có nơi phân thần\nLòng thì tính hết anh gần\nCho ta đã hết như trần được sao\nNhớ lời nàng đã an cao\nLàm ăn thơ lại để nào biết bao\nGọi là hai chữ thư tao\nSong hồng chưa thấy tấm vào đưa chăng",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00035": {
+      "theme": "mùa xuân và niềm hy vọng",
+      "prompt_id": "v04",
+      "seed": 101,
+      "text": "Mùa xuân gió nước trăng mây\nNước non gió mát mà đầy một nơi\nNàng rằng trong cõi non trời\nNước non chưa biết bao đời mà thôi",
+      "modes": [
+        "legacy_beam",
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00036": {
+      "theme": "giữ gìn non sông quê đất",
+      "prompt_id": "v08",
+      "seed": 102,
+      "text": "Non sông gió xế xuân đào\nBa cơm chim vách mấy vào bóng hương\nBuồn tơ trống ngọc ướt chường\nNước hoa nước nguyệt bên đường xa chơi\nTiếng là vượn mặt một nơi\nBóng trăng ai phải bóng trời hoa hoa\nSớm loan thấy dặm thiên lòa\nBóng chiều gió lá mây hoa cuối chiều",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00037": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 103,
+      "text": "Hai chàng nghe nói rõ ràng\nHọ hà tên mới hỏi chàng hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng ta cũng có bàn cho hay",
+      "modes": [
+        "beam_new_rank"
+      ]
+    },
+    "M00038": {
+      "theme": "mùa xuân và niềm hy vọng",
+      "prompt_id": "v04",
+      "seed": 103,
+      "text": "Mùa xuân gió nước non mây\nNước non gió mát mà đầy non xanh\nMột ngày một cõi trăng thanh\nNước non nước biếc như cành gió hoa",
+      "modes": [
+        "legacy_beam"
+      ]
+    },
+    "M00039": {
+      "theme": "giữ gìn non sông quê đất",
+      "prompt_id": "v08",
+      "seed": 101,
+      "text": "Non sông nước nước non trời\nBiết đâu mà biết sự đời mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng hai gã đều bàn họ dương\nVân tiên nghe nói mới tường\nHỏi rằng ta cũng một đường mà thôi",
+      "modes": [
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00040": {
+      "theme": "mùa xuân và niềm hy vọng",
+      "prompt_id": "v04",
+      "seed": 101,
+      "text": "Mùa xuân gió nước hoa châu\nNgười đâu mà lại một câu thiếu gì\nNgày đây gặp tấm ra đi\nĐã đành muôn gánh một khi lại lòng",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00041": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 101,
+      "text": "Hai chàng nghe nói rõ ràng\nHọ hà nghe nói sự đàng vân tiên\nVân tiên nghe nói hỏi liền\nCùng nhau hà mậu về miền vân tiên\nVân tiên nghe nói mỉm liền\nRằng con ta cũng ở miền dương gian\nNàng rằng chút phận hồng nhan\nMột lời nàng cũng có đàn người ta",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00042": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 103,
+      "text": "Nàng rằng lời nói mới hay\nỞ đây ta cũng một ngày mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi thở than\nVân tiên nghe nói hỏi han\nHỏi rằng hai gã đều bàn cùng chăng\nVân tiên nghe nói hỏi nhăng\nRằng con ta cũng có thằng mới hay",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00043": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 101,
+      "text": "Nàng nghe lời nói rõ ràng\nHọ hà mới thấy sự đàng hỏi han\nVân tiên nghe nói hỏi than\nRằng con ta cũng có đàn một nơi",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00044": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 101,
+      "text": "Tần khanh nghe tiếng minh tâm\nCùng nhau liền mới thấy thầm thương sao\nHọ hà vâng đã tỏ vào\nNgười ta những tội tìm nào chăng chưa",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00045": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 103,
+      "text": "Nàng rằng lời nói mới hay\nỞ đây ta cũng một ngày mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi thở than",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00046": {
+      "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+      "prompt_id": "v06",
+      "seed": 102,
+      "text": "Lòng ai mà bậu hay sao\nChẳng thương cha đó nỗi nào không quên\nVợ lời vội vã đều quên\nThấy người cốt sắc ruột quên mới đành\nThương thay thân đạo chi lành\nNăm chi chẳng biết ra manh thế này\nLòng nàng những lấy như bay\nAi hay chưa biết lẽ này tại ta",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00047": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 101,
+      "text": "Nàng rằng ta cũng một lời\nChẳng hay con gái ở đời mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi thở than",
+      "modes": [
+        "legacy_beam",
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00048": {
+      "theme": "giữ gìn non sông quê đất",
+      "prompt_id": "v08",
+      "seed": 103,
+      "text": "Non sông nước nước non trời\nMột lời nàng cũng biết đời mà thôi\nVân tiên nghe nói nói rồi\nHỏi rằng ta cũng một hồi vân tiên\nVân tiên nghe nói hỏi liền\nCùng nhau hà mậu về miền thiên thai\nTiên rằng tôi đã bén tài\nMột lời nàng cũng có bài cho hay",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00049": {
+      "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+      "prompt_id": "v06",
+      "seed": 101,
+      "text": "Nàng nghe lời nói rõ ràng\nHọ dương hà mậu là nàng hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng ta cũng có đàn ngày xưa\nVân tiên nghe nói nói thưa\nHỏi rằng hai gã đều đưa về nhà\nVân tiên nghe nói hỏi tra\nCùng nhau hà mậu về nhà cùng nhau",
+      "modes": [
+        "legacy_beam"
+      ]
+    },
+    "M00050": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 102,
+      "text": "Hai rằng ta cũng một lời\nThì xin thấy lại tìm nơi cả già\nNói thôi nghe nói gần xa\nCó phen cũng biết ai mà biết sao",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00051": {
+      "theme": "giữ gìn non sông quê đất",
+      "prompt_id": "v08",
+      "seed": 101,
+      "text": "Non sông nước một cành mưa\nNước non không đất cánh trưa chưa mòn\nVợ chồng con nữa cho tròn\nTay như chẳng gặp người còn làm chi\nHọ dương từ rõ tướng kỳ\nVân tiên nghe hỏi thấy gì đi sao\nỞ trong đường giá mấy vào\nThấy hoa cửa ngọc cũng nào cùng ru",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00052": {
+      "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+      "prompt_id": "v06",
+      "seed": 103,
+      "text": "Nàng nghe lời nói rõ ràng\nHọ dương hà mậu là chàng hỏi han\nVân tiên nghe nói hỏi than\nCùng nhau hà mậu đều bàn cùng nhau\nVân tiên nghe nói liền mau\nRằng con ta cũng có nhau làm gì\nNàng rằng chút phận nữ nhi\nLàm chi cho biết sự gì mà thôi",
+      "modes": [
+        "legacy_beam",
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00053": {
+      "theme": "đời người và ý nghĩa lao động",
+      "prompt_id": "v07",
+      "seed": 102,
+      "text": "Đời ta đã vẹn một lời\nMột lời nàng cũng biết đời mà thôi\nVân tiên nghe nói nói rồi\nHỏi rằng ta cũng một hồi cùng nhau",
+      "modes": [
+        "legacy_beam",
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00054": {
+      "theme": "giữ gìn non sông quê đất",
+      "prompt_id": "v08",
+      "seed": 103,
+      "text": "Non sông trời đất cánh vàng\nDưới mai nửa lạnh chén thang non vàng\nTrông khi gió mát song trang\nNgày nay mới hỏi ra đàng một nơi\nTrong thân con chốn thiền trời\nNước non lại phải giấc hơi như chào\nTrời kia cho thấy họ hao\nCòn mà mà gặp lời vào mấy khi",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00055": {
+      "theme": "đời người và ý nghĩa lao động",
+      "prompt_id": "v07",
+      "seed": 101,
+      "text": "Đời ta có tấm lòng trời\nGẫm trong đạo chúa vợ đời thì thôi\nCũng hay là cõi thiên khôi\nLòng người một bữa làm thôi mới lòng",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00056": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 103,
+      "text": "Hai chàng nghe nói rõ ràng\nHọ hà tên mới hỏi chàng hỏi han\nNàng rằng chút phận hồng nhan\nChẳng hay con gái có bàn cho hay\nTừ rằng ta cũng chẳng may\nMột mình chẳng biết sự này mà thôi\nVân tiên nghe nói nói rồi\nHọ hà nghe nói lại ngồi thở than",
+      "modes": [
+        "legacy_beam"
+      ]
+    },
+    "M00057": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 103,
+      "text": "Nàng rằng ta cũng một lời\nChẳng hay con gái ở đời mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi thở than\nVân tiên nghe nói hỏi han\nHỏi rằng hai gã đều bàn cùng chăng\nVân tiên nghe nói hỏi nhăng\nRằng con ta cũng có thằng mà thôi",
+      "modes": [
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00058": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 103,
+      "text": "Quê nhà chẳng thấy anh hùng\nAnh em trân bửu đều cùng làm chi\nVân tiên nghe nói mỉm kỳ\nHỏi rằng ta đã biết gì mà thôi",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00059": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 103,
+      "text": "Ngó lên tay bắc giữa đầu\nVợ em cũng chịu khó âu chữ đầu\nRằng ta rằng đấng tình sâu\nLàm chi con gái một câu cho mà\nBây giờ đất thói năm la\nThân cho đi đặng một nhà ấy vay\nĐã hay là tấm năm bay\nBiết đâu sống lại mà bày người ta",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00060": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 103,
+      "text": "Ngó lên tay cái hoa vàng\nTiếc tay một dạ đoạn ngang anh hùng\nNhớ lời ngồi có dưới cung\nCho nên mà lại một cùng chẳng ngoa",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00061": {
+      "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+      "prompt_id": "v06",
+      "seed": 101,
+      "text": "Nàng rằng ta cũng một lời\nChẳng hay con gái ở đời mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi hỏi tra\nHọ hà nghe nói liền xa\nHỏi rằng ta đã biết là mà thôi\nVân tiên nghe nói nói rồi\nHỏi thăm nàng lại một hồi cùng nhau",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00062": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 103,
+      "text": "Nhớ nay còn phải lòng duyên\nThấy con nào có người chuyên gái nầy\nCùng nhau nên sự đạo dây\nCòn chồng cũng khỏi như đây chẳng rời\nCó chưng một bức tân hơi\nCầm này cũng biết việc đời làm chi\nHọ hà họ nói từ bi\nDạy rằng ta cũng tính đi hỏi gì",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00063": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 102,
+      "text": "Quê nhà ở chốn tây châu\nCùng nhau hà mậu ra hầu hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng ta cũng có đàn ngày xưa",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00064": {
+      "theme": "đời người và ý nghĩa lao động",
+      "prompt_id": "v07",
+      "seed": 103,
+      "text": "Đời ta nào chẳng thương lòng\nỞ nơi chưa ấy tấm trong việc đời\nBấy giờ con ở một lời\nTrong mình còn được đến nơi nữ trình",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00065": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 102,
+      "text": "Nàng rằng lời nói mới hay\nỞ đây mới biết sự này mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi thở than",
+      "modes": [
+        "legacy_beam",
+        "beam_new_rank"
+      ]
+    },
+    "M00066": {
+      "theme": "giữ gìn non sông quê đất",
+      "prompt_id": "v08",
+      "seed": 102,
+      "text": "Non sông nước nước non vàng\nBiết bao giờ lại mà màng làm chi\nNàng rằng chút phận nữ nhi\nMột lời nàng cũng biết gì mà thôi\nVân tiên nghe nói nói rồi\nRằng ta đã thấy một hồi vân tiên\nVân tiên nghe nói hỏi liền\nHỏi rằng ta cũng ở miền vân tiên",
+      "modes": [
+        "legacy_beam",
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00067": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 103,
+      "text": "Quê nhà nàng cũng có trông\nThấy người trước một cõi công làm gì\nThưa rằng con phận thế chi\nChẳng toan gái lại cũng thì làm chi",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00068": {
+      "theme": "mùa xuân và niềm hy vọng",
+      "prompt_id": "v04",
+      "seed": 103,
+      "text": "Mùa xuân chẳng nệ còn tròn\nCòn cho đã rạng đi còn nào không\nAnh em anh cũng dầu thông\nChẳng thời cho lại để chồng mà thôi",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00069": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 102,
+      "text": "Vân tiên xem đến cùng nàng\nNgày nay lại nói xem chàng hành ngay\nCho nên con phận mấy ngày\nCũng đừng còn chịu đạo này một hai\nNgười đời năm hãy gần tài\nBiết gì cũng cũng đến bài cổ đi\nHỏi rằng hai trẻ từ bi\nGặp ta xin có theo vì chớ thương",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00070": {
+      "theme": "đời người và ý nghĩa lao động",
+      "prompt_id": "v07",
+      "seed": 101,
+      "text": "Đời ta thấy chẳng đặng tu\nGặp bề còn mới bỏ phù được ai\nChàng rằng ở phận nam lai\nCon người đã nặng trong vài non nho",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00071": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 102,
+      "text": "Nàng nghe lời nói rõ ràng\nHọ hà mới hỏi nói chàng hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng ta cũng có đàn người ta",
+      "modes": [
+        "legacy_beam"
+      ]
+    },
+    "M00072": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 102,
+      "text": "Ví ngờ hai chữ thư ngây\nỞ ơn hai chữ văn dầy được khuây\nTuấn khanh vâng chữ bôn quây\nĐem đây là đạo ở khuây tới đàng",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00073": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 103,
+      "text": "Chữ rằng nay đến bấy giờ\nĐem nhau ở đã đứng tơ như già\nDương từ nghe trở tình ta\nCó trong nhà cũng có là vân tiên",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00074": {
+      "theme": "mùa xuân và niềm hy vọng",
+      "prompt_id": "v04",
+      "seed": 102,
+      "text": "Mùa xuân gió nước trăng mây\nNước non gió mát mà đầy non xanh\nMột mình một tấm lòng thành\nMột lời nàng cũng như lành mà thôi",
+      "modes": [
+        "hybrid_lm",
+        "hybrid_rerank"
+      ]
+    },
+    "M00075": {
+      "theme": "mùa xuân và niềm hy vọng",
+      "prompt_id": "v04",
+      "seed": 103,
+      "text": "Mùa xuân gió nước trăng mây\nNước non gió mát như gầy bông xanh\nMột ngày một cõi non thanh\nMột mình chẳng thấy ai đành làm chi",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00076": {
+      "theme": "đời người và ý nghĩa lao động",
+      "prompt_id": "v07",
+      "seed": 103,
+      "text": "Đời ta đã vẹn một lời\nMột lời nàng cũng biết đời mà thôi\nVân tiên nghe nói nói rồi\nHỏi thăm họ tử đều ngồi hỏi han",
+      "modes": [
+        "legacy_rerank",
+        "beam_new_rank",
+        "hybrid_lm"
+      ]
+    },
+    "M00077": {
+      "theme": "đời người và ý nghĩa lao động",
+      "prompt_id": "v07",
+      "seed": 102,
+      "text": "Đời ta có nỗi tình này\nThương chồng bậu đã mà hay đặng gì\nChẳng hay những chẳng biết chi\nMột môn ra lại nên khi lạ vàng",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00078": {
+      "theme": "mùa xuân và niềm hy vọng",
+      "prompt_id": "v04",
+      "seed": 103,
+      "text": "Mùa xuân gió nước trăng mây\nNước non gió mát mà đầy một nơi\nNàng rằng trong cõi non trời\nNước non chưa biết bao đời mà thôi",
+      "modes": [
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00079": {
+      "theme": "giữ gìn non sông quê đất",
+      "prompt_id": "v08",
+      "seed": 101,
+      "text": "Non sông là đá cũng rầu\nCá tri lại đất lạnh sâu biết gì\nPhút đâu ai lại vừa đi\nĐã đành cho nấy đến gì với trong\nChẳng hay đây lấy nghĩa dong\nTheo nay mới cũng có lòng mới hay\nHai hàng nước chảy ở này\nNgày nay mà bỗng cho bày việc đâu",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00080": {
+      "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+      "prompt_id": "v06",
+      "seed": 101,
+      "text": "Tới rằng con vợ người ta\nỞ người chẳng dễ còn ra mới đành\nChẳng hay duyên đức với anh\nCòn con thì cũng thế lành cho nên\nGặp nhau gia cách lòng bền\nCho thân còn lại có nên một lời\nHai người vào chốn lân lơi\nNỗi đường còn tới tấm trời kia chăng",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00081": {
+      "theme": "mùa xuân và niềm hy vọng",
+      "prompt_id": "v04",
+      "seed": 101,
+      "text": "Mùa xuân dầu đất áo tơ\nTrông trăng mà với tay bờ đã an\nVí là thân cũng thương than\nMà con đã uống tơ ngàn trên khăn",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00082": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 101,
+      "text": "Quê nhà trong cảnh thanh thành\nTrăm năm cha thuở vuông đành phải chi\nBây giờ đến bến hậu đi\nPhải chàng thôi mới đem thì là xa",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00083": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 102,
+      "text": "Nàng rằng ta cũng một lời\nChẳng hay con gái ở đời mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi thở than\nHọ hà nghe nói hỏi han\nHỏi rằng hai gã đều bàn việc chi\nVân tiên nghe nói mới đi\nĐem nhau hai chữ bảng kỳ thở than",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00084": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 102,
+      "text": "Quê nhà chẳng thấy anh hùng\nAnh em trân bửu đều cùng làm chi\nVân tiên nghe nói nói đi\nHỏi rằng ta đã biết gì mà thôi",
+      "modes": [
+        "legacy_beam",
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00085": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 101,
+      "text": "Lại lo duyên bạc chi toan\nBậu chi chẳng mẹ thương hoàn cho theo\nNói rằng tôi chẳng lo nghèo\nPhải qua vào một sự đeo tức là",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00086": {
+      "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+      "prompt_id": "v06",
+      "seed": 103,
+      "text": "Ngó lên nước bắc cao vàng\nNửa đi có nước mai nàng là anh\nNhớ lời mới dám ra đành\nXin đem thì cũng có danh cho thường\nĐã đành ta đã nên đường\nAi mà là phận làm thường dám ăn\nThấy người là chút nào căn\nViệc chi mình đã phỉ ngăn mới tường",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00087": {
+      "theme": "giữ gìn non sông quê đất",
+      "prompt_id": "v08",
+      "seed": 101,
+      "text": "Non sông nước nước non trời\nBiết đâu mà biết sự đời mà thôi\nVân tiên nghe nói nói rồi\nHỏi rằng ta cũng một hồi cùng chăng\nVân tiên nghe nói nói năng\nCùng nhau hà mậu đều rằng làm chi\nHọ dương từ bửu nói đi\nHỏi rằng hai chữ ân gì mới xong",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00088": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 102,
+      "text": "Hai chàng nghe nói rõ ràng\nHọ hà tên mới hỏi chàng hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng hai gã đều bàn cùng nhau",
+      "modes": [
+        "legacy_rerank"
+      ]
+    },
+    "M00089": {
+      "theme": "mùa xuân và niềm hy vọng",
+      "prompt_id": "v04",
+      "seed": 103,
+      "text": "Mùa xuân gió thổi châu đông\nBóng mây trăng mác đưa chồng là may\nMấy thân lại biết một ngày\nTrời năm nước đã ra rày mà thôi",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00090": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 102,
+      "text": "Quê nhà ở chốn tây châu\nCùng nhau hà mậu ra hầu hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng ta cũng có bàn làm chi",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00091": {
+      "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+      "prompt_id": "v06",
+      "seed": 102,
+      "text": "Hai hàng con một cõi mây\nChẳng chào con gái lại vây bốn ngoài\nĐường xưa từ dạ mọi loài\nMột lòng là gái cho hoài là thương\nMậu rằng ta chẳng đặng thường\nTrong tình mà có một đường làm chi\nĐã đành chưa có chồng bì\nỞ đường nàng đặng ở thì chẳng thương",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00092": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 101,
+      "text": "Nàng rằng ta cũng một lời\nChẳng hay con gái ở đời mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi thở than\nVân tiên nghe nói hỏi han\nHỏi rằng hai gã đều bàn cùng chăng\nVân tiên nghe nói hỏi nhăng\nRằng con ta cũng có thằng mà thôi",
+      "modes": [
+        "legacy_beam",
+        "legacy_rerank",
+        "beam_new_rank"
+      ]
+    },
+    "M00093": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 101,
+      "text": "Muốn đâu những nghĩa thế người\nPhải ăn một một đoạn cười mới yêu\nLại nghe người đã nên yêu\nXin mà mới dám thấy yêu sự tình",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00094": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 101,
+      "text": "Quê nhà mở nước bơ hà\nMuốn người ai thiếp ai ra đến nhà\nCùng nhau chẳng gặp chồng ta\nLàm chi cũng ấy biết nhà cũng đang",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00095": {
+      "theme": "đời người và ý nghĩa lao động",
+      "prompt_id": "v07",
+      "seed": 103,
+      "text": "Đời ta chẳng biết làm chi\nMột lời nàng cũng biết gì mà thôi\nVân tiên nghe nói nói rồi\nHỏi rằng ta cũng mà ngồi làm chi",
+      "modes": [
+        "legacy_beam"
+      ]
+    },
+    "M00096": {
+      "theme": "giữ gìn non sông quê đất",
+      "prompt_id": "v08",
+      "seed": 103,
+      "text": "Non sông mà chẳng bỏ câu\nĐể người giữ cạn có đầu nào ai\nNhớ lời nghe nói vừa sai\nMột cây đã dễ cho ai biết gì\nLại còn nước nước trời chi\nLòng ai sao được tiếng thì làm chi\nHọ hà nghe nói nói gì\nTìm nơi đi thấy đặng thì chẳng ngoa",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00097": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 103,
+      "text": "Nàng rằng lời nói mới hay\nỞ đây ta cũng một ngày mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi hỏi tra",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    },
+    "M00098": {
+      "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+      "prompt_id": "v06",
+      "seed": 101,
+      "text": "Nàng nghe lời nói rõ ràng\nHọ dương hà mậu là chàng hỏi han\nVân tiên nghe nói hỏi than\nCùng nhau hà mậu đều bàn cùng nhau\nVân tiên nghe nói liền mau\nLàm chi cho có người sau một mình\nNàng rằng ta đã biết tình\nChẳng hay con gái một mình mà thôi",
+      "modes": [
+        "beam_new_rank"
+      ]
+    },
+    "M00099": {
+      "theme": "mùa xuân và niềm hy vọng",
+      "prompt_id": "v04",
+      "seed": 101,
+      "text": "Mùa xuân gió nước trăng mây\nNước non gió mát mà đầy một nơi\nNàng rằng chút phận đàn trời\nMột lời nàng cũng một lời mà thôi",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00100": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 102,
+      "text": "Nàng rằng ta cũng một lời\nChẳng hay con gái ở đời mà thôi\nVân tiên nghe nói nói rồi\nCùng nhau hà mậu đều ngồi thở than",
+      "modes": [
+        "legacy_rerank",
+        "hybrid_lm"
+      ]
+    },
+    "M00101": {
+      "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+      "prompt_id": "v03",
+      "seed": 101,
+      "text": "Lại lo duyên bạc chi toan\nBậu chi chẳng mẹ thương hoàn cho theo\nNói rằng tôi chẳng lo nghèo\nPhải qua vào một sự đeo tức là\nĐể năm đã đủ mọi già\nCũng người một chút cho là đạo chi\nChẳng may biết mấy hai gì\nViệc thì cũng nỡ mà bì cho hay",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00102": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 103,
+      "text": "Ngó lên tay bắc giữa đầu\nVợ em cũng chịu khó âu chữ đầu\nRằng ta rằng đấng tình sâu\nLàm chi con gái một câu cho mà",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00103": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 103,
+      "text": "Nàng nghe lời nói rõ ràng\nHọ hà tên mới hỏi chàng hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng hai chữ cần nàn làm chi",
+      "modes": [
+        "legacy_beam"
+      ]
+    },
+    "M00104": {
+      "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+      "prompt_id": "v06",
+      "seed": 101,
+      "text": "Nàng nghe lời nói rõ ràng\nHọ dương hà mậu là nàng hỏi han\nVân tiên nghe nói hỏi than\nHỏi rằng ta cũng có đàn ngày xưa\nVân tiên nghe nói nói thưa\nHỏi rằng hai chữ đều đưa về nhà\nVân tiên nghe nói hỏi tra\nCùng nhau hà mậu về nhà cùng nhau",
+      "modes": [
+        "legacy_rerank"
+      ]
+    },
+    "M00105": {
+      "theme": "anh chị em sẻ chia khi gặp khó khăn",
+      "prompt_id": "v01",
+      "seed": 101,
+      "text": "Hai chàng nghe nói rõ ràng\nHọ hà nghe nói sự đàng vân tiên\nVân tiên nghe nói hỏi liền\nCùng nhau hà mậu về miền vân tiên",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00106": {
+      "theme": "người xa quê nhớ bến sông tuổi thơ",
+      "prompt_id": "v02",
+      "seed": 102,
+      "text": "Quê nhà trong nỗi hương dài\nNgười ra bậu vợ người ai cho chừa\nTạo nao xin hết bước thưa\nThấy ta cũng dám ai đưa cho tường",
+      "modes": [
+        "constrained_sample"
+      ]
+    },
+    "M00107": {
+      "theme": "giữ gìn non sông quê đất",
+      "prompt_id": "v08",
+      "seed": 102,
+      "text": "Non sông nước nước non trời\nBiết đâu mà cũng là đời mà thôi\nVân tiên nghe nói nói rồi\nHỏi rằng ta cũng một hồi cùng nhau\nVân tiên nghe nói hỏi mau\nHọ hà tên lại nói nhau việc nhà\nNàng rằng chút phận chi ta\nMột lời nàng cũng ở nhà làm chi",
+      "modes": [
+        "hybrid_lm"
+      ]
+    },
+    "M00108": {
+      "theme": "người bạn tri kỷ cùng qua gian khó",
+      "prompt_id": "v05",
+      "seed": 101,
+      "text": "Nói thôi rõ chữ bất nhân\nGẫm trong việc ấy một lần đến đây\nCho hay tình những chữ nầy\nTheo ra đã cứ một giây trần mình",
+      "modes": [
+        "hybrid_rerank"
+      ]
+    }
+  },
+  "failures": []
+}

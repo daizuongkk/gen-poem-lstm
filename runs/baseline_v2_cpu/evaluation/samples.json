@@ -1,0 +1,1724 @@
+[
+  {
+    "mode": "vanilla_free",
+    "theme": "nỗi nhớ quê hương",
+    "topic": "quê hương",
+    "prefix": "quê nhà",
+    "seed": 101,
+    "lines": [
+      [
+        "quê",
+        "nhà",
+        "sao",
+        "có",
+        "mới",
+        "đã"
+      ],
+      [
+        "đâu",
+        "hoa",
+        "chẳng",
+        "đem",
+        "người",
+        "trong",
+        "đã"
+      ],
+      []
+    ],
+    "text": "Quê nhà sao có mới đã\nĐâu hoa chẳng đem người trong đã\n",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 1,
+        "total": 4
+      },
+      "tone": {
+        "passed": 4,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 0,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 0,
+        "total": 2
+      },
+      "strict": {
+        "passed": 0,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.25493472814559937,
+      "coherence": 0.2840202748775482,
+      "plan": 0.33729466795921326,
+      "repeat": 0.0,
+      "lm_mean_logp": -4.287769002573831
+    }
+  },
+  {
+    "mode": "vanilla_constrained",
+    "theme": "nỗi nhớ quê hương",
+    "topic": "quê hương",
+    "prefix": "quê nhà",
+    "seed": 101,
+    "lines": [
+      [
+        "quê",
+        "nhà",
+        "vào",
+        "cũng",
+        "đến",
+        "xa"
+      ],
+      [
+        "nghĩ",
+        "duyên",
+        "cũng",
+        "nghĩ",
+        "rằng",
+        "đà",
+        "đâu",
+        "sao"
+      ],
+      [
+        "sao",
+        "mà",
+        "người",
+        "cũng",
+        "đâu",
+        "vào"
+      ],
+      [
+        "nàng",
+        "rằng",
+        "cũng",
+        "đặng",
+        "nàng",
+        "cao",
+        "mới",
+        "thường"
+      ]
+    ],
+    "text": "Quê nhà vào cũng đến xa\nNghĩ duyên cũng nghĩ rằng đà đâu sao\nSao mà người cũng đâu vào\nNàng rằng cũng đặng nàng cao mới thường",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.3271179795265198,
+      "coherence": 0.5729413032531738,
+      "plan": 0.3378000259399414,
+      "repeat": 0.03571428571428571,
+      "lm_mean_logp": -4.868488427748283
+    }
+  },
+  {
+    "mode": "conditional_sample",
+    "theme": "nỗi nhớ quê hương",
+    "topic": "quê hương",
+    "prefix": "quê nhà",
+    "seed": 101,
+    "lines": [
+      [
+        "quê",
+        "nhà",
+        "trời",
+        "mới",
+        "nơi",
+        "nhà"
+      ],
+      [
+        "những",
+        "như",
+        "chẳng",
+        "thiếp",
+        "ra",
+        "già",
+        "hoa",
+        "sau"
+      ],
+      [
+        "con",
+        "chi",
+        "có",
+        "biết",
+        "còn",
+        "nhau"
+      ],
+      [
+        "thấy",
+        "rằng",
+        "có",
+        "chốn",
+        "ngày",
+        "đau",
+        "đi",
+        "đồng"
+      ]
+    ],
+    "text": "Quê nhà trời mới nơi nhà\nNhững như chẳng thiếp ra già hoa sau\nCon chi có biết còn nhau\nThấy rằng có chốn ngày đau đi đồng",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.43582063913345337,
+      "coherence": 0.30950450897216797,
+      "plan": 0.3228452205657959,
+      "repeat": 0.0,
+      "lm_mean_logp": -5.014542843898138
+    }
+  },
+  {
+    "mode": "conditional_beam",
+    "theme": "nỗi nhớ quê hương",
+    "topic": "quê hương",
+    "prefix": "quê nhà",
+    "seed": 101,
+    "lines": [
+      [
+        "quê",
+        "nhà",
+        "rằng",
+        "một",
+        "người",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "người",
+        "một",
+        "người",
+        "là",
+        "lòng",
+        "chi"
+      ],
+      [
+        "hai",
+        "rằng",
+        "một",
+        "có",
+        "ra",
+        "đi"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "lại",
+        "ra",
+        "chi",
+        "lòng",
+        "nào"
+      ]
+    ],
+    "text": "Quê nhà rằng một người ra\nMột rằng người một người là lòng chi\nHai rằng một có ra đi\nMột rằng một lại ra chi lòng nào",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.24065405130386353,
+      "coherence": 0.6817944049835205,
+      "plan": 0.36711645126342773,
+      "repeat": 0.16666666666666666,
+      "lm_mean_logp": -4.249997587998708
+    }
+  },
+  {
+    "mode": "semantic_rerank",
+    "theme": "nỗi nhớ quê hương",
+    "topic": "quê hương",
+    "prefix": "quê nhà",
+    "seed": 101,
+    "lines": [
+      [
+        "quê",
+        "nhà",
+        "rằng",
+        "một",
+        "người",
+        "mình"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "một",
+        "người",
+        "tình",
+        "nào",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "có",
+        "ra",
+        "là"
+      ],
+      [
+        "một",
+        "rằng",
+        "người",
+        "có",
+        "người",
+        "ra",
+        "lòng",
+        "nào"
+      ]
+    ],
+    "text": "Quê nhà rằng một người mình\nMột rằng rằng một người tình nào ra\nMột rằng một có ra là\nMột rằng người có người ra lòng nào",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.17316235601902008,
+      "coherence": 0.7398344874382019,
+      "plan": 0.355260968208313,
+      "repeat": 0.24404761904761907,
+      "lm_mean_logp": -4.191957401235898
+    }
+  },
+  {
+    "mode": "planned_rerank",
+    "theme": "nỗi nhớ quê hương",
+    "topic": "quê hương",
+    "prefix": "quê nhà",
+    "seed": 101,
+    "lines": [
+      [
+        "quê",
+        "nhà",
+        "rằng",
+        "một",
+        "người",
+        "mình"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "một",
+        "người",
+        "tình",
+        "nào",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "có",
+        "ra",
+        "là"
+      ],
+      [
+        "một",
+        "rằng",
+        "người",
+        "có",
+        "người",
+        "ra",
+        "lòng",
+        "nào"
+      ]
+    ],
+    "text": "Quê nhà rằng một người mình\nMột rằng rằng một người tình nào ra\nMột rằng một có ra là\nMột rằng người có người ra lòng nào",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.17316235601902008,
+      "coherence": 0.7398343682289124,
+      "plan": 0.355260968208313,
+      "repeat": 0.24404761904761907,
+      "lm_mean_logp": -4.191957401235898
+    }
+  },
+  {
+    "mode": "vanilla_free",
+    "theme": "tình yêu xa cách",
+    "topic": "tình yêu",
+    "prefix": "tình người",
+    "seed": 101,
+    "lines": [
+      [
+        "tình",
+        "người",
+        "hoa",
+        "có",
+        "làm"
+      ],
+      []
+    ],
+    "text": "Tình người hoa có làm\n",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 0,
+        "total": 4
+      },
+      "tone": {
+        "passed": 2,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 0,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 0,
+        "total": 2
+      },
+      "strict": {
+        "passed": 0,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.3576679825782776,
+      "coherence": 0.5389382839202881,
+      "plan": 0.4123048186302185,
+      "repeat": 0.0,
+      "lm_mean_logp": -3.682476544380188
+    }
+  },
+  {
+    "mode": "vanilla_constrained",
+    "theme": "tình yêu xa cách",
+    "topic": "tình yêu",
+    "prefix": "tình người",
+    "seed": 101,
+    "lines": [
+      [
+        "tình",
+        "người",
+        "nên",
+        "cũng",
+        "thân",
+        "đời"
+      ],
+      [
+        "nghĩ",
+        "vàng",
+        "ai",
+        "khéo",
+        "chẳng",
+        "thời",
+        "biết",
+        "bao"
+      ],
+      [
+        "ngày",
+        "mà",
+        "người",
+        "cũng",
+        "hai",
+        "sao"
+      ],
+      [
+        "thấy",
+        "rằng",
+        "là",
+        "phận",
+        "sao",
+        "đào",
+        "người",
+        "trên"
+      ]
+    ],
+    "text": "Tình người nên cũng thân đời\nNghĩ vàng ai khéo chẳng thời biết bao\nNgày mà người cũng hai sao\nThấy rằng là phận sao đào người trên",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.45511627197265625,
+      "coherence": 0.4888109266757965,
+      "plan": 0.35077792406082153,
+      "repeat": 0.0,
+      "lm_mean_logp": -4.942283725986878
+    }
+  },
+  {
+    "mode": "conditional_sample",
+    "theme": "tình yêu xa cách",
+    "topic": "tình yêu",
+    "prefix": "tình người",
+    "seed": 101,
+    "lines": [
+      [
+        "tình",
+        "người",
+        "ở",
+        "biết",
+        "chàng",
+        "làm"
+      ],
+      [
+        "vân",
+        "nay",
+        "là",
+        "nghĩa",
+        "rằng",
+        "phàm",
+        "đường",
+        "nơi"
+      ],
+      [
+        "khi",
+        "con",
+        "trong",
+        "nước",
+        "mà",
+        "lời"
+      ],
+      [
+        "cho",
+        "rằng",
+        "nàng",
+        "được",
+        "đi",
+        "nơi",
+        "đây",
+        "vầy"
+      ]
+    ],
+    "text": "Tình người ở biết chàng làm\nVân nay là nghĩa rằng phàm đường nơi\nKhi con trong nước mà lời\nCho rằng nàng được đi nơi đây vầy",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.3417101800441742,
+      "coherence": 0.507447361946106,
+      "plan": 0.33494484424591064,
+      "repeat": 0.0,
+      "lm_mean_logp": -5.077944738914569
+    }
+  },
+  {
+    "mode": "conditional_beam",
+    "theme": "tình yêu xa cách",
+    "topic": "tình yêu",
+    "prefix": "tình người",
+    "seed": 101,
+    "lines": [
+      [
+        "tình",
+        "người",
+        "rằng",
+        "một",
+        "ra",
+        "nào"
+      ],
+      [
+        "một",
+        "người",
+        "rằng",
+        "một",
+        "rằng",
+        "sao",
+        "lòng",
+        "mình"
+      ],
+      [
+        "hai",
+        "rằng",
+        "rằng",
+        "một",
+        "người",
+        "tình"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "một",
+        "người",
+        "mình",
+        "nào",
+        "cho"
+      ]
+    ],
+    "text": "Tình người rằng một ra nào\nMột người rằng một rằng sao lòng mình\nHai rằng rằng một người tình\nMột rằng rằng một người mình nào cho",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.5771763324737549,
+      "coherence": 0.7631297707557678,
+      "plan": 0.571803092956543,
+      "repeat": 0.40476190476190477,
+      "lm_mean_logp": -4.142755483587583
+    }
+  },
+  {
+    "mode": "semantic_rerank",
+    "theme": "tình yêu xa cách",
+    "topic": "tình yêu",
+    "prefix": "tình người",
+    "seed": 101,
+    "lines": [
+      [
+        "tình",
+        "người",
+        "rằng",
+        "một",
+        "ra",
+        "nào"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "một",
+        "rằng",
+        "sao",
+        "lòng",
+        "nào"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "chẳng",
+        "ra",
+        "sao"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "một",
+        "người",
+        "nào",
+        "lòng",
+        "chi"
+      ]
+    ],
+    "text": "Tình người rằng một ra nào\nMột rằng rằng một rằng sao lòng nào\nMột rằng rằng chẳng ra sao\nMột rằng rằng một người nào lòng chi",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.48775508999824524,
+      "coherence": 0.6845779418945312,
+      "plan": 0.4661073386669159,
+      "repeat": 0.39880952380952384,
+      "lm_mean_logp": -4.119545422991117
+    }
+  },
+  {
+    "mode": "planned_rerank",
+    "theme": "tình yêu xa cách",
+    "topic": "tình yêu",
+    "prefix": "tình người",
+    "seed": 101,
+    "lines": [
+      [
+        "tình",
+        "người",
+        "rằng",
+        "một",
+        "ra",
+        "nào"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "một",
+        "rằng",
+        "sao",
+        "lòng",
+        "nào"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "chẳng",
+        "ra",
+        "sao"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "một",
+        "người",
+        "nào",
+        "lòng",
+        "chi"
+      ]
+    ],
+    "text": "Tình người rằng một ra nào\nMột rằng rằng một rằng sao lòng nào\nMột rằng rằng chẳng ra sao\nMột rằng rằng một người nào lòng chi",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.48775508999824524,
+      "coherence": 0.6845779418945312,
+      "plan": 0.4661073386669159,
+      "repeat": 0.39880952380952384,
+      "lm_mean_logp": -4.119545422991117
+    }
+  },
+  {
+    "mode": "vanilla_free",
+    "theme": "nhớ cha mẹ",
+    "topic": "gia đình",
+    "prefix": "mẹ hiền",
+    "seed": 101,
+    "lines": [
+      [
+        "mẹ",
+        "hiền",
+        "phải",
+        "chẳng",
+        "hai"
+      ],
+      []
+    ],
+    "text": "Mẹ hiền phải chẳng hai\n",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 0,
+        "total": 4
+      },
+      "tone": {
+        "passed": 2,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 0,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 0,
+        "total": 2
+      },
+      "strict": {
+        "passed": 0,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.7256444096565247,
+      "coherence": 0.605345606803894,
+      "plan": 0.469015896320343,
+      "repeat": 0.0,
+      "lm_mean_logp": -3.648737943172455
+    }
+  },
+  {
+    "mode": "vanilla_constrained",
+    "theme": "nhớ cha mẹ",
+    "topic": "gia đình",
+    "prefix": "mẹ hiền",
+    "seed": 101,
+    "lines": [
+      [
+        "mẹ",
+        "hiền",
+        "nào",
+        "cũng",
+        "như",
+        "nhau"
+      ],
+      [
+        "trời",
+        "em",
+        "cho",
+        "chút",
+        "cho",
+        "giàu",
+        "gì",
+        "nơi"
+      ],
+      [
+        "khi",
+        "mình",
+        "trong",
+        "lại",
+        "hoa",
+        "lời"
+      ],
+      [
+        "thấy",
+        "rằng",
+        "là",
+        "mấy",
+        "thấy",
+        "nơi",
+        "là",
+        "dài"
+      ]
+    ],
+    "text": "Mẹ hiền nào cũng như nhau\nTrời em cho chút cho giàu gì nơi\nKhi mình trong lại hoa lời\nThấy rằng là mấy thấy nơi là dài",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.509455680847168,
+      "coherence": 0.4673410952091217,
+      "plan": 0.41297557950019836,
+      "repeat": 0.0,
+      "lm_mean_logp": -4.920640826473633
+    }
+  },
+  {
+    "mode": "conditional_sample",
+    "theme": "nhớ cha mẹ",
+    "topic": "gia đình",
+    "prefix": "mẹ hiền",
+    "seed": 101,
+    "lines": [
+      [
+        "mẹ",
+        "hiền",
+        "mình",
+        "mới",
+        "hoa",
+        "vàng"
+      ],
+      [
+        "những",
+        "ta",
+        "lòng",
+        "nghĩ",
+        "là",
+        "màng",
+        "đây",
+        "sau"
+      ],
+      [
+        "khi",
+        "anh",
+        "cũng",
+        "mới",
+        "ngày",
+        "nhau"
+      ],
+      [
+        "người",
+        "rằng",
+        "cho",
+        "những",
+        "đến",
+        "màu",
+        "trời",
+        "chưa"
+      ]
+    ],
+    "text": "Mẹ hiền mình mới hoa vàng\nNhững ta lòng nghĩ là màng đây sau\nKhi anh cũng mới ngày nhau\nNgười rằng cho những đến màu trời chưa",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.5904942750930786,
+      "coherence": 0.49171939492225647,
+      "plan": 0.40090858936309814,
+      "repeat": 0.0,
+      "lm_mean_logp": -5.079036593437195
+    }
+  },
+  {
+    "mode": "conditional_beam",
+    "theme": "nhớ cha mẹ",
+    "topic": "gia đình",
+    "prefix": "mẹ hiền",
+    "seed": 101,
+    "lines": [
+      [
+        "mẹ",
+        "hiền",
+        "rằng",
+        "một",
+        "có",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "một",
+        "người",
+        "là",
+        "lòng",
+        "xa"
+      ],
+      [
+        "một",
+        "rằng",
+        "đã",
+        "cũng",
+        "một",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "lại",
+        "đã",
+        "nhà",
+        "mà",
+        "ra"
+      ]
+    ],
+    "text": "Mẹ hiền rằng một có ra\nMột rằng rằng một người là lòng xa\nMột rằng đã cũng một ra\nMột rằng một lại đã nhà mà ra",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.49840110540390015,
+      "coherence": 0.6310534477233887,
+      "plan": 0.41687995195388794,
+      "repeat": 0.20238095238095238,
+      "lm_mean_logp": -4.274337139725685
+    }
+  },
+  {
+    "mode": "semantic_rerank",
+    "theme": "nhớ cha mẹ",
+    "topic": "gia đình",
+    "prefix": "mẹ hiền",
+    "seed": 101,
+    "lines": [
+      [
+        "mẹ",
+        "hiền",
+        "rằng",
+        "một",
+        "người",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "đã",
+        "ra",
+        "mà",
+        "về",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "có",
+        "ra",
+        "là"
+      ],
+      [
+        "một",
+        "rằng",
+        "đã",
+        "lại",
+        "có",
+        "ra",
+        "lòng",
+        "nào"
+      ]
+    ],
+    "text": "Mẹ hiền rằng một người ra\nMột rằng một đã ra mà về ra\nMột rằng rằng có ra là\nMột rằng đã lại có ra lòng nào",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.4823516011238098,
+      "coherence": 0.685340404510498,
+      "plan": 0.4328050911426544,
+      "repeat": 0.20238095238095238,
+      "lm_mean_logp": -4.25451540251573
+    }
+  },
+  {
+    "mode": "planned_rerank",
+    "theme": "nhớ cha mẹ",
+    "topic": "gia đình",
+    "prefix": "mẹ hiền",
+    "seed": 101,
+    "lines": [
+      [
+        "mẹ",
+        "hiền",
+        "rằng",
+        "một",
+        "người",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "đã",
+        "ra",
+        "mà",
+        "về",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "có",
+        "ra",
+        "là"
+      ],
+      [
+        "một",
+        "rằng",
+        "đã",
+        "lại",
+        "có",
+        "ra",
+        "lòng",
+        "nào"
+      ]
+    ],
+    "text": "Mẹ hiền rằng một người ra\nMột rằng một đã ra mà về ra\nMột rằng rằng có ra là\nMột rằng đã lại có ra lòng nào",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.4823516011238098,
+      "coherence": 0.685340404510498,
+      "plan": 0.4328050911426544,
+      "repeat": 0.20238095238095238,
+      "lm_mean_logp": -4.25451540251573
+    }
+  },
+  {
+    "mode": "vanilla_free",
+    "theme": "thiên nhiên mùa xuân",
+    "topic": "thiên nhiên",
+    "prefix": "mùa xuân",
+    "seed": 101,
+    "lines": [
+      [
+        "mùa",
+        "xuân",
+        "sao",
+        "cũng",
+        "nàng"
+      ],
+      []
+    ],
+    "text": "Mùa xuân sao cũng nàng\n",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 0,
+        "total": 4
+      },
+      "tone": {
+        "passed": 2,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 0,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 0,
+        "total": 2
+      },
+      "strict": {
+        "passed": 0,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.7424097061157227,
+      "coherence": 0.5396627187728882,
+      "plan": 0.5262830257415771,
+      "repeat": 0.0,
+      "lm_mean_logp": -3.702265810966492
+    }
+  },
+  {
+    "mode": "vanilla_constrained",
+    "theme": "thiên nhiên mùa xuân",
+    "topic": "thiên nhiên",
+    "prefix": "mùa xuân",
+    "seed": 101,
+    "lines": [
+      [
+        "mùa",
+        "xuân",
+        "em",
+        "biết",
+        "như",
+        "gì"
+      ],
+      [
+        "biết",
+        "về",
+        "người",
+        "bạc",
+        "chẳng",
+        "thi",
+        "hay",
+        "đời"
+      ],
+      [
+        "khi",
+        "mình",
+        "trong",
+        "lại",
+        "hoa",
+        "lời"
+      ],
+      [
+        "thấy",
+        "rằng",
+        "là",
+        "mấy",
+        "thấy",
+        "nơi",
+        "đây",
+        "hình"
+      ]
+    ],
+    "text": "Mùa xuân em biết như gì\nBiết về người bạc chẳng thi hay đời\nKhi mình trong lại hoa lời\nThấy rằng là mấy thấy nơi đây hình",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.5083814263343811,
+      "coherence": 0.41634616255760193,
+      "plan": 0.3949546217918396,
+      "repeat": 0.0,
+      "lm_mean_logp": -4.9235457544525465
+    }
+  },
+  {
+    "mode": "conditional_sample",
+    "theme": "thiên nhiên mùa xuân",
+    "topic": "thiên nhiên",
+    "prefix": "mùa xuân",
+    "seed": 101,
+    "lines": [
+      [
+        "mùa",
+        "xuân",
+        "ngày",
+        "nước",
+        "mình",
+        "còn"
+      ],
+      [
+        "gió",
+        "đà",
+        "ai",
+        "ngọc",
+        "lại",
+        "son",
+        "sao",
+        "người"
+      ],
+      [
+        "mà",
+        "đâu",
+        "còn",
+        "biết",
+        "mình",
+        "cười"
+      ],
+      [
+        "từ",
+        "rằng",
+        "là",
+        "hỏi",
+        "về",
+        "người",
+        "người",
+        "anh"
+      ]
+    ],
+    "text": "Mùa xuân ngày nước mình còn\nGió đà ai ngọc lại son sao người\nMà đâu còn biết mình cười\nTừ rằng là hỏi về người người anh",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.3060563802719116,
+      "coherence": 0.40135547518730164,
+      "plan": 0.4114665985107422,
+      "repeat": 0.03571428571428571,
+      "lm_mean_logp": -5.071537311375141
+    }
+  },
+  {
+    "mode": "conditional_beam",
+    "theme": "thiên nhiên mùa xuân",
+    "topic": "thiên nhiên",
+    "prefix": "mùa xuân",
+    "seed": 101,
+    "lines": [
+      [
+        "mùa",
+        "xuân",
+        "rằng",
+        "một",
+        "một",
+        "ra"
+      ],
+      [
+        "một",
+        "người",
+        "rằng",
+        "một",
+        "mình",
+        "là",
+        "lòng",
+        "xa"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "có",
+        "người",
+        "ra"
+      ],
+      [
+        "đã",
+        "rằng",
+        "rằng",
+        "chẳng",
+        "người",
+        "là",
+        "ra",
+        "đây"
+      ]
+    ],
+    "text": "Mùa xuân rằng một một ra\nMột người rằng một mình là lòng xa\nMột rằng một có người ra\nĐã rằng rằng chẳng người là ra đây",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.43118101358413696,
+      "coherence": 0.49404922127723694,
+      "plan": 0.33882421255111694,
+      "repeat": 0.15476190476190477,
+      "lm_mean_logp": -4.318467348814011
+    }
+  },
+  {
+    "mode": "semantic_rerank",
+    "theme": "thiên nhiên mùa xuân",
+    "topic": "thiên nhiên",
+    "prefix": "mùa xuân",
+    "seed": 101,
+    "lines": [
+      [
+        "mùa",
+        "xuân",
+        "rằng",
+        "một",
+        "người",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "một",
+        "người",
+        "là",
+        "lòng",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "có",
+        "người",
+        "xa"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "đã",
+        "một",
+        "ra",
+        "nào",
+        "tình"
+      ]
+    ],
+    "text": "Mùa xuân rằng một người ra\nMột rằng rằng một người là lòng ra\nMột rằng một có người xa\nMột rằng một đã một ra nào tình",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.4666690528392792,
+      "coherence": 0.5690826773643494,
+      "plan": 0.3772665858268738,
+      "repeat": 0.2857142857142857,
+      "lm_mean_logp": -4.272731575369835
+    }
+  },
+  {
+    "mode": "planned_rerank",
+    "theme": "thiên nhiên mùa xuân",
+    "topic": "thiên nhiên",
+    "prefix": "mùa xuân",
+    "seed": 101,
+    "lines": [
+      [
+        "mùa",
+        "xuân",
+        "rằng",
+        "một",
+        "người",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "rằng",
+        "một",
+        "người",
+        "là",
+        "lòng",
+        "ra"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "có",
+        "người",
+        "xa"
+      ],
+      [
+        "một",
+        "rằng",
+        "một",
+        "đã",
+        "một",
+        "ra",
+        "nào",
+        "tình"
+      ]
+    ],
+    "text": "Mùa xuân rằng một người ra\nMột rằng rằng một người là lòng ra\nMột rằng một có người xa\nMột rằng một đã một ra nào tình",
+    "error": null,
+    "form": {
+      "length": {
+        "passed": 4,
+        "total": 4
+      },
+      "tone": {
+        "passed": 14,
+        "total": 14
+      },
+      "rhyme": {
+        "passed": 3,
+        "total": 3
+      },
+      "contrast": {
+        "passed": 2,
+        "total": 2
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "semantic": {
+      "topic": 0.4666690528392792,
+      "coherence": 0.5690826773643494,
+      "plan": 0.3772665858268738,
+      "repeat": 0.2857142857142857,
+      "lm_mean_logp": -4.272731575369835
+    }
+  }
+]

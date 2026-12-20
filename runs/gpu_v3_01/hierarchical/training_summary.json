@@ -1,0 +1,8 @@
+{
+  "best_epoch": 33,
+  "best_val_loss": 5.4949264607055985,
+  "epochs_run": 42,
+  "elapsed_s": 50.06,
+  "stop_reason": "early_stopping",
+  "selection": "validation token likelihood with target-derived weak controls, not semantic quality"
+}

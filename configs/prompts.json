@@ -1,0 +1,23 @@
+{
+  "protocol": "Original prompts (not corpus poems). Validation for tuning, challenge locked for final reporting only. Both no-prefix and prefix, 4/8 lines.",
+  "validation": [
+    {"id":"v01","theme":"anh chị em sẻ chia khi gặp khó khăn","topic":"gia đình","subtopic":"gia đình/anh chị em","prefix":"","lines":4,"keywords":["anh em","đùm bọc","sẻ chia"]},
+    {"id":"v02","theme":"người xa quê nhớ bến sông tuổi thơ","topic":"quê hương","subtopic":"quê hương/nhớ quê","prefix":"quê nhà","lines":4,"keywords":["dòng sông","mái nhà"]},
+    {"id":"v03","theme":"công ơn mẹ cha chăm sóc con nhỏ","topic":"gia đình","subtopic":"gia đình/cha mẹ","prefix":"","lines":8,"keywords":["mẹ cha","nuôi con"]},
+    {"id":"v04","theme":"mùa xuân và niềm hy vọng","topic":"thiên nhiên","subtopic":"thiên nhiên/mùa xuân","prefix":"mùa xuân","lines":4,"keywords":["hoa nở","gió xuân"]},
+    {"id":"v05","theme":"người bạn tri kỷ cùng qua gian khó","topic":"tình bạn","subtopic":"tình bạn/tri kỷ","prefix":"","lines":4,"keywords":["bạn hiền","tri kỷ"]},
+    {"id":"v06","theme":"tình yêu xa cách nhưng vẫn chờ đợi","topic":"tình yêu","subtopic":"tình yêu/xa cách","prefix":"","lines":8,"keywords":["người thương","chờ mong"]},
+    {"id":"v07","theme":"đời người và ý nghĩa lao động","topic":"cuộc sống","subtopic":"cuộc sống/lao động","prefix":"đời ta","lines":4,"keywords":["cơm áo","làm ăn"]},
+    {"id":"v08","theme":"giữ gìn non sông quê đất","topic":"đất nước","subtopic":"đất nước/non sông","prefix":"non sông","lines":8,"keywords":["giang sơn","nước non"]}
+  ],
+  "challenge": [
+    {"id":"c01","theme":"anh em lớn lên mỗi người một phương vẫn thương nhau","topic":"gia đình","subtopic":"gia đình/anh chị em","prefix":"","lines":8,"keywords":["ruột thịt","anh em","mái nhà"]},
+    {"id":"c02","theme":"chiều về nhớ mẹ già ở quê","topic":"gia đình","subtopic":"gia đình/cha mẹ","prefix":"mẹ hiền","lines":4,"keywords":["mẹ hiền","nhớ thương"]},
+    {"id":"c03","theme":"làng quê bên dòng nước buổi chiều","topic":"quê hương","subtopic":"quê hương/làng xóm","prefix":"","lines":4,"keywords":["làng quê","bến đò"]},
+    {"id":"c04","theme":"người bạn cũ gặp lại sau nhiều năm","topic":"tình bạn","subtopic":"tình bạn/tri kỷ","prefix":"bạn hiền","lines":8,"keywords":["bạn cũ","kỷ niệm"]},
+    {"id":"c05","theme":"ánh trăng trong đêm thu tĩnh lặng","topic":"thiên nhiên","subtopic":"thiên nhiên/trăng thu","prefix":"","lines":4,"keywords":["đêm thu","trăng sáng"]},
+    {"id":"c06","theme":"tình nghĩa vợ chồng qua năm tháng","topic":"gia đình","subtopic":"gia đình/vợ chồng","prefix":"","lines":4,"keywords":["vợ chồng","nghĩa tình"]},
+    {"id":"c07","theme":"người lao động mong cuộc sống bình yên","topic":"cuộc sống","subtopic":"cuộc sống/lao động","prefix":"đời ta","lines":8,"keywords":["sinh nhai","cơm áo"]},
+    {"id":"c08","theme":"tình cảm đối với non sông đất nước","topic":"đất nước","subtopic":"đất nước/non sông","prefix":"","lines":4,"keywords":["non sông","tổ quốc"]}
+  ]
+}

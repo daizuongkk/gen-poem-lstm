@@ -1,0 +1,240 @@
+{
+  "protocol": {
+    "split": "validation",
+    "quick": false,
+    "prompt_bank_sha256": "e4b6c2590fd3a0e601a612fa2dd72b36597ce9c200765473a5d8fdc6542490bc",
+    "prompts": [
+      {
+        "id": "v01",
+        "theme": "anh chị em sẻ chia khi gặp khó khăn",
+        "topic": "gia đình",
+        "subtopic": "gia đình/anh chị em",
+        "prefix": "",
+        "lines": 4,
+        "keywords": [
+          "anh em",
+          "đùm bọc",
+          "sẻ chia"
+        ]
+      },
+      {
+        "id": "v02",
+        "theme": "người xa quê nhớ bến sông tuổi thơ",
+        "topic": "quê hương",
+        "subtopic": "quê hương/nhớ quê",
+        "prefix": "quê nhà",
+        "lines": 4,
+        "keywords": [
+          "dòng sông",
+          "mái nhà"
+        ]
+      },
+      {
+        "id": "v03",
+        "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+        "topic": "gia đình",
+        "subtopic": "gia đình/cha mẹ",
+        "prefix": "",
+        "lines": 8,
+        "keywords": [
+          "mẹ cha",
+          "nuôi con"
+        ]
+      },
+      {
+        "id": "v04",
+        "theme": "mùa xuân và niềm hy vọng",
+        "topic": "thiên nhiên",
+        "subtopic": "thiên nhiên/mùa xuân",
+        "prefix": "mùa xuân",
+        "lines": 4,
+        "keywords": [
+          "hoa nở",
+          "gió xuân"
+        ]
+      },
+      {
+        "id": "v05",
+        "theme": "người bạn tri kỷ cùng qua gian khó",
+        "topic": "tình bạn",
+        "subtopic": "tình bạn/tri kỷ",
+        "prefix": "",
+        "lines": 4,
+        "keywords": [
+          "bạn hiền",
+          "tri kỷ"
+        ]
+      },
+      {
+        "id": "v06",
+        "theme": "tình yêu xa cách nhưng vẫn chờ đợi",
+        "topic": "tình yêu",
+        "subtopic": "tình yêu/xa cách",
+        "prefix": "",
+        "lines": 8,
+        "keywords": [
+          "người thương",
+          "chờ mong"
+        ]
+      },
+      {
+        "id": "v07",
+        "theme": "đời người và ý nghĩa lao động",
+        "topic": "cuộc sống",
+        "subtopic": "cuộc sống/lao động",
+        "prefix": "đời ta",
+        "lines": 4,
+        "keywords": [
+          "cơm áo",
+          "làm ăn"
+        ]
+      },
+      {
+        "id": "v08",
+        "theme": "giữ gìn non sông quê đất",
+        "topic": "đất nước",
+        "subtopic": "đất nước/non sông",
+        "prefix": "non sông",
+        "lines": 8,
+        "keywords": [
+          "giang sơn",
+          "nước non"
+        ]
+      }
+    ],
+    "seeds": [
+      101,
+      102,
+      103
+    ],
+    "checkpoint_sha256": "a9f49047cdf87d82e3566716809e15d1ba82137b75feeae97021dc7687bbacc1",
+    "run": "runs\\gpu_v3_01\\vanilla",
+    "model_type": "vanilla",
+    "backend": "embedding",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "device": "cuda",
+    "width": 12,
+    "samples": 48,
+    "quality_profile": "provisional_uncalibrated",
+    "weights": {
+      "lm": 0.18,
+      "topic": 0.34,
+      "coherence": 0.11,
+      "plan": 0.14,
+      "coverage": 0.1,
+      "novelty": 0.13,
+      "repeat": 0.32,
+      "fragment": 0.06
+    },
+    "gates": {
+      "min_topic": 0.35,
+      "max_repeat": 0.12
+    },
+    "semantic_metrics": "descriptive same-encoder proxies; topic excludes supplied prefix; no independent human score; warning gate does not reject",
+    "elapsed_s": 158.14
+  },
+  "generation": {
+    "constrained_sample": {
+      "attempts": 24,
+      "errors": 0,
+      "strict": 1.0,
+      "unique_poems": 18,
+      "distinct_1": 0.29978354978354976,
+      "distinct_2": 0.601010101010101,
+      "warning_rate": 0.4166666666666667,
+      "topic_mean": 0.3673986451079448,
+      "topic_full_mean": 0.4250170433272918,
+      "coherence_mean": 0.4982126629968973,
+      "adjacent_cosine_mean": 0.5031938325791132,
+      "plan_mean": 0.3799336618588616,
+      "coverage_mean": 0.020833333333333332,
+      "repeat_mean": 0.012041045374378709,
+      "raw_lm_mean_logp_mean": -3.763669743155784
+    },
+    "legacy_beam": {
+      "attempts": 24,
+      "errors": 0,
+      "strict": 1.0,
+      "unique_poems": 16,
+      "distinct_1": 0.11904761904761904,
+      "distinct_2": 0.22853535353535354,
+      "warning_rate": 1.0,
+      "topic_mean": 0.26409150784214336,
+      "topic_full_mean": 0.33168202514449757,
+      "coherence_mean": 0.4915439631096268,
+      "adjacent_cosine_mean": 0.5019553466034786,
+      "plan_mean": 0.33450093106754747,
+      "coverage_mean": 0.0,
+      "repeat_mean": 0.11448127489794156,
+      "raw_lm_mean_logp_mean": -2.2979553851985206
+    },
+    "legacy_rerank": {
+      "attempts": 24,
+      "errors": 0,
+      "strict": 1.0,
+      "unique_poems": 13,
+      "distinct_1": 0.09632034632034632,
+      "distinct_2": 0.16414141414141414,
+      "warning_rate": 1.0,
+      "topic_mean": 0.2824710973848899,
+      "topic_full_mean": 0.34750414825975895,
+      "coherence_mean": 0.5582484458816496,
+      "adjacent_cosine_mean": 0.5721293096208856,
+      "plan_mean": 0.34762599065046135,
+      "coverage_mean": 0.0,
+      "repeat_mean": 0.12212162837162838,
+      "raw_lm_mean_logp_mean": -2.2731542174887274
+    },
+    "beam_new_rank": {
+      "attempts": 24,
+      "errors": 0,
+      "strict": 1.0,
+      "unique_poems": 12,
+      "distinct_1": 0.09523809523809523,
+      "distinct_2": 0.1553030303030303,
+      "warning_rate": 1.0,
+      "topic_mean": 0.2773071356738607,
+      "topic_full_mean": 0.3392734558631976,
+      "coherence_mean": 0.5532609812361095,
+      "adjacent_cosine_mean": 0.5646062655049183,
+      "plan_mean": 0.3432876675700148,
+      "coverage_mean": 0.0,
+      "repeat_mean": 0.10994117764951099,
+      "raw_lm_mean_logp_mean": -2.2737073606172515
+    },
+    "hybrid_lm": {
+      "attempts": 24,
+      "errors": 0,
+      "strict": 1.0,
+      "unique_poems": 18,
+      "distinct_1": 0.11796536796536797,
+      "distinct_2": 0.2297979797979798,
+      "warning_rate": 0.875,
+      "topic_mean": 0.2865388182302316,
+      "topic_full_mean": 0.3574660687396924,
+      "coherence_mean": 0.4627785509901523,
+      "adjacent_cosine_mean": 0.4683818211926827,
+      "plan_mean": 0.3360730786419784,
+      "coverage_mean": 0.0,
+      "repeat_mean": 0.07871680788347454,
+      "raw_lm_mean_logp_mean": -2.3334495122615824
+    },
+    "hybrid_rerank": {
+      "attempts": 24,
+      "errors": 0,
+      "strict": 1.0,
+      "unique_poems": 21,
+      "distinct_1": 0.2976190476190476,
+      "distinct_2": 0.702020202020202,
+      "warning_rate": 0.25,
+      "topic_mean": 0.4714449880023797,
+      "topic_full_mean": 0.5299103632569313,
+      "coherence_mean": 0.5243645064976634,
+      "adjacent_cosine_mean": 0.5293310894261277,
+      "plan_mean": 0.41045661670311046,
+      "coverage_mean": 0.0,
+      "repeat_mean": 0.007632375340708673,
+      "raw_lm_mean_logp_mean": -3.3118721420778012
+    }
+  }
+}

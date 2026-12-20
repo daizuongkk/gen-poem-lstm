@@ -1,0 +1,375 @@
+{
+  "protocol": {
+    "quick": false,
+    "prompts": [
+      [
+        "nỗi nhớ quê hương",
+        "quê hương",
+        "quê nhà",
+        [
+          "dòng sông",
+          "mái nhà"
+        ]
+      ],
+      [
+        "tình yêu xa cách",
+        "tình yêu",
+        "tình người",
+        [
+          "duyên",
+          "chờ mong"
+        ]
+      ],
+      [
+        "nhớ cha mẹ",
+        "gia đình",
+        "mẹ hiền",
+        [
+          "mẹ",
+          "cha"
+        ]
+      ],
+      [
+        "thiên nhiên mùa xuân",
+        "thiên nhiên",
+        "mùa xuân",
+        [
+          "hoa",
+          "gió"
+        ]
+      ],
+      [
+        "tình bạn tri kỷ",
+        "tình bạn",
+        "bạn hiền",
+        [
+          "tri kỷ",
+          "bạn bè"
+        ]
+      ],
+      [
+        "non sông đất nước",
+        "đất nước",
+        "non sông",
+        [
+          "giang sơn",
+          "quê hương"
+        ]
+      ],
+      [
+        "đời người và cuộc sống",
+        "cuộc sống",
+        "đời ta",
+        [
+          "cuộc đời",
+          "năm tháng"
+        ]
+      ],
+      [
+        "nỗi nhớ đêm thu",
+        "nỗi nhớ",
+        "đêm thu",
+        [
+          "nhớ thương",
+          "xa cách"
+        ]
+      ]
+    ],
+    "seeds": [
+      101,
+      102,
+      103
+    ],
+    "beam_width": 16,
+    "pools": 2,
+    "semantic_backend": "embedding",
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "semantic_metrics": "same scoring encoder; descriptive proxies, not independent human quality",
+    "human_ratings": "not conducted"
+  },
+  "language_models": {
+    "vanilla_lstm": {
+      "loss": 5.6373760790363185,
+      "perplexity": 280.72515063081977,
+      "accuracy": 0.19080488886074345,
+      "targets": 15791,
+      "known_loss": 5.656181045337501,
+      "known_perplexity": 286.05412619315797,
+      "known_accuracy": 0.19096974800803265,
+      "known_targets": 15437
+    },
+    "conditional_lstm": {
+      "loss": 5.585944611942721,
+      "perplexity": 266.65204651890105,
+      "accuracy": 0.18744854664049143,
+      "targets": 15791,
+      "known_loss": 5.602864224853437,
+      "known_perplexity": 271.2020797830623,
+      "known_accuracy": 0.18883202694824125,
+      "known_targets": 15437
+    },
+    "unigram": {
+      "targets": 15791,
+      "loss": 6.550840385559753,
+      "perplexity": 699.8320555113463,
+      "accuracy": 0.12298144512697105,
+      "known_targets": 15437,
+      "known_loss": 6.58386871852358,
+      "known_perplexity": 723.332292209446,
+      "known_accuracy": 0.12580164539742178
+    },
+    "bigram": {
+      "targets": 15791,
+      "loss": 6.428273431703423,
+      "perplexity": 619.104099185017,
+      "accuracy": 0.16870369197644228,
+      "known_targets": 15437,
+      "known_loss": 6.423988098957667,
+      "known_perplexity": 616.4567086418463,
+      "known_accuracy": 0.1724428321565071
+    }
+  },
+  "generation": {
+    "conditional_beam": {
+      "attempts": 24,
+      "errors": 0,
+      "form": {
+        "length": {
+          "passed": 96,
+          "total": 96,
+          "rate": 1.0
+        },
+        "tone": {
+          "passed": 336,
+          "total": 336,
+          "rate": 1.0
+        },
+        "rhyme": {
+          "passed": 72,
+          "total": 72,
+          "rate": 1.0
+        },
+        "contrast": {
+          "passed": 48,
+          "total": 48,
+          "rate": 1.0
+        },
+        "strict": {
+          "passed": 24,
+          "total": 24,
+          "rate": 1.0
+        }
+      },
+      "distinct_1": 0.1800595238095238,
+      "distinct_2": 0.3298611111111111,
+      "exact_train_line_copy_rate": 0.0,
+      "exact_train_pair_copy_rate": 0.0,
+      "topic_mean": 0.39509649233271676,
+      "coherence_mean": 0.40117677052815753,
+      "plan_mean": 0.35004163533449173,
+      "repeat_mean": 0.07390873015873016,
+      "lm_mean_logp_mean": -2.438798760809176
+    },
+    "conditional_sample": {
+      "attempts": 24,
+      "errors": 0,
+      "form": {
+        "length": {
+          "passed": 96,
+          "total": 96,
+          "rate": 1.0
+        },
+        "tone": {
+          "passed": 336,
+          "total": 336,
+          "rate": 1.0
+        },
+        "rhyme": {
+          "passed": 72,
+          "total": 72,
+          "rate": 1.0
+        },
+        "contrast": {
+          "passed": 48,
+          "total": 48,
+          "rate": 1.0
+        },
+        "strict": {
+          "passed": 24,
+          "total": 24,
+          "rate": 1.0
+        }
+      },
+      "distinct_1": 0.4226190476190476,
+      "distinct_2": 0.9305555555555556,
+      "exact_train_line_copy_rate": 0.0,
+      "exact_train_pair_copy_rate": 0.0,
+      "topic_mean": 0.44660607911646366,
+      "coherence_mean": 0.41408211799959344,
+      "plan_mean": 0.3597389329224825,
+      "repeat_mean": 0.012152777777777776,
+      "lm_mean_logp_mean": -3.774756586359446
+    },
+    "planned_rerank": {
+      "attempts": 24,
+      "errors": 0,
+      "form": {
+        "length": {
+          "passed": 96,
+          "total": 96,
+          "rate": 1.0
+        },
+        "tone": {
+          "passed": 336,
+          "total": 336,
+          "rate": 1.0
+        },
+        "rhyme": {
+          "passed": 72,
+          "total": 72,
+          "rate": 1.0
+        },
+        "contrast": {
+          "passed": 48,
+          "total": 48,
+          "rate": 1.0
+        },
+        "strict": {
+          "passed": 24,
+          "total": 24,
+          "rate": 1.0
+        }
+      },
+      "distinct_1": 0.16517857142857142,
+      "distinct_2": 0.2916666666666667,
+      "exact_train_line_copy_rate": 0.0,
+      "exact_train_pair_copy_rate": 0.0,
+      "topic_mean": 0.3978176396340132,
+      "coherence_mean": 0.3902937614669402,
+      "plan_mean": 0.3483862541615963,
+      "repeat_mean": 0.06894841269841269,
+      "lm_mean_logp_mean": -2.4244201283867164
+    },
+    "semantic_rerank": {
+      "attempts": 24,
+      "errors": 0,
+      "form": {
+        "length": {
+          "passed": 96,
+          "total": 96,
+          "rate": 1.0
+        },
+        "tone": {
+          "passed": 336,
+          "total": 336,
+          "rate": 1.0
+        },
+        "rhyme": {
+          "passed": 72,
+          "total": 72,
+          "rate": 1.0
+        },
+        "contrast": {
+          "passed": 48,
+          "total": 48,
+          "rate": 1.0
+        },
+        "strict": {
+          "passed": 24,
+          "total": 24,
+          "rate": 1.0
+        }
+      },
+      "distinct_1": 0.15922619047619047,
+      "distinct_2": 0.2760416666666667,
+      "exact_train_line_copy_rate": 0.0,
+      "exact_train_pair_copy_rate": 0.0,
+      "topic_mean": 0.3903649803251028,
+      "coherence_mean": 0.3765860144048929,
+      "plan_mean": 0.3421989281972249,
+      "repeat_mean": 0.07242063492063493,
+      "lm_mean_logp_mean": -2.4215589498387593
+    },
+    "vanilla_constrained": {
+      "attempts": 24,
+      "errors": 0,
+      "form": {
+        "length": {
+          "passed": 96,
+          "total": 96,
+          "rate": 1.0
+        },
+        "tone": {
+          "passed": 336,
+          "total": 336,
+          "rate": 1.0
+        },
+        "rhyme": {
+          "passed": 72,
+          "total": 72,
+          "rate": 1.0
+        },
+        "contrast": {
+          "passed": 48,
+          "total": 48,
+          "rate": 1.0
+        },
+        "strict": {
+          "passed": 24,
+          "total": 24,
+          "rate": 1.0
+        }
+      },
+      "distinct_1": 0.4419642857142857,
+      "distinct_2": 0.9201388888888888,
+      "exact_train_line_copy_rate": 0.0,
+      "exact_train_pair_copy_rate": 0.0,
+      "topic_mean": 0.4452830192943414,
+      "coherence_mean": 0.42624333687126637,
+      "plan_mean": 0.36382107933362323,
+      "repeat_mean": 0.012896825396825398,
+      "lm_mean_logp_mean": -3.6609942612468624
+    },
+    "vanilla_free": {
+      "attempts": 24,
+      "errors": 0,
+      "form": {
+        "length": {
+          "passed": 82,
+          "total": 96,
+          "rate": 0.8541666666666666
+        },
+        "tone": {
+          "passed": 287,
+          "total": 336,
+          "rate": 0.8541666666666666
+        },
+        "rhyme": {
+          "passed": 2,
+          "total": 72,
+          "rate": 0.027777777777777776
+        },
+        "contrast": {
+          "passed": 30,
+          "total": 48,
+          "rate": 0.625
+        },
+        "strict": {
+          "passed": 0,
+          "total": 24,
+          "rate": 0.0
+        }
+      },
+      "distinct_1": 0.44947735191637633,
+      "distinct_2": 0.9308943089430894,
+      "exact_train_line_copy_rate": 0.0,
+      "exact_train_pair_copy_rate": 0.0,
+      "topic_mean": 0.4618597545971473,
+      "coherence_mean": 0.4095234517008066,
+      "plan_mean": 0.37303250779708225,
+      "repeat_mean": 0.002976190476190476,
+      "lm_mean_logp_mean": -3.3954318190479342
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "protocol": {
+    "split": "validation",
+    "quick": true,
+    "prompt_bank_sha256": "e4b6c2590fd3a0e601a612fa2dd72b36597ce9c200765473a5d8fdc6542490bc",
+    "prompts": [
+      {
+        "id": "v01",
+        "theme": "anh chị em sẻ chia khi gặp khó khăn",
+        "topic": "gia đình",
+        "subtopic": "gia đình/anh chị em",
+        "prefix": "",
+        "lines": 4,
+        "keywords": [
+          "anh em",
+          "đùm bọc",
+          "sẻ chia"
+        ]
+      },
+      {
+        "id": "v02",
+        "theme": "người xa quê nhớ bến sông tuổi thơ",
+        "topic": "quê hương",
+        "subtopic": "quê hương/nhớ quê",
+        "prefix": "quê nhà",
+        "lines": 4,
+        "keywords": [
+          "dòng sông",
+          "mái nhà"
+        ]
+      },
+      {
+        "id": "v03",
+        "theme": "công ơn mẹ cha chăm sóc con nhỏ",
+        "topic": "gia đình",
+        "subtopic": "gia đình/cha mẹ",
+        "prefix": "",
+        "lines": 8,
+        "keywords": [
+          "mẹ cha",
+          "nuôi con"
+        ]
+      }
+    ],
+    "seeds": [
+      101
+    ],
+    "checkpoint_sha256": "64a2ca174201ac40b13dcc792a4c18805c1f0a5eea7ff206fc0e224feaca0b10",
+    "run": "runs/baseline_v2_cpu/conditional",
+    "model_type": "v2_conditional",
+    "backend": "embedding",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "device": "cpu",
+    "width": 6,
+    "samples": 16,
+    "quality_profile": "provisional_uncalibrated",
+    "weights": {
+      "lm": 0.18,
+      "topic": 0.34,
+      "coherence": 0.11,
+      "plan": 0.14,
+      "coverage": 0.1,
+      "novelty": 0.13,
+      "repeat": 0.32,
+      "fragment": 0.06
+    },
+    "gates": {
+      "min_topic": 0.35,
+      "max_repeat": 0.12
+    },
+    "semantic_metrics": "descriptive same-encoder proxies; topic excludes supplied prefix; no independent human score; warning gate does not reject",
+    "elapsed_s": 50.21
+  },
+  "generation": {
+    "constrained_sample": {
+      "attempts": 3,
+      "errors": 0,
+      "strict": 1.0,
+      "unique_poems": 3,
+      "distinct_1": 0.5446428571428571,
+      "distinct_2": 0.75,
+      "warning_rate": 0.6666666666666666,
+      "topic_mean": 0.3533663849035899,
+      "topic_full_mean": 0.3669361174106598,
+      "coherence_mean": 0.3984994705313964,
+      "adjacent_cosine_mean": 0.40612770877187215,
+      "plan_mean": 0.34815057429174584,
+      "coverage_mean": 0.0,
+      "repeat_mean": 0.0,
+      "raw_lm_mean_logp_mean": -5.046728689641818
+    },
+    "legacy_beam": {
+      "attempts": 3,
+      "errors": 0,
+      "strict": 1.0,
+      "unique_poems": 3,
+      "distinct_1": 0.20535714285714285,
+      "distinct_2": 0.53125,
+      "warning_rate": 1.0,
+      "topic_mean": 0.26674072941144306,
+      "topic_full_mean": 0.2797018537918727,
+      "coherence_mean": 0.5395969940866897,
+      "adjacent_cosine_mean": 0.6135832184836978,
+      "plan_mean": 0.40348007964591187,
+      "coverage_mean": 0.0,
+      "repeat_mean": 0.16477873977873977,
+      "raw_lm_mean_logp_mean": -4.2948905675002536
+    },
+    "legacy_rerank": {
+      "attempts": 3,
+      "errors": 0,
+      "strict": 1.0,
+      "unique_poems": 3,
+      "distinct_1": 0.20535714285714285,
+      "distinct_2": 0.4791666666666667,
+      "warning_rate": 1.0,
+      "topic_mean": 0.2460187723239263,
+      "topic_full_mean": 0.2601232926050822,
+      "coherence_mean": 0.5795925292557191,
+      "adjacent_cosine_mean": 0.7139313291935694,
+      "plan_mean": 0.37202603245774907,
+      "coverage_mean": 0.0,
+      "repeat_mean": 0.23568006068006064,
+      "raw_lm_mean_logp_mean": -4.217748817944671
+    },
+    "beam_new_rank": {
+      "attempts": 3,
+      "errors": 0,
+      "strict": 1.0,
+      "unique_poems": 3,
+      "distinct_1": 0.20535714285714285,
+      "distinct_2": 0.4791666666666667,
+      "warning_rate": 1.0,
+      "topic_mean": 0.25994517902533215,
+      "topic_full_mean": 0.27404969930648804,
+      "coherence_mean": 0.5802043513849963,
+      "adjacent_cosine_mean": 0.7073479034597913,
+      "plan_mean": 0.36539243285854656,
+      "coverage_mean": 0.0,
+      "repeat_mean": 0.2480257396924063,
+      "raw_lm_mean_logp_mean": -4.21767005793244
+    },
+    "hybrid_lm": {
+      "attempts": 3,
+      "errors": 0,
+      "strict": 1.0,
+      "unique_poems": 3,
+      "distinct_1": 0.24107142857142858,
+      "distinct_2": 0.6145833333333334,
+      "warning_rate": 0.6666666666666666,
+      "topic_mean": 0.2972955107688904,
+      "topic_full_mean": 0.31177640954653424,
+      "coherence_mean": 0.5881448543328888,
+      "adjacent_cosine_mean": 0.694977825596219,
+      "plan_mean": 0.38847242295742035,
+      "coverage_mean": 0.0,
+      "repeat_mean": 0.06162911162911162,
+      "raw_lm_mean_logp_mean": -4.309256909433025
+    },
+    "hybrid_rerank": {
+      "attempts": 3,
+      "errors": 0,
+      "strict": 1.0,
+      "unique_poems": 3,
+      "distinct_1": 0.5446428571428571,
+      "distinct_2": 0.9895833333333334,
+      "warning_rate": 0.6666666666666666,
+      "topic_mean": 0.3617585599422455,
+      "topic_full_mean": 0.3804444869359334,
+      "coherence_mean": 0.5828410135714231,
+      "adjacent_cosine_mean": 0.601149796020417,
+      "plan_mean": 0.38505975032846135,
+      "coverage_mean": 0.0,
+      "repeat_mean": 0.0,
+      "raw_lm_mean_logp_mean": -4.858968928349264
+    }
+  }
+}

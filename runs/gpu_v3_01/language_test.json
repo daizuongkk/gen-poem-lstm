@@ -1,0 +1,101 @@
+{
+  "metrics": {
+    "vanilla": {
+      "unknown": {
+        "loss": 5.614375654298731,
+        "perplexity": 274.3420414397006,
+        "accuracy": 0.1892850357798746,
+        "targets": 15791,
+        "known_loss": 5.633808976194239,
+        "known_perplexity": 279.72555903109827,
+        "known_accuracy": 0.19068923037022628,
+        "known_targets": 15423
+      },
+      "parent": {
+        "loss": 5.614375654298731,
+        "perplexity": 274.3420414397006,
+        "accuracy": 0.1892850357798746,
+        "targets": 15791,
+        "known_loss": 5.633808976194239,
+        "known_perplexity": 279.72555903109827,
+        "known_accuracy": 0.19068923037022628,
+        "known_targets": 15423
+      },
+      "oracle": {
+        "loss": 5.614375654298731,
+        "perplexity": 274.3420414397006,
+        "accuracy": 0.1892850357798746,
+        "targets": 15791,
+        "known_loss": 5.633808976194239,
+        "known_perplexity": 279.72555903109827,
+        "known_accuracy": 0.19068923037022628,
+        "known_targets": 15423
+      }
+    },
+    "parent": {
+      "unknown": {
+        "loss": 5.679354661080679,
+        "perplexity": 292.7604392421083,
+        "accuracy": 0.18155911595212462,
+        "targets": 15791,
+        "known_loss": 5.699616454017539,
+        "known_perplexity": 298.7527935561417,
+        "known_accuracy": 0.1818063930493419,
+        "known_targets": 15423
+      },
+      "parent": {
+        "loss": 5.675750699567792,
+        "perplexity": 291.7072408697423,
+        "accuracy": 0.18092584383509594,
+        "targets": 15791,
+        "known_loss": 5.696107401486416,
+        "known_perplexity": 297.7062914989172,
+        "known_accuracy": 0.18141736367762432,
+        "known_targets": 15423
+      },
+      "oracle": {
+        "loss": 5.675750699567792,
+        "perplexity": 291.7072408697423,
+        "accuracy": 0.18092584383509594,
+        "targets": 15791,
+        "known_loss": 5.696107401486416,
+        "known_perplexity": 297.7062914989172,
+        "known_accuracy": 0.18141736367762432,
+        "known_targets": 15423
+      }
+    },
+    "hierarchical": {
+      "unknown": {
+        "loss": 5.724457303111741,
+        "perplexity": 306.2670099810448,
+        "accuracy": 0.18472547653726806,
+        "targets": 15791,
+        "known_loss": 5.748898130024963,
+        "known_perplexity": 313.84465369283396,
+        "known_accuracy": 0.1840108928224081,
+        "known_targets": 15423
+      },
+      "parent": {
+        "loss": 5.716559676249525,
+        "perplexity": 303.85775364239765,
+        "accuracy": 0.18523209423089101,
+        "targets": 15791,
+        "known_loss": 5.740519593555486,
+        "known_perplexity": 311.2260800421435,
+        "known_accuracy": 0.18452959865136484,
+        "known_targets": 15423
+      },
+      "oracle": {
+        "loss": 5.560762521471883,
+        "perplexity": 260.02103236929986,
+        "accuracy": 0.19188145145969224,
+        "targets": 15791,
+        "known_loss": 5.579342046476853,
+        "known_perplexity": 264.8972583518576,
+        "known_accuracy": 0.19308824482915127,
+        "known_targets": 15423
+      }
+    }
+  },
+  "protocol": "Same V3 vocab/text targets. Unknown and parent-only controls are matching-input views; oracle uses target-derived weak labels/keywords/intents; never interpret as unconditional perplexity."
+}

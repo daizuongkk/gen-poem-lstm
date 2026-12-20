@@ -1,0 +1,32 @@
+{
+  "sampled_stanzas": 128,
+  "manual_review": "not conducted",
+  "source_count_with_accepted_stanzas": 50,
+  "full_corpus_form": {
+    "length": {
+      "passed": 19422,
+      "total": 19422,
+      "rate": 1.0
+    },
+    "tone": {
+      "passed": 67739,
+      "total": 67977,
+      "rate": 0.9964988157759243
+    },
+    "rhyme": {
+      "passed": 9191,
+      "total": 16413,
+      "rate": 0.5599829403521599
+    },
+    "contrast": {
+      "passed": 9685,
+      "total": 9711,
+      "rate": 0.9973226238286479
+    },
+    "strict": {
+      "passed": 654,
+      "total": 3009,
+      "rate": 0.21734795613160518
+    }
+  }
+}

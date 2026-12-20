@@ -1,0 +1,122 @@
+{
+  "P001": {
+    "mode": "planned_rerank",
+    "seed": 101,
+    "error": null
+  },
+  "P002": {
+    "mode": "conditional_sample",
+    "seed": 101,
+    "error": null
+  },
+  "P003": {
+    "mode": "planned_rerank",
+    "seed": 101,
+    "error": null
+  },
+  "P004": {
+    "mode": "vanilla_free",
+    "seed": 101,
+    "error": null
+  },
+  "P005": {
+    "mode": "vanilla_constrained",
+    "seed": 101,
+    "error": null
+  },
+  "P006": {
+    "mode": "conditional_sample",
+    "seed": 101,
+    "error": null
+  },
+  "P007": {
+    "mode": "vanilla_constrained",
+    "seed": 101,
+    "error": null
+  },
+  "P008": {
+    "mode": "semantic_rerank",
+    "seed": 101,
+    "error": null
+  },
+  "P009": {
+    "mode": "conditional_sample",
+    "seed": 101,
+    "error": null
+  },
+  "P010": {
+    "mode": "semantic_rerank",
+    "seed": 101,
+    "error": null
+  },
+  "P011": {
+    "mode": "conditional_beam",
+    "seed": 101,
+    "error": null
+  },
+  "P012": {
+    "mode": "vanilla_free",
+    "seed": 101,
+    "error": null
+  },
+  "P013": {
+    "mode": "conditional_beam",
+    "seed": 101,
+    "error": null
+  },
+  "P014": {
+    "mode": "conditional_sample",
+    "seed": 101,
+    "error": null
+  },
+  "P015": {
+    "mode": "conditional_beam",
+    "seed": 101,
+    "error": null
+  },
+  "P016": {
+    "mode": "planned_rerank",
+    "seed": 101,
+    "error": null
+  },
+  "P017": {
+    "mode": "semantic_rerank",
+    "seed": 101,
+    "error": null
+  },
+  "P018": {
+    "mode": "vanilla_free",
+    "seed": 101,
+    "error": null
+  },
+  "P019": {
+    "mode": "planned_rerank",
+    "seed": 101,
+    "error": null
+  },
+  "P020": {
+    "mode": "vanilla_constrained",
+    "seed": 101,
+    "error": null
+  },
+  "P021": {
+    "mode": "semantic_rerank",
+    "seed": 101,
+    "error": null
+  },
+  "P022": {
+    "mode": "vanilla_constrained",
+    "seed": 101,
+    "error": null
+  },
+  "P023": {
+    "mode": "vanilla_free",
+    "seed": 101,
+    "error": null
+  },
+  "P024": {
+    "mode": "conditional_beam",
+    "seed": 101,
+    "error": null
+  }
+}
