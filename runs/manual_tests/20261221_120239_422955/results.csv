@@ -1,0 +1,193 @@
+﻿case,seed,theme,topic,subtopic,requested_lines,prefix,strict,prefix_ok,route_ok,score,topic_score,coherence,plan,coverage,repeat,raw_lm_mean_logp,warnings,error,poem
+siblings,42,"anh chị em cùng vượt qua khó khăn, giúp đỡ nhau",gia đình,gia đình/anh chị em,4,,True,True,True,0.5833525582440291,0.4990106523036957,0.49926329404115677,0.4169883579015732,0.3333333333333333,0.0,-3.040076978278883,uncalibrated_quality_proxies; human quality not verified,,"Ngó vừa bước gió liễu mây
+Đi không khỏi đó mà thầy cho xong
+Anh em thương đến họ tòng
+Hai em cha vậy nữa lòng mà thương"
+siblings,101,"anh chị em cùng vượt qua khó khăn, giúp đỡ nhau",gia đình,gia đình/anh chị em,4,,True,True,True,0.5761611601868107,0.45329201221466064,0.5138988383114338,0.4996587634086609,0.3333333333333333,0.0,-3.306322039979877,uncalibrated_quality_proxies; human quality not verified,,"Vội vàng vừa bước chim ra
+Anh em trân bửu làm ma cũng tròn
+Thương em lời phận thương son
+Hay xem lòng ấy mấy con được gì"
+siblings,2026,"anh chị em cùng vượt qua khó khăn, giúp đỡ nhau",gia đình,gia đình/anh chị em,4,,True,True,True,0.5697336977593284,0.4239364266395569,0.5201219121615092,0.5039049237966537,0.3333333333333333,0.0,-3.3803336403586646,uncalibrated_quality_proxies; human quality not verified,,"Phải hoa đồng quán ra hàng
+Anh em trân bửu về đàng chùa tây
+Vợ chồng cha bạn má ngây
+Khi tơ cho đặng kiếp nầy cho nguôi"
+parents,42,"nhớ công cha nghĩa mẹ, mong đền đáp khi trưởng thành",gia đình,gia đình/cha mẹ,8,mẹ hiền,True,True,True,0.5953490676834784,0.5391528606414795,0.536573932995929,0.4109617080539465,0.0,0.0,-2.3937266516307045,uncalibrated_quality_proxies; human quality not verified,,"Mẹ hiền trăng gió trăng lài
+Thấy con chim nguyệt bóng mai hoa tàn
+Đi vừa gặp chốn hồng nhan
+Gặp nhau chưa biết là vàn mà thôi
+Nhớ lời nghe nói thương ôi
+Thương con ta đã dám ngồi cũng thương
+Nàng rằng chút nghĩa tri dương
+Một đời một tấm lòng đường cho xong"
+parents,101,"nhớ công cha nghĩa mẹ, mong đền đáp khi trưởng thành",gia đình,gia đình/cha mẹ,8,mẹ hiền,True,True,True,0.5909091879198892,0.6740361452102661,0.5212850509602451,0.3678629007190466,0.0,0.0,-3.413763863699777,uncalibrated_quality_proxies; human quality not verified,,"Mẹ hiền hoa đá mưa đào
+Còn trăng nắng xuống hoa cao cũng cười
+Con đi mà biết cho người
+Làm chi giữ gái lòng mười năm nhân
+Nhớ lời thương dạ muôn phần
+Một con cho một nỗi thân đã đành
+Ai hay đời đạo cũng sanh
+Chẳng bằng giữ trọn đạo thành thần to"
+parents,2026,"nhớ công cha nghĩa mẹ, mong đền đáp khi trưởng thành",gia đình,gia đình/cha mẹ,8,mẹ hiền,True,True,True,0.5842819875825412,0.609947919845581,0.5655223893852586,0.48303259164094925,0.0,0.0,-3.451724582248264,uncalibrated_quality_proxies; human quality not verified,,"Mẹ hiền gió đá non thề
+Gió hoa trăng mác cá kề mặc hoa
+Gặp nhau còn gỡ có qua
+Xin cho gặp đặng người hòa việc chi
+Người thân vì phận thương thì
+Thương nàng cho nhớ con gì cho vui
+Có ơn báo ứng nghĩa ngùi
+Đạo vua tiết trượng có mùi hiếu trung"
+home,42,người đi học xa nhớ đồng quê và con đò tuổi thơ,quê hương,quê hương/nhớ quê,6,quê nhà,True,True,True,0.5194400959222032,0.44790273904800415,0.5339324897986192,0.46954109768072766,0.0,0.023809523809523808,-3.3977541010430516,uncalibrated_quality_proxies; human quality not verified,,"Quê nhà sông đã đứng bông
+Người trong bể nước mò đồng mới hay
+Làm sao hay chẳng oan này
+E người người khổ cho hay muôn người
+Những cơn thương nhớ việc cười
+Tấm lòng để mặt lòng người cũng hay"
+home,101,người đi học xa nhớ đồng quê và con đò tuổi thơ,quê hương,quê hương/nhớ quê,6,quê nhà,True,True,True,0.5235162432214671,0.45734068751335144,0.5087036669254303,0.3911455323298772,0.0,0.0,-3.543466770902593,uncalibrated_quality_proxies; human quality not verified,,"Quê nhà nguyệt núi mưa đào
+Trăng tròn chim ngọc hoa vào thấy đâu
+Thưa rằng về bước vừa lâu
+Bây giờ là lại cũng sầu lạ nhiêu
+Buồn mong đã hết chữ điều
+Ngẫm xem nên đội lòng chiều dám oan"
+home,2026,người đi học xa nhớ đồng quê và con đò tuổi thơ,quê hương,quê hương/nhớ quê,6,quê nhà,True,True,True,0.5631396877087309,0.5505925416946411,0.6035552855638358,0.4310429592927297,0.0,0.0,-3.5340319694356714,uncalibrated_quality_proxies; human quality not verified,,"Quê nhà hoa nguyệt hoa đưa
+Chim đưa bậu đã cho thưa cũng tàn
+Đi đâu ai biết làm gian
+Tấm mong bồ thuốc mặc vàn thương duyên
+Vân tiên nghe mới thương nguyền
+Lòng đà để nữa trong chuyên lạ lùng"
+spring,42,sắc hoa mùa xuân đem niềm vui và hy vọng cho mọi người,thiên nhiên,thiên nhiên/mùa xuân,4,mùa xuân,True,True,True,0.5863933337164254,0.7181256413459778,0.3941378245751063,0.5148595869541168,0.0,0.0,-3.4167007938508065,uncalibrated_quality_proxies; human quality not verified,,"Mùa xuân hoa cũng còn hoa
+Cá về ong ấy cho qua tháng trời
+Thương thay vui nỗi yêu lời
+Xót lòng thân cũ cũng dời tiếng thân"
+spring,101,sắc hoa mùa xuân đem niềm vui và hy vọng cho mọi người,thiên nhiên,thiên nhiên/mùa xuân,4,mùa xuân,True,True,True,0.6385998051700918,0.6920502185821533,0.5849659779557476,0.5565231442451477,0.0,0.0,-3.213496546591482,uncalibrated_quality_proxies; human quality not verified,,"Mùa xuân hoa mọc bóng sương
+Ngày xanh bướm lại về phường chiêm bao
+Bâng khuâng nhớ cảnh càng đào
+Mà lòng chi nhớ lòng hào như gan"
+spring,2026,sắc hoa mùa xuân đem niềm vui và hy vọng cho mọi người,thiên nhiên,thiên nhiên/mùa xuân,4,mùa xuân,True,True,True,0.6057604037228982,0.7026721239089966,0.28975434104601544,0.5457005500793457,0.0,0.0,-3.2985150737147175,uncalibrated_quality_proxies; human quality not verified,,"Mùa xuân hoa mọc gió đào
+Một lời làm nước bấy sao cho đành
+Thương thay lượng tuyết xuân thanh
+Để ai trả tấm lòng lành được ta"
+love,42,"hai người yêu nhau ở xa, vẫn thủy chung chờ ngày đoàn tụ",tình yêu,tình yêu/xa cách,8,,True,True,True,0.5368377857339721,0.3844223618507385,0.48679796168078676,0.4567351657897234,0.3333333333333333,0.0,-3.4393240121694713,uncalibrated_quality_proxies; human quality not verified,,"Biết sao cá gió đèn mây
+Đêm hoa trôi đổ có cây gió dầy
+Đi nhau về động hồng tây
+Mặt ngày còn lại làm nầy chẳng phai
+Thương người thương mẹ ở tài
+Nhớ lời huyên ấy càng ai mà lòng
+Thấy lòng nghe xiết sự trong
+Nhớ lòng để lại biết lòng chưa quên"
+love,101,"hai người yêu nhau ở xa, vẫn thủy chung chờ ngày đoàn tụ",tình yêu,tình yêu/xa cách,8,,True,True,True,0.5642054864002944,0.47869277000427246,0.46144725155418675,0.4442017190158367,0.3333333333333333,0.0,-3.4509521484375,uncalibrated_quality_proxies; human quality not verified,,"Dương từ lọt tiếng đêm sông
+Nguyệt nga hương đã tối đồng ngày hoa
+Hai bề hai kẻ về qua
+Biết đâu gặp lúc làm hòa nước xưa
+Người thương một cảnh duyên ưa
+Thương ôi cho có mình vừa mà thôi
+Nàng rằng lòng chẳng biết rồi
+Chạnh lòng ngơ sắc một hồi lạ chăng"
+love,2026,"hai người yêu nhau ở xa, vẫn thủy chung chờ ngày đoàn tụ",tình yêu,tình yêu/xa cách,8,,True,True,True,0.5454748185409019,0.474788099527359,0.5281251173961413,0.5127154961228371,0.0,0.0,-3.4065401517427887,uncalibrated_quality_proxies; human quality not verified,,"Chim quyên khuya mọc hoa khuya
+Còn hoa trôi đó cho khuya đến nàng
+Mấy nàng ra dặm đi ngang
+Hỏi rằng ta lại liệu đàng đi chi
+Nhớ lời thương giải mừng thì
+Chẳng thương mong kẻ cũng vì cho hay
+Con lòng mới biết là thay
+Tưởng lòng nào thấy bây nay mới chừa"
+friendship,42,người bạn thân luôn động viên khi gặp thất bại,tình bạn,tình bạn/tri kỷ,6,,True,True,True,0.4930312932381953,0.4877703785896301,0.45494506835937504,0.4312525490919749,0.0,0.0,-3.675230376574458,uncalibrated_quality_proxies; human quality not verified,,"Tiểu đồng than hỡi cùng xa
+Hỏi nghe thôi lại một nhà đồng môn
+Qua đông mà lại đã khôn
+Nửa hai con bạc chẳng hồn không đau
+Thương thay vui trẻ mừng nhau
+Thân sao biết sự lòng sau cũng liều"
+friendship,101,người bạn thân luôn động viên khi gặp thất bại,tình bạn,tình bạn/tri kỷ,6,,True,True,True,0.4709597077260565,0.3569629490375519,0.5470779516330132,0.416439821322759,0.0,0.023809523809523808,-3.468833456234056,uncalibrated_quality_proxies; human quality not verified,,"Lên trăng hoa nguyệt một lời
+Gió trăng lội lại biết chơi đã tàn
+Cho hay nay cũng đi an
+Người thương thấy phận sầu nàn có anh
+Sầu thương thương phận nữ thanh
+Ai là đạo dạ quyết danh đạo trần"
+friendship,2026,người bạn thân luôn động viên khi gặp thất bại,tình bạn,tình bạn/tri kỷ,6,,True,True,True,0.49943601359675427,0.3187559247016907,0.5298330095514551,0.35532700022061664,0.0,0.024390243902439025,-2.4210163038604113,low_topic_proxy | uncalibrated_quality_proxies; human quality not verified,,"Ngó lên ngọn gió trăng mưa
+Gió trăng gió mát chim đưa một mình
+Làm sao chẳng biết làm thinh
+Thương ai cũng nhớ chút tình cho vui
+Thương thay hai chữ vu qui
+Tấm lòng nghĩ lại càng sùi cho hay"
+work,42,người nông dân chăm chỉ làm ruộng mong mùa màng tốt tươi,cuộc sống,cuộc sống/lao động,8,,True,True,True,0.49446651995658203,0.39473390579223633,0.5346673684460777,0.3312028106302023,0.0,0.0,-3.5819880558894233,uncalibrated_quality_proxies; human quality not verified,,"Canh vàng bay gió cánh the
+Đuốc hoa với bạn cỏ tre mấy lần
+Sớm khuya dấu cách tướng nhân
+Về sau gặp ấy là thân phải thường
+Tiên rằng thật gái sầu gương
+Thương cha mới xiết cũng thương con phần
+Tôn sư đã trọn lòng trần
+Đạo lành nỡ thấy đạo nhân hồi này"
+work,101,người nông dân chăm chỉ làm ruộng mong mùa màng tốt tươi,cuộc sống,cuộc sống/lao động,8,,True,True,True,0.4708838557160663,0.3181365132331848,0.5025875398090908,0.29684822633862495,0.0,0.0,-3.352152663010817,low_topic_proxy | uncalibrated_quality_proxies; human quality not verified,,"Hoa kêu nghe hết đồng kinh
+Ngó ra gió bạc mấy mình lá trăng
+Cho hay đi mới hay rằng
+Ở đây gặp chốn cửu hằng với ai
+Nghe lời hương hổ càng tài
+Phận này mà dụng có ai được chồng
+Thương thay chút nghĩa bất ông
+Kiếp này cứu cũng như chồng đời đây"
+work,2026,người nông dân chăm chỉ làm ruộng mong mùa màng tốt tươi,cuộc sống,cuộc sống/lao động,8,,True,True,True,0.4696142729643911,0.386028915643692,0.5239133942094478,0.3517786134034395,0.0,0.0,-3.6791644756610578,uncalibrated_quality_proxies; human quality not verified,,"Gió cây còn gió cội lê
+Có con hoa hạc bóng kề cá bông
+Làm này xin nữa lại không
+Tìm quân lại một vài chồng làm sao
+Dương từ người đã biết bao
+Kẻo mong thương thác mấy vào thấy bao
+Đời cho hiếu đạo cho tào
+Kiếp thường nay ý lòng nào đến đây"
+homeland,42,"yêu non sông, giữ gìn quê hương cho thế hệ mai sau",đất nước,đất nước/non sông,4,non sông,True,True,True,0.5584892837014189,0.45319169759750366,0.46603521704673767,0.3709130473434925,0.0,0.0,-2.4304952313823085,uncalibrated_quality_proxies; human quality not verified,,"Non sông nước chảy như mưa
+Làm sao cho biết ai chừa mà thôi
+Nhớ lời nghe nói thương ôi
+Kiếp này cho trọn lòng bồi chẳng quên"
+homeland,101,"yêu non sông, giữ gìn quê hương cho thế hệ mai sau",đất nước,đất nước/non sông,4,non sông,True,True,True,0.5633200054003153,0.5629560947418213,0.43746544517300745,0.41371195763349533,0.0,0.0,-3.2138255949943297,uncalibrated_quality_proxies; human quality not verified,,"Non sông hoa gió thảnh thơi
+Theo qua nước có nên đời chẳng xong
+Nỗi thương phận chí cũng mong
+Kiếp này chẳng cũng mà lòng chẳng phai"
+homeland,2026,"yêu non sông, giữ gìn quê hương cho thế hệ mai sau",đất nước,đất nước/non sông,4,non sông,True,True,True,0.5316542829423769,0.4144771099090576,0.5279956658681234,0.4438258931040764,0.0,0.0,-3.229945028981855,uncalibrated_quality_proxies; human quality not verified,,"Non sông cội gió gác trời
+Làm nào nên nỗi tiếc đời là xa
+Sinh rằng thương thấy lời ta
+Lòng thì cho biết mình là cho đang"
+auto_route,42,lòng biết ơn cha mẹ và công lao của mẹ hiền,gia đình,gia đình/cha mẹ,4,,True,True,True,0.5933575929643442,0.5145108103752136,0.42480859408775967,0.47551994025707245,0.5,0.0,-3.376217928799716,uncalibrated_quality_proxies; human quality not verified,,"Chim quyên gió liễu mưa rung
+Có người cha mẹ chồng cùng xin đi
+Thương anh thương đến thói chi
+Đành lòng đã nghĩ đã bì thấu ơn"
+auto_route,101,lòng biết ơn cha mẹ và công lao của mẹ hiền,gia đình,gia đình/cha mẹ,4,,True,True,True,0.5605237161005873,0.4943177103996277,0.540508915980657,0.4131424240767956,0.0,0.0,-3.122061758330374,uncalibrated_quality_proxies; human quality not verified,,"Ngó lên hoa gió thổi đồng
+Đón đi anh kẻ qua hồng với ta
+Thương chồng phận gái yêu xa
+Cũng lòng nghĩa tốt mà là anh em"
+auto_route,2026,lòng biết ơn cha mẹ và công lao của mẹ hiền,gia đình,gia đình/cha mẹ,4,,True,True,True,0.5567823064547583,0.4395618438720703,0.5595225890477499,0.46082141250371933,0.0,0.0,-2.3070183956261836,uncalibrated_quality_proxies; human quality not verified,,"Ngó lên trăng gió trăng bay
+Làm sao cho vợ chồng này mà thôi
+Thương em anh mẹ thương ôi
+Kiếp nào cho vẹn lòng bồi chẳng quên"
+long_poem,42,kỷ niệm mái nhà tuổi thơ và niềm mong nhớ khi xa quê,quê hương,quê hương/nhớ quê,12,,True,True,True,0.5298137335569312,0.4763997793197632,0.5667492244731728,0.4052794873714447,0.0,0.0,-3.4364491885470363,uncalibrated_quality_proxies; human quality not verified,,"Có trăng ra tiếng gió tròn
+Nửa mây gió cúc chim mòn lên xa
+Ngó lên bóng gió năm ba
+Năm tiên cách mẹ ra nhà đi đâu
+Làm cho phải lẽ mà lâu
+Đi qua mà có làm đâu mới màng
+Chàng rằng xót đã yêu đang
+Thân này cũng nhớ con chàng xót con
+Nhớ câu trang nghĩa duyên son
+Ơn cha cho đến chốn non chẳng bì
+Nàng rằng nhờ đạo gia tri
+Nghĩ lời mình nghĩ biết gì nữa thôi"
+long_poem,101,kỷ niệm mái nhà tuổi thơ và niềm mong nhớ khi xa quê,quê hương,quê hương/nhớ quê,12,,True,True,True,0.5333956610776942,0.528347373008728,0.5123504486385878,0.41325216988722485,0.0,0.023952954675846242,-3.4317504253584086,uncalibrated_quality_proxies; human quality not verified,,"Trăng lên trăng gió truông hoa
+Hoa đành những đã đưa toà xuống cây
+Thấy trông cây thổi điện mây
+Đem về nhà huyện hai bầy hộ sao
+Xin nên gặp kẻ nên nào
+Làm con sao biết sự sao cho rồi
+Nhớ lời thôi nói cũng ôi
+Nhớ lời hương nhớ ai bồi vì đâu
+Nhớ chàng khuyên lại thêm sầu
+Lòng thì biết có sau đâu cho chàng
+Nghĩa tiên đã cũng bằng nàng
+Ở đời giữ đạo cho sang thảo đời"
+long_poem,2026,kỷ niệm mái nhà tuổi thơ và niềm mong nhớ khi xa quê,quê hương,quê hương/nhớ quê,12,,True,True,True,0.5257510853105656,0.48565220832824707,0.5219071673738119,0.4562596157193184,0.0,0.012048192771084338,-3.493153680231153,uncalibrated_quality_proxies; human quality not verified,,"Ngó lên cây lá mưa đào
+Gió non trăng đó anh vào hoa cao
+Tiểu đồng đứng lại giữa vào
+Về cờ các chốn thạch trào đông chơn
+Lại về xem trước giữa sơn
+Đem về khỏi chốn đông chơn chẳng đầy
+Lại vui nhớ nỗi người vầy
+Mong nơi đã đặng người đây càng sầu
+Nhớ lời vắng một cảnh đầu
+Thấy con biết những mà lâu từ mình
+Hai chàng ngẫm nghĩ mà bình
+Tấm lòng mà nghĩ một mình với ai"

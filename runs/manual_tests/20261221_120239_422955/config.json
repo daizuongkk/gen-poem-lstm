@@ -1,0 +1,26 @@
+{
+  "run": "D:\\LearningDocuments\\DL\\LucBat-LSTM-V3\\runs\\gpu_v3_01\\hierarchical",
+  "model_type": "hierarchical",
+  "device": "cuda",
+  "backend": "embedding",
+  "local_only": false,
+  "width": 24,
+  "samples": 128,
+  "cases": [
+    "siblings",
+    "parents",
+    "home",
+    "spring",
+    "love",
+    "friendship",
+    "work",
+    "homeland",
+    "auto_route",
+    "long_poem"
+  ],
+  "seeds": [
+    42,
+    101,
+    2026
+  ]
+}

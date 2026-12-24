@@ -1,0 +1,16 @@
+{
+  "total": 30,
+  "generated": 30,
+  "checks_passed": 30,
+  "strict_passed": 30,
+  "generation_errors": 0,
+  "metric_means_on_generated": {
+    "topic": 0.49125888049602506,
+    "coherence": 0.5066150978016489,
+    "plan": 0.4346816488645143,
+    "coverage": 0.07222222222222222,
+    "repeat": 0.0036003479656139072,
+    "raw_lm_mean_logp": -3.2635343962521945
+  },
+  "note": "Điểm tự động chỉ là proxy, không phải đánh giá ngữ nghĩa của người đọc."
+}
