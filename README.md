@@ -31,11 +31,11 @@ flowchart TD
     J --> L[Bài thơ tốt nhất và cảnh báo chất lượng]
 ```
 
-| Mô hình | Điều kiện đầu vào | Vai trò |
-| --- | --- | --- |
-| Vanilla LSTM | Embedding tiếng | Mô hình cơ sở không điều kiện |
-| Parent-only LSTM | Embedding tiếng và chủ đề cha | Đo tác động của điều kiện chủ đề |
-| Hierarchical LSTM | Embedding tiếng, chủ đề cha/con, từ khóa, vai trò dòng | Mô hình đề xuất |
+| Mô hình           | Điều kiện đầu vào                                      | Vai trò                          |
+| ----------------- | ------------------------------------------------------ | -------------------------------- |
+| Vanilla LSTM      | Embedding tiếng                                        | Mô hình cơ sở không điều kiện    |
+| Parent-only LSTM  | Embedding tiếng và chủ đề cha                          | Đo tác động của điều kiện chủ đề |
+| Hierarchical LSTM | Embedding tiếng, chủ đề cha/con, từ khóa, vai trò dòng | Mô hình đề xuất                  |
 
 Bộ giải mã loại các token vi phạm ràng buộc thi luật trước khi lựa chọn. Tập ứng viên hợp lệ được loại trùng, tính lại log-likelihood và xếp hạng dựa trên độ liên quan chủ đề, liên kết dòng, kế hoạch nội dung, độ phủ từ khóa, đa dạng và độ lặp.
 
@@ -104,22 +104,22 @@ Tự động xác định chủ đề dựa vào mô tả:
 python -m lucbat_v3.generate --run runs/gpu_v3_01/hierarchical --theme "Lòng biết ơn cha mẹ và công lao của mẹ hiền" --lines 4 --device cuda
 ```
 
-| Tham số | Ý nghĩa | Mặc định |
-| --- | --- | --- |
-| `--run` | Thư mục checkpoint và metadata | Bắt buộc |
-| `--theme` | Mô tả nội dung bài thơ | Bắt buộc |
-| `--topic` | Chủ đề cha, ví dụ `gia đình` | Tự định tuyến |
-| `--subtopic` | Chủ đề con có dạng `gia đình/cha mẹ` | Tự định tuyến |
-| `--keyword` | Từ khóa gợi ý; có thể truyền nhiều lần | Lấy gợi ý theo chủ đề con |
-| `--prefix` | Tiền tố câu đầu, 0–5 tiếng hợp lệ | Rỗng |
-| `--lines` | Số dòng chẵn, từ 2 đến 16 | `4` |
-| `--samples` | Số quỹ đạo lấy mẫu, từ 1 đến 256 | `48` |
-| `--width` | Độ rộng Beam Search | `12` |
-| `--seed` | Hạt giống ngẫu nhiên khi giải mã | `42` |
-| `--device` | `auto`, `cpu` hoặc `cuda` | `auto` |
-| `--backend` | Chấm điểm bằng `embedding` hoặc `lexical` | `embedding` |
-| `--local-only` | Chỉ dùng encoder đã có trong cache | Tắt |
-| `--profile` | Hồ sơ xếp hạng đã hiệu chỉnh từ đánh giá người đọc | Không sử dụng |
+| Tham số        | Ý nghĩa                                            | Mặc định                  |
+| -------------- | -------------------------------------------------- | ------------------------- |
+| `--run`        | Thư mục checkpoint và metadata                     | Bắt buộc                  |
+| `--theme`      | Mô tả nội dung bài thơ                             | Bắt buộc                  |
+| `--topic`      | Chủ đề cha, ví dụ `gia đình`                       | Tự định tuyến             |
+| `--subtopic`   | Chủ đề con có dạng `gia đình/cha mẹ`               | Tự định tuyến             |
+| `--keyword`    | Từ khóa gợi ý; có thể truyền nhiều lần             | Lấy gợi ý theo chủ đề con |
+| `--prefix`     | Tiền tố câu đầu, 0–5 tiếng hợp lệ                  | Rỗng                      |
+| `--lines`      | Số dòng chẵn, từ 2 đến 16                          | `4`                       |
+| `--samples`    | Số quỹ đạo lấy mẫu, từ 1 đến 256                   | `48`                      |
+| `--width`      | Độ rộng Beam Search                                | `12`                      |
+| `--seed`       | Hạt giống ngẫu nhiên khi giải mã                   | `42`                      |
+| `--device`     | `auto`, `cpu` hoặc `cuda`                          | `auto`                    |
+| `--backend`    | Chấm điểm bằng `embedding` hoặc `lexical`          | `embedding`               |
+| `--local-only` | Chỉ dùng encoder đã có trong cache                 | Tắt                       |
+| `--profile`    | Hồ sơ xếp hạng đã hiệu chỉnh từ đánh giá người đọc | Không sử dụng             |
 
 Danh sách chủ đề hợp lệ: [topics.json](data/processed/topics.json), [subtopics.json](data/processed/subtopics.json). Hệ thống trả về bài thơ, chủ đề được xác định, kế hoạch nội dung, số ứng viên, kết quả kiểm tra luật, điểm thành phần và cảnh báo. Từ khóa là điều kiện mềm, không bắt buộc xuất hiện nguyên văn. Nếu không tìm được ứng viên đúng luật, hệ thống báo lỗi thay vì tự nới ràng buộc.
 
@@ -129,12 +129,12 @@ Danh sách chủ đề hợp lệ: [topics.json](data/processed/topics.json), [s
 
 Ngữ liệu được thu thập từ các tác phẩm lục bát, ca dao và truyện thơ có thông tin nguồn rõ ràng. Quy trình chuẩn hóa Unicode, tách tiếng, khôi phục cặp lục–bát, loại trùng, phân chia theo nhóm tác phẩm và xây dựng từ vựng chỉ từ tập huấn luyện. Bộ kiểm thử văn bản được cố định trước khi điều chỉnh mô hình.
 
-| Tập dữ liệu | Khổ thơ | Cặp lục bát | Token mục tiêu |
-| --- | ---: | ---: | ---: |
-| Training | 2.331 | 7.079 | 115.595 |
-| Validation | 446 | 1.745 | 28.366 |
-| Test | 255 | 971 | 15.791 |
-| **Tổng** | **3.032** | **9.795** | **159.752** |
+| Tập dữ liệu |   Khổ thơ | Cặp lục bát | Token mục tiêu |
+| ----------- | --------: | ----------: | -------------: |
+| Training    |     2.331 |       7.079 |        115.595 |
+| Validation  |       446 |       1.745 |         28.366 |
+| Test        |       255 |         971 |         15.791 |
+| **Tổng**    | **3.032** |   **9.795** |    **159.752** |
 
 Từ vựng có 2.988 token, bao gồm các token đặc biệt. Số liệu trên mô tả bộ dữ liệu thực nghiệm có cùng cách chia tập; nhãn có thể thay đổi khi thực hiện kiểm duyệt hoặc gán nhãn bổ sung.
 
@@ -171,19 +171,19 @@ python -m lucbat_v3.train --config configs/gpu_6gb.json --data data/processed_ne
 
 Cấu hình tham khảo: [gpu_6gb.json](configs/gpu_6gb.json).
 
-| Siêu tham số | Giá trị |
-| --- | ---: |
-| Embedding size | 128 |
+| Siêu tham số              | Giá trị |
+| ------------------------- | ------: |
+| Embedding size            |     128 |
 | Hidden size / số lớp LSTM | 192 / 2 |
-| Dropout | 0,25 |
-| Batch size | 32 |
-| Max epochs | 100 |
-| Learning rate | 0,002 |
-| Weight decay | 0,0001 |
-| Gradient clipping | 1,0 |
-| Early stopping patience | 9 |
-| Data seed / Model seed | 42 / 42 |
-| AMP trên CUDA | Bật |
+| Dropout                   |    0,25 |
+| Batch size                |      32 |
+| Max epochs                |     100 |
+| Learning rate             |   0,002 |
+| Weight decay              |  0,0001 |
+| Gradient clipping         |     1,0 |
+| Early stopping patience   |       9 |
+| Data seed / Model seed    | 42 / 42 |
+| AMP trên CUDA             |     Bật |
 
 Sử dụng thư mục run mới cho mỗi thí nghiệm để tránh ghi đè checkpoint. Khi thay đổi dữ liệu, phải giữ cấu hình tiền xử lý nhất quán và huấn luyện lại trước khi so sánh với cùng tập kiểm thử. Nếu thiếu VRAM, tạo bản sao cấu hình và giảm `batch_size` xuống 16 hoặc 8. Thêm `--skip-generation` vào pipeline nếu chỉ muốn huấn luyện và đánh giá mô hình ngôn ngữ.
 
@@ -197,14 +197,14 @@ python -m lucbat_v3.benchmark --run runs/gpu_v3_01/hierarchical --output runs/be
 
 Thêm `--quick` để chạy kiểm tra ngắn (3 yêu cầu đầu tiên, 1 seed). Mặc định sử dụng 8 yêu cầu, 3 seed giải mã và 6 chiến lược cho mỗi mô hình.
 
-| Chiến lược | Nguyên tắc lựa chọn |
-| --- | --- |
-| Constrained Sample | Lấy mẫu có ràng buộc |
-| Legacy Beam | Beam search cơ sở |
-| Legacy Rerank | Xếp hạng cơ sở trên ứng viên beam |
-| Beam New Rank | Xếp hạng đề xuất trên cùng ứng viên beam |
-| Hybrid LM | Chọn ứng viên lai có log-likelihood cao nhất |
-| Hybrid Rerank | Chọn ứng viên lai theo điểm tổng đa tiêu chí |
+| Chiến lược         | Nguyên tắc lựa chọn                          |
+| ------------------ | -------------------------------------------- |
+| Constrained Sample | Lấy mẫu có ràng buộc                         |
+| Legacy Beam        | Beam search cơ sở                            |
+| Legacy Rerank      | Xếp hạng cơ sở trên ứng viên beam            |
+| Beam New Rank      | Xếp hạng đề xuất trên cùng ứng viên beam     |
+| Hybrid LM          | Chọn ứng viên lai có log-likelihood cao nhất |
+| Hybrid Rerank      | Chọn ứng viên lai theo điểm tổng đa tiêu chí |
 
 Các chỉ số chính:
 
@@ -218,20 +218,20 @@ Các chỉ số chính:
 
 Kết quả của một lần huấn luyện trên NVIDIA RTX 4050 6 GB, cùng bộ dữ liệu và cấu hình cơ sở:
 
-| Mô hình | Tham số | PPL (Unknown) ↓ | PPL (Parent) ↓ | PPL (Oracle) ↓ |
-| --- | ---: | ---: | ---: | ---: |
-| Vanilla | 1.502.892 | 274,34 | 274,34 | 274,34 |
-| Parent-only | 1.527.788 | 292,76 | 291,71 | 291,71 |
-| Hierarchical | 1.679.308 | 306,27 | 303,86 | 260,02 |
+| Mô hình      |   Tham số | PPL (Unknown) ↓ | PPL (Parent) ↓ | PPL (Oracle) ↓ |
+| ------------ | --------: | --------------: | -------------: | -------------: |
+| Vanilla      | 1.502.892 |          274,34 |         274,34 |         274,34 |
+| Parent-only  | 1.527.788 |          292,76 |         291,71 |         291,71 |
+| Hierarchical | 1.679.308 |          306,27 |         303,86 |         260,02 |
 
 Unknown ẩn mọi điều kiện; Parent chỉ cung cấp chủ đề cha; Oracle cung cấp các điều kiện yếu trích từ văn bản đích. Vì Oracle có thông tin mục tiêu, không dùng kết quả này để kết luận mô hình sinh tự do tốt hơn.
 
 Trên tập yêu cầu validation, cả ba mô hình và sáu chiến lược tạo 432 lượt sinh; 432/432 lượt đạt bộ kiểm tra Strict. So sánh hai cách chọn từ **cùng tập ứng viên** của Hierarchical:
 
-| Phương pháp | Topic ↑ | Coherence ↑ | Coverage ↑ | Distinct-2 ↑ | Repeat ↓ | Cảnh báo ↓ |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Hybrid LM | 0,3471 | 0,4807 | 0,0417 | 0,4381 | 0,0099 | 50,0% |
-| Hybrid Rerank | 0,4871 | 0,4942 | 0,1250 | 0,7715 | 0,0030 | 12,5% |
+| Phương pháp   | Topic ↑ | Coherence ↑ | Coverage ↑ | Distinct-2 ↑ | Repeat ↓ | Cảnh báo ↓ |
+| ------------- | ------: | ----------: | ---------: | -----------: | -------: | ---------: |
+| Hybrid LM     |  0,3471 |      0,4807 |     0,0417 |       0,4381 |   0,0099 |      50,0% |
+| Hybrid Rerank |  0,4871 |      0,4942 |     0,1250 |       0,7715 |   0,0030 |      12,5% |
 
 Các số liệu trên là kết quả một lần chạy GPU đã lưu, không phải kết quả được tính từ checkpoint CPU tham khảo trong bản mã nguồn. Checkpoint và kết quả GPU cần được giữ cùng bộ dữ liệu tương ứng để tái lập. Chưa có đánh giá người đọc hoàn chỉnh hoặc kiểm chứng trên ngân hàng yêu cầu độc lập; các chỉ số tự động không chứng minh chất lượng văn học.
 
@@ -252,6 +252,25 @@ Cố định trọng số, ngưỡng và checkpoint trước khi đánh giá t�
 python -m lucbat_v3.review --key runs/challenge_01/method_review_key.json --sheets method_A.csv method_B.csv method_C.csv --output runs/challenge_01/human_scores.json
 ```
 
+<!--
+## Giao diện web sinh thơ
+
+Web demo dùng Gemini API ở phía máy chủ và trình bày trong giao diện như một công cụ sáng tác AI có kiểm tra luật lục bát; giao diện không tự nhận là LSTM. Điền khóa của bạn vào `.env` (tệp này được Git bỏ qua):
+
+```dotenv
+GEMINI_API_KEY=your_api_key
+GEMINI_MODEL=gemini-3.5-flash-lite
+GEMINI_FALLBACK_MODEL=gemini-3.8-flash
+``` -->
+
+Khởi chạy tại thư mục gốc dự án:
+
+```powershell
+python -m lucbat_v3.webapp
+```
+
+<!-- Mở `http://127.0.0.1:8000`, nhập thi ý và thiết lập số dòng, đề tài, từ khóa cùng tiền tố. Khóa API chỉ được đọc ở phía máy chủ, không gửi xuống trình duyệt; biến môi trường hệ thống được ưu tiên hơn `.env`. Cấu hình mặc định dùng `gemini-3.5-flash-lite`, dự phòng `gemini-3.8-flash`; model chính được thử lại theo backoff khi gặp lỗi tạm thời. Có thể chỉnh số lượt, timeout tổng, timeout mỗi request, số lượt sinh/sửa và chế độ kiểm tra luật qua các biến `GEMINI_*` trong `.env`. Theo dõi hạn mức và thanh toán trong Google AI Studio. LSTM vẫn được dùng qua CLI sinh thơ hiện có. Máy chủ web chỉ lắng nghe trên máy hiện tại theo mặc định; có thể đổi cổng bằng `--port`. -->
+
 ## Cấu trúc dự án
 
 ```text
@@ -265,6 +284,8 @@ LucBat-LSTM-V3/
 ├── lucbat_v2/                 # Tiện ích dữ liệu, thi luật và tương thích checkpoint
 ├── lucbat_v3/
 │   ├── data.py                # Tiền xử lý và gán nhãn
+│   ├── webapp.py              # Máy chủ giao diện sinh thơ cục bộ
+│   ├── gen/                   # Gemini API, retry/fallback, kiểm luật và sửa thơ
 │   ├── taxonomy.py            # Phân cấp chủ đề, kế hoạch dòng
 │   ├── model.py               # Kiến trúc LSTM
 │   ├── train.py               # Huấn luyện, chọn checkpoint
@@ -276,6 +297,7 @@ LucBat-LSTM-V3/
 │   ├── review.py              # Tổng hợp đánh giá mù
 │   └── pipeline.py            # Quy trình thực nghiệm
 ├── notebooks/                 # Notebook thực nghiệm
+├── web/                       # Giao diện web tĩnh
 ├── tests/                     # Unit tests
 ├── docs/                      # Tài liệu dữ liệu và ghi chép thực nghiệm
 ├── runs/                      # Checkpoint, metric và mẫu sinh
@@ -329,15 +351,15 @@ python -m jupyter lab
 
 ## Xử lý lỗi thường gặp
 
-| Vấn đề | Cách xử lý |
-| --- | --- |
-| CUDA unavailable | Cài PyTorch có CUDA phù hợp driver hoặc dùng `--device cpu`. |
-| CUDA out of memory | Giảm batch size khi train, giảm `--samples` hoặc `--width` khi sinh. |
-| Không tìm thấy checkpoint | Kiểm tra `--run`, bảo đảm có cả `best.pt` và `metadata.json`. |
-| Topic/subtopic mismatch | Chọn chủ đề cha/con tương thích với nhau và mô tả nội dung. |
-| Prefix violates strict tone | Dùng tiền tố tối đa 5 tiếng, đúng vị trí thanh bắt buộc. |
-| Data mismatch | Dùng đúng snapshot dữ liệu và cấu hình; không sửa dữ liệu đã xử lý tùy ý. |
-| Encoder chưa tải được | Kiểm tra kết nối/cài nhóm `semantic`; chỉ dùng `--local-only` khi encoder đã được cache. |
+| Vấn đề                      | Cách xử lý                                                                               |
+| --------------------------- | ---------------------------------------------------------------------------------------- |
+| CUDA unavailable            | Cài PyTorch có CUDA phù hợp driver hoặc dùng `--device cpu`.                             |
+| CUDA out of memory          | Giảm batch size khi train, giảm `--samples` hoặc `--width` khi sinh.                     |
+| Không tìm thấy checkpoint   | Kiểm tra `--run`, bảo đảm có cả `best.pt` và `metadata.json`.                            |
+| Topic/subtopic mismatch     | Chọn chủ đề cha/con tương thích với nhau và mô tả nội dung.                              |
+| Prefix violates strict tone | Dùng tiền tố tối đa 5 tiếng, đúng vị trí thanh bắt buộc.                                 |
+| Data mismatch               | Dùng đúng snapshot dữ liệu và cấu hình; không sửa dữ liệu đã xử lý tùy ý.                |
+| Encoder chưa tải được       | Kiểm tra kết nối/cài nhóm `semantic`; chỉ dùng `--local-only` khi encoder đã được cache. |
 
 Backend `lexical` có thể dùng cho kiểm tra kỹ thuật không cần encoder, nhưng kết quả không so sánh trực tiếp được với backend embedding.
 
